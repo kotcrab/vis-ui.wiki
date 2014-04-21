@@ -4,3 +4,4 @@
 * [[Usage]]
 * [[Edit mode]]
 * [[Configuration]]
+* [[StageSceneEditor]]

@@ -16,7 +16,7 @@ sceneEditor.load();
 ```java
 sceneEditor = new SceneEditor(Gdx.files.internal("scene.json"), camera, true);
 ```
-Constructor takes location of a scene file, an OrthograhicCamera, the last argument is a 'enableEditMode' flag. If true editor will allow you to edit objects, if false all editing features will be disabled. When you are publishing your game this should be set to false. This will automatically set to false is not running on desttop.
+Constructor takes location of a scene file, an OrthograhicCamera, the last argument is a 'enableEditMode' flag. If true editor will allow you to edit objects, if false all editing features will be disabled. When you are publishing your game this should be set to false. This will automatically set to false if not running on desttop.
 
 If scene files does not exist it will be created when saving.
 

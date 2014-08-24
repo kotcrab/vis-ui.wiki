@@ -27,8 +27,11 @@ VisSceneEditor supports GWT/HTML, you must add module info to gwt.xml file in yo
 <inherits name='pl.kotcrab.vis.VisSceneEditor' />
 ```
 
+***
+
+**Next things must be only done for desktop project, and only when you want to use edit mode, it's not required for loading saved scene data!**
+
 ## Desktop project
-Next things must be only done for desktop project, and only when you want to use edit mode, it's not required for loading saved scene data!
 
 Add to your DesktopLauncher.java class:
 ```java

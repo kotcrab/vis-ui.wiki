@@ -4,7 +4,25 @@ VisUI was created as a submodule for VisSceneEditor, now it can be also used as 
 
 ##Adding VisUI to your projects
 
-TODO
+Open build.gradle in project root, please reffer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependcies with Gradle.
+
+In **ext** section under **allprojects** add:
+```grovy
+visuiVersion = '0.0.2'
+```
+
+**Core dependency:**
+```groovy
+compile "pl.kotcrab.vis:vis-ui:$visuiVersion"
+```
+
+
+**HTML dependency:**
+```groovy
+compile "pl.kotcrab.vis:vis-ui:$visuiVersion:sources"
+```
+
+Refresh dependencies.
 
 ##Usage
 

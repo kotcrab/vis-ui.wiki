@@ -45,7 +45,7 @@ VisUI.dispose();
 
 Create your UI like always, for extra skin features you have to use Vis widgets instead of standard scene2d.ui:
 
-| Vis           | Standard scene2d.ui |
+| VisUI         | Standard scene2d.ui |
 | ------------- | ------------------- |
 | VisLabel      | Label               |
 | VisCheckBox   | CheckBox            |

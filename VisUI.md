@@ -1,4 +1,4 @@
-VisUI was created as a submodule for VisSceneEditor, now it can be also used as standalone library. VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library contains scene2d.ui skin and UI components classes to provide some extra functionality like focus borders, background change on over and click, etc.
+VisUI was created as a submodule for VisSceneEditor, now it can be also used as standalone library. VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library contains scene2d.ui skin and UI widget classes to provide some extra functionality like focus borders, background change on over and click, etc.
 
 ![VisUI screenshot](http://dl.kotcrab.pl/img/vis/visui.png)
 
@@ -32,16 +32,16 @@ Refresh Gradle dependencies.
 
 ##Usage
 
-Using VisUI is pretty simple, call:
+Using VisUI is pretty simple, to load the skin call:
 ```java
 VisUI.load();
 ```
-to load the UI skin, if you want to unload it call:
+if you want to unload it call:
 ```java
 VisUI.dispose();
 ```
 
-Create your UI like always, for extra skin features you have to use Vis components instead of standard scene2d.ui:
+Create your UI like always, for extra skin features you have to use Vis widgets instead of standard scene2d.ui:
 
 | Vis           | Standard scene2d.ui |
 | ------------- | ------------------- |
@@ -61,6 +61,13 @@ Create your UI like always, for extra skin features you have to use Vis componen
 | VisWindow     | Window              |
 | VisTable      | Table               |
 
+All VisUI widgets constructors do not have Skin argument, they are using VisUI.skin field.
+
+##VisTable
+VisTable allows to easily set default spacing for vis components, construct it like this:
+```
+VisTable table = new VisTable(true);
+```
 
 ##Modifying VisUI skin
 I added [raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) if you would like to modify it. After you pack it using LibGDX texture packer, add it to your project with [uiskin.json and default.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/pl/kotcrab/vis/ui) and load it by calling:

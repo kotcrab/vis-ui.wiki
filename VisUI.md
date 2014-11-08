@@ -4,25 +4,31 @@ VisUI was created as a submodule for VisSceneEditor, now it can be also used as 
 
 ##Adding VisUI to your projects
 
-Open build.gradle in project root, please reffer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependcies with Gradle. Alternaitvly JAR can be downloaded from [Maven repository](http://search.maven.org/#search|ga|1|pl.kotcrab.vis%20vis-ui).
+Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependcies with Gradle. Alternatively JAR can be downloaded from [Maven repository](http://search.maven.org/#search|ga|1|pl.kotcrab.vis%20vis-ui).
 
+Open build.gradle in project root.
 In **ext** section under **allprojects** add:
 ```grovy
 visuiVersion = '0.0.2'
 ```
 
-**Core dependency:**
+**Core dependency**
 ```groovy
 compile "pl.kotcrab.vis:vis-ui:$visuiVersion"
 ```
 
 
-**HTML dependency:**
+**HTML dependency**
 ```groovy
 compile "pl.kotcrab.vis:vis-ui:$visuiVersion:sources"
 ```
 
-Refresh dependencies.
+Refresh Gradle dependencies.
+
+**GdxDefinition.gwt.xml** and **GdxDefinitionSuperdev.gwt.xml** (only if you are using HTML)
+```xml
+<inherits name='pl.kotcrab.vis.vis-ui' />
+```
 
 ##Usage
 
@@ -57,3 +63,7 @@ Create your UI like always, for extra skin features you have to use Vis componen
 
 
 ##Modifying VisUI skin
+I added [raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) if you would like to modify it. After you pack it using LibGDX texture packer, add it to your project with [uiskin.json and default.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/pl/kotcrab/vis/ui) and load it by calling:
+```java
+VisUI.load(Gdx.files.iternal("path/to/your/modifed/files/uiskin.json"))
+```

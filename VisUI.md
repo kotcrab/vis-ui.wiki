@@ -26,4 +26,34 @@ Refresh dependencies.
 
 ##Usage
 
+Using VisUI is pretty simple, call:
+```java
+VisUI.load();
+```
+to load the UI skin, if you want to unload it call:
+```java
+VisUI.dispose();
+```
+
+Create your UI like always, for extra skin features you have to use Vis components instead of standard scene2d.ui:
+
+| Vis           | Standard scene2d.ui |
+| ------------- | ------------------- |
+| VisLabel      | Label               |
+| VisCheckBox   | CheckBox            |
+| VisList       | List                |
+| VisProgressBar| ProgressBar         |
+| VisRadioButton| RadioButton         |
+| VisScrollPane | ScrollPane          |
+| VisSelectBox  | SelectBox           |
+| VisSlider     | Slider              |
+| VisSplitPane  | SplitPane           |
+| VisTextArea   | TextArea            |
+| VisTextButton | TextButton          |
+| VisTextField  | TextField           |
+| VisTree       | Tree                |
+| VisWindow     | Window              |
+| VisTable      | Table               |
+
+
 ##Modifying VisUI skin

@@ -53,7 +53,7 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | VisCheckBox   | CheckBox            |
 | VisList       | List                |
 | VisProgressBar| ProgressBar         |
-| VisRadioButton| RadioButton         |
+| VisRadioButton| -                   |
 | VisScrollPane | ScrollPane          |
 | VisSelectBox  | SelectBox           |
 | VisSlider     | Slider              |

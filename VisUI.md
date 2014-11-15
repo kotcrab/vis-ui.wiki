@@ -13,7 +13,7 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In **ext** section under **allprojects** add:
 ```grovy
-visuiVersion = '0.0.2'
+visuiVersion = '0.0.3'
 ```
 
 **Core dependency**

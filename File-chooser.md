@@ -1,6 +1,6 @@
 VisUI provides a file chooser widget. [Screenshot](http://dl.kotcrab.pl/github/vis/filechooser.png)
 
-Chooser provides quick access to user home and desktop directory, quick access to drives partitions. User can add custom favorites that will appear bellow partitions list.
+Chooser provides quick access to user home and desktop directory, quick access to drives partitions. User can add custom favorites that will appear bellow partitions list. Chooser is OS dependent and can be only used on desktop platform.
 
 File chooser should be created once and reused, if you reuse it will load much faster and it will remember last directory that user browsed.
 
@@ -37,3 +37,14 @@ Where name is your program package for example: com.seriouscompay.seriousprogram
 
 ## Mode
 When creating file chooser you must pass mode that it will use, there are two possibilities Mode.SAVE and Mode.OPEN. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in SAVE mode.
+
+## Selection mode
+The following selection modes are available: FILES, DIRECTORIES, FILES_AND_DIRECTORIES. Please note that if dialog is in DIRECTORIES mode files still will be displayed, if user tries to select file, error message will be showed. Default is SelectionMode.FILES.
+
+TODO
+## Current directory
+## Locale
+## Multiple selection
+(with changing default key)
+## Listener
+## Filter

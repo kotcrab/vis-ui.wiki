@@ -41,7 +41,7 @@ When creating file chooser you must pass mode that it will use, there are two po
 ## Selection mode
 The following selection modes are available: FILES, DIRECTORIES, FILES_AND_DIRECTORIES. Please note that if dialog is in DIRECTORIES mode files still will be displayed, if user tries to select file, error message will be showed. Default is SelectionMode.FILES.
 
-TODO
+## TODO
 ## Current directory
 ## Locale
 ## Multiple selection

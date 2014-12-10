@@ -27,3 +27,13 @@ selectFileButton.addListener(new ChangeListener() {
 	}
 });
 ```
+
+## Favorites storage
+Favorites are persistent so they have to be saved to a preferences file. If not changed file chooser will use default that may cause sharing favorites with other applications using VisUI. To avoid that call:
+```java
+FileChooser.setFavoritesPrefsName(String name)
+```
+Where name is your program package for example: com.seriouscompay.seriousprogram
+
+## Mode
+When creating file chooser you must pass mode that it will use, there are two possibilities Mode.SAVE and Mode.OPEN. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in SAVE mode.

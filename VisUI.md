@@ -37,10 +37,12 @@ Refresh Gradle dependencies.
 ## LibGDX compatiblity
 Table bellows shows what version of LibGDX you need for your version of VisUI.
 
-| LibGDX        | VisUI               |
-| ------------- | ------------------- |
-| 1.4.1         | 0.2.0 and older     |
-| 1.5.0         | 0.3.0-SNAPSHOT      |
+| VisUI             | LibGDX              |
+| ----------------- | ------------------- |
+| 0.2.0 and older   | 1.4.1               |
+| 0.3.0-SNAPSHOT    | 1.5.0               |
+
+Using not matching versions may cause runtime exceptions.
 
 ##Usage
 

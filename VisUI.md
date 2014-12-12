@@ -34,6 +34,14 @@ Refresh Gradle dependencies.
 <inherits name='pl.kotcrab.vis.vis-ui' />
 ```
 
+## LibGDX compatiblity
+Table bellows shows what version of LibGDX you need for selected version of VisUI.
+
+| LibGDX        | VisUI               |
+| ------------- | ------------------- |
+| 1.4.1         | 0.2.0 and older     |
+| 1.5.0         | 0.3.0-SNAPSHOT      |
+
 ##Usage
 
 Using VisUI is pretty simple, to load the skin call:

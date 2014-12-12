@@ -51,12 +51,22 @@ chooser.setDirectory(File)
 chooser.setDirectory(FileHandle)
 ```
 
-String path will be tried to resolved using absolute FileHandle. Same for passing File (dir.getAbsolutePath() is called)
+String path will be tried to resolved using absolute FileHandle. Same for passing File (**dir.getAbsolutePath()** is called)
 
 ## Locale
 All chooser text can be changed by creating locale object ([FileChooserLocale](https://github.com/kotcrab/VisEditor/blob/master/UI/src/pl/kotcrab/vis/ui/widget/file/FileChooserLocale.java)). Please note that Locale object must be passed during chooser creation and cannot be changed later. When not passed chooser is using default one.
 
 ## Multiple selection
-(with changing default key)
+Chooser allow to select mutiple files. It is disabled by default, to enable it call:
+```java
+chooser.setMultiselectionEnabled(true)
+```
+
+To select multiple files you need to press a key on keyboard, default is **Keys.CONTROL_LEFT**, to change it call:
+```java
+chooser.setMultiselectKey (int multiselectKey)
+```
+Where **multiselectKey** value comes from LibGdx **Keys** class.
+
 ## Listener
 ## Filter

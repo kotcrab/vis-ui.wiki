@@ -41,9 +41,21 @@ When creating file chooser you must pass mode that it will use, there are two po
 ## Selection mode
 The following selection modes are available: **FILES, DIRECTORIES, FILES_AND_DIRECTORIES**. Please note that if dialog is in DIRECTORIES mode files still will be displayed, if user tries to select file, error message will be showed. Default is **SelectionMode.FILES**.
 
-## TODO
 ## Current directory
+Default folder that will chooser display after creation is user home directory, this can be changed by calling:
+```java
+chooser.setDirectory(String)
+
+chooser.setDirectory(File)
+
+chooser.setDirectory(FileHandle)
+```
+
+String path will be tried to resolved using absolute FileHandle. Same for passing File (dir.getAbsolutePath() is called)
+
 ## Locale
+All chooser text can be changed by creating locale object ([FileChooserLocale](https://github.com/kotcrab/VisEditor/blob/master/UI/src/pl/kotcrab/vis/ui/widget/file/FileChooserLocale.java)). Please note that Locale object must be passed during chooser creation and cannot be changed later. When not passed chooser is using default one.
+
 ## Multiple selection
 (with changing default key)
 ## Listener

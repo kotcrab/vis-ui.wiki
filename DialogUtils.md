@@ -7,7 +7,13 @@ DialogUtils has only static methods.
 
 ```java
 showOKDialog (Stage stage, String title, String text)
-showErrorDialog (Stage stage, String text) //without details
-showErrorDialog (Stage stage, String text, Exception exception) //with stacktrace as details
-showErrorDialog (Stage stage, String text, String details) //with custom details
+
+//without details
+showErrorDialog (Stage stage, String text)
+
+//with stacktrace as details
+showErrorDialog (Stage stage, String text, Exception exception)
+
+//with custom details
+showErrorDialog (Stage stage, String text, String details) 
 ```

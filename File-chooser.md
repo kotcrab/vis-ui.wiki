@@ -36,10 +36,10 @@ FileChooser.setFavoritesPrefsName(String name)
 Where name is your program package for example: com.seriouscompay.seriousprogram
 
 ## Mode
-When creating file chooser you must pass mode that it will use, there are two possibilities Mode.SAVE and Mode.OPEN. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in SAVE mode.
+When creating file chooser you must pass mode that it will use, there are two possibilities **Mode.SAVE** and **Mode.OPEN**. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in **SAVE** mode.
 
 ## Selection mode
-The following selection modes are available: FILES, DIRECTORIES, FILES_AND_DIRECTORIES. Please note that if dialog is in DIRECTORIES mode files still will be displayed, if user tries to select file, error message will be showed. Default is SelectionMode.FILES.
+The following selection modes are available: **FILES, DIRECTORIES, FILES_AND_DIRECTORIES**. Please note that if dialog is in DIRECTORIES mode files still will be displayed, if user tries to select file, error message will be showed. Default is **SelectionMode.FILES**.
 
 ## TODO
 ## Current directory

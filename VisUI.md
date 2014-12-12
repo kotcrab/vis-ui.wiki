@@ -35,7 +35,7 @@ Refresh Gradle dependencies.
 ```
 
 ## LibGDX compatiblity
-Table bellows shows what version of LibGDX you need for selected version of VisUI.
+Table bellows shows what version of LibGDX you need for your version of VisUI.
 
 | LibGDX        | VisUI               |
 | ------------- | ------------------- |

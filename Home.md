@@ -1,1 +1,1 @@
-Welcome to the ViEditor wiki!
+Welcome to the VisEditor wiki!

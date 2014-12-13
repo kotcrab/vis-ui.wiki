@@ -1,4 +1,4 @@
-VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library contains scene2d.ui skin and UI widget classes to provide some extra functionality like focus borders, background change on over and click, etc. **This is not an UI editor**
+VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library contains scene2d.ui skin and custom UI widget classes to provide some extra functionality like focus borders, background change on over and click, etc. **This is not an UI editor**
 
 VisUI is licensed under Apache2 license.
 

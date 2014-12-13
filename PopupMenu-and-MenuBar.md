@@ -10,7 +10,7 @@ menu.addItem (MenuItem item)
 menu.addSeparator ()
 ```
 
-### Displaying menu
+#### Displaying menu
 To display or remove menu call:
 ```java
 menu.displayMenu (Stage stage, float x, float y)
@@ -20,7 +20,7 @@ menu.remove ()
 
 Removed menu can be reused later. Method is called remove and not hide because the menu is actually completely removed from stage and not only hidden.
 
-### Auto remove
+#### Auto remove
 Menus can also be removed automatically if user clicked outside it, that feature is disabled by default. To enable it call:
 ```java
 menu.setAutoRemove (true) 
@@ -34,15 +34,14 @@ MenuItem is a component that is displayed inside PopupMenu. It provides various 
 
 Listener is called when button has been clicked.
 
-### Shorctus
-
+#### Shorctus
 Additionally you can set shortcut that will be displayed next to menu text, shortcut text is gray and is right aligned (see screenshot above). **setShortcut()** method can take int value from LibGDX Keys class or custom text. This methods returns current MenuItem for the purpose of chaining method together.
 Please note that shortcuts are only decoration, listener won't be called if user will press key that you set for shortcut.
 
 # Menu and MenuBar
 MenuBar is a bar with menus displayed mostly on top of the stage. Constructor takes Stage.
 
-### Displaying
+#### Displaying
 Recommended way to add menu is:
 ```java
 root.add(menuBar.getTable()).fillX().expandX().row();
@@ -50,7 +49,7 @@ root.add(menuBar.getTable()).fillX().expandX().row();
 root.add(menuBar.getTable()).fillX().expandX().colspan(x).row();
 ```
 
-### Menus
+#### Menus
 To add menu to MenuBar call:
 ```java
 menuBar.addMenu(Menu menu)

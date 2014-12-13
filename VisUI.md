@@ -46,12 +46,9 @@ Using not matching versions may cause runtime exceptions.
 
 ##Usage
 
-Using VisUI is pretty simple, to load the skin call:
+Using VisUI is pretty simple, to load or unload the skin call:
 ```java
 VisUI.load();
-```
-if you want to unload it call:
-```java
 VisUI.dispose();
 ```
 
@@ -83,8 +80,8 @@ VisTable allows to easily set default spacing for vis components, construct it l
 VisTable table = new VisTable(true);
 ```
 
-##Modifying VisUI skin
-I added [raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) if you would like to modify it. After you pack it using LibGDX texture packer, add it to your project with [uiskin.json and default.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/pl/kotcrab/vis/ui) and load it by calling:
+##Modifying skin
+[Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json, default.fnt and markup-font.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/pl/kotcrab/vis/ui) and load it by calling:
 ```java
-VisUI.load(Gdx.files.iternal("path/to/your/modifed/files/uiskin.json"))
+VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))
 ```

@@ -1,0 +1,20 @@
+VisValidableTextField is a text field that input can be validated, input validation is done by Validator. Text field can have any number of validators, if any of them return that input is invalid, field border is changed to red. [Demo](http://dl.kotcrab.pl/github/vis/valiabletextfield.gif)
+
+Demo source:
+```java
+//field creation
+VisValidableTextField textField = new VisValidableTextField(new IntegerValidator());
+
+//validator implementation
+public class IntegerValidator implements InputValidator {
+	@Override
+	public boolean validateInput (String input) {
+		try {
+			Integer.parseInt(input);
+			return true;
+		} catch (NumberFormatException e) {
+			return false;
+		}
+	}
+}
+```

@@ -3,7 +3,7 @@ VisValidableTextField is a text field that input can be validated, input validat
 Demo source:
 ```java
 //field creation
-VisValidableTextField textField = new VisValidableTextField(new IntegerValidator());
+textField = new VisValidableTextField(new IntegerValidator());
 
 //validator implementation
 public class IntegerValidator implements InputValidator {

@@ -93,4 +93,4 @@ File list showed in chooser can by filtered by setting a file filter. To set it 
 ```java
 chooser.setFilter(FileFilter filter)
 ```
-Default filters hidden files, and file that cannot be read (when in **OPEN** mode) or files that cannot be written to (when in **SAVE** mode)
+Default filters hidden files, and files that cannot be read (when in **OPEN** mode) or files that cannot be written to (when in **SAVE** mode)

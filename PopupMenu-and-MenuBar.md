@@ -34,6 +34,26 @@ MenuItem is a component that is displayed inside PopupMenu. It provides various 
 
 Listener is called when button has been clicked.
 
+### Shorctus
+
 Additionally you can set shortcut that will be displayed next to menu text, shortcut text is gray and is right aligned (see screenshot above). **setShortcut()** method can take int value from LibGDX Keys class or custom text. This methods returns current MenuItem for the purpose of chaining method together.
+Please note that shortcuts are only decoration, listener won't be called if user will press key that you set for shortcut.
 
 # Menu and MenuBar
+MenuBar is a bar with menus displayed mostly on top of the stage. Constructor takes Stage.
+
+### Displaying
+Recommended way to add menu is:
+```java
+root.add(menuBar.getTable()).fillX().expandX().row();
+//or (if you have more than one column root in table)
+root.add(menuBar.getTable()).fillX().expandX().colspan(x).row();
+```
+
+### Menus
+To add menu to MenuBar call:
+```java
+menuBar.addMenu(Menu menu)
+```
+The only difference between Menu and PopupMenu is that Menu constructor takes title, that will be used on MenuBar. You can add MenuItems and separators same way you added them to PopupMenu.
+

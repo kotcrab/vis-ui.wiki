@@ -81,6 +81,13 @@ VisTable allows to easily set default spacing for vis components, construct it l
 VisTable table = new VisTable(true);
 ```
 
+##Default title align
+Default title align for VisWindow and VisDialog is `Align.left` this can be changed by calling:
+```java
+VisUI.setDefualtTitleAlign(int align)
+```
+Calling this method does not affect windows that have been created before.
+
 ##Modifying skin
 [Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json, default.fnt and markup-font.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/pl/kotcrab/vis/ui) and load it by calling:
 ```java

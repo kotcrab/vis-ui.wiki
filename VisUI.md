@@ -2,7 +2,7 @@ VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library conta
 
 VisUI is licensed under Apache2 license.
 
-#####[Web demo!](http://vis.kotcrab.pl/demo/ui)
+#####[Web demo!](http://vis.kotcrab.com/demo/ui)
 
 ![VisUI screenshot](http://dl.kotcrab.pl/github/vis/visui.png)
 
@@ -13,25 +13,25 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In **ext** section under **allprojects** add:
 ```grovy
-visuiVersion = '0.3.0'
+visuiVersion = '0.4.0'
 ```
 
 **Core dependency**
 ```groovy
-compile "pl.kotcrab.vis:vis-ui:$visuiVersion"
+compile "com.kotcrab.vis:vis-ui:$visuiVersion"
 ```
 
 
 **HTML dependency**
 ```groovy
-compile "pl.kotcrab.vis:vis-ui:$visuiVersion:sources"
+compile "com.kotcrab.vis:vis-ui:$visuiVersion:sources"
 ```
 
 Refresh Gradle dependencies.
 
 **GdxDefinition.gwt.xml** and **GdxDefinitionSuperdev.gwt.xml** (only if you are using HTML)
 ```xml
-<inherits name='pl.kotcrab.vis.vis-ui' />
+<inherits name='com.kotcrab.vis.vis-ui' />
 ```
 
 ## LibGDX compatiblity
@@ -41,7 +41,8 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 | ----------------- | ------------------- |
 | 0.2.0 and older   | 1.4.1               |
 | 0.3.0             | 1.5.0               |
-| 0.3.1-SNAPSHOT    | 1.5.2               |
+| 0.3.1, 0.4.0      | 1.5.2               |
+| 0.4.1-SNAPSHOT    | 1.5.2               |
 
 Using not matching versions may cause runtime exceptions.
 
@@ -89,7 +90,7 @@ VisUI.setDefualtTitleAlign(int align)
 Calling this method does not affect windows that have been created before.
 
 ##Modifying skin
-[Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json, default.fnt and markup-font.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/pl/kotcrab/vis/ui) and load it by calling:
+[Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json, default.fnt and markup-font.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/com/kotcrab/vis/ui) and load it by calling:
 ```java
 VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))
 ```

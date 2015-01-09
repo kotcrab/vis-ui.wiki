@@ -1,0 +1,16 @@
+CollapsibleWidget is a widget containing table that can be collapsed. [Showcase](http://dl.kotcrab.pl/github/vis/collapsiblewidget.gif)
+
+Example usage:
+```java
+VisTable table = new VisTable();
+collapsibleWidget = new CollapsibleWidget(table);
+
+collapseButton.addListener(new ChangeListener() {
+	@Override
+	public void changed (ChangeEvent event, Actor actor) {
+		collapsibleWidget.setCollapsed(!collapsibleWidget.isCollapsed());
+	}
+});
+```
+
+[Another example (from demo gif)](https://github.com/kotcrab/VisEditor/blob/master/UI/test/com/kotcrab/vis/ui/test/TestCollapsible.java)

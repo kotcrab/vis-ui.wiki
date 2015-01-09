@@ -54,7 +54,7 @@ chooser.setDirectory(FileHandle)
 String path will be tried to resolved using absolute FileHandle. Same for passing File (**dir.getAbsolutePath()** is called)
 
 ## Locale
-All chooser text can be changed by creating locale object ([FileChooserLocale](https://github.com/kotcrab/VisEditor/blob/master/UI/src/pl/kotcrab/vis/ui/widget/file/FileChooserLocale.java)). Please note that Locale object must be passed during chooser creation and cannot be changed later. When not passed chooser is using default one.
+All chooser text can be changed by creating locale object ([FileChooserLocale](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserLocale.java)). Please note that Locale object must be passed during chooser creation and cannot be changed later. When not passed chooser is using default one.
 
 ## Multiple selection
 Chooser allow to select mutiple files. It is disabled by default, to enable it call:
@@ -71,7 +71,7 @@ Where **multiselectKey** value comes from LibGdx **Keys** class.
 ## Listener
 Chooser will fire listener functions when a file (or files) is selected or when a file selection has been canceled.
 
-[Listener](https://github.com/kotcrab/VisEditor/blob/master/UI/src/pl/kotcrab/vis/ui/widget/file/FileChooserListener.java) and its empty implementation: [FileChooserAdapater](https://github.com/kotcrab/VisEditor/blob/master/UI/src/pl/kotcrab/vis/ui/widget/file/FileChooserAdapter.java)
+[Listener](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserListener.java) and its empty implementation: [FileChooserAdapater](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserAdapter.java)
 
 Listener can be set and changed by calling:
 ```java

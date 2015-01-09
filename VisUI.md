@@ -11,7 +11,7 @@ VisUI is licensed under Apache2 license.
 Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](http://search.maven.org/#search|gav|1|g%3A%22pl.kotcrab.vis%22%20AND%20a%3A%22vis-ui%22).
 
 Open build.gradle in project root.
-In **ext** section under **allprojects** add:
+In ``ext`` section under ``allprojects`` add:
 ```grovy
 visuiVersion = '0.4.0'
 ```
@@ -29,12 +29,14 @@ compile "com.kotcrab.vis:vis-ui:$visuiVersion:sources"
 
 Refresh Gradle dependencies.
 
-**GdxDefinition.gwt.xml** and **GdxDefinitionSuperdev.gwt.xml** (only if you are using HTML)
+``GdxDefinition.gwt.xml`` and ``GdxDefinitionSuperdev.gwt.xml`` (only if you are using HTML)
 ```xml
 <inherits name='com.kotcrab.vis.vis-ui' />
 ```
 
-## LibGDX compatiblity
+**NOTE:** From version 0.4.0 VisUI is in ``com.kotcrab`` package, if you are updating from older version you will have to change your Gradle dependencies and imports. Also if you are using GWT update ``GdxDefinition.gwt.xml`` and ``GdxDefinitionSuperdev.gwt.xml`` files.
+
+## LibGDX compatibility
 Table bellows shows what version of LibGDX you need for your version of VisUI.
 
 | VisUI             | LibGDX              |

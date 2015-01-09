@@ -14,7 +14,7 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
-visuiVersion = '0.4.0'
+visuiVersion = '0.4.1'
 ```
 
 **Core dependency**
@@ -40,12 +40,12 @@ Refresh Gradle dependencies.
 ## LibGDX compatibility
 Table bellows shows what version of LibGDX you need for your version of VisUI.
 
-| VisUI             | LibGDX              |
-| ----------------- | ------------------- |
-| 0.2.0 and older   | 1.4.1               |
-| 0.3.0             | 1.5.0               |
-| 0.3.1, 0.4.0      | 1.5.2               |
-| 0.4.1-SNAPSHOT    | 1.5.2               |
+| VisUI              | LibGDX              |
+| ------------------ | ------------------- |
+| 0.2.0 and older    | 1.4.1               |
+| 0.3.0              | 1.5.0               |
+| 0.3.1, 0.4.0, 0.4.1| 1.5.2               |
+| 0.4.2-SNAPSHOT     | 1.5.2               |
 
 Using not matching versions may cause runtime exceptions.
 

@@ -18,3 +18,6 @@ validator.fileExists(projectRoot, "Project folder does not exist!");
 validator.fileExists(sourceLoc, projectRoot, "Source folder does not exist!");
 validator.fileExists(assetsLoc, projectRoot, "Assets folder does not exist!");
 ```
+
+## BasicFormValidator
+FormValidator uses functions that are not available on GWT (checking if file exist) that's why if you want your project to be GWT compatible use BasicFormValidator which provides only methods compatible with GWT.

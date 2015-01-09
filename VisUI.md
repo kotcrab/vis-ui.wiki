@@ -5,6 +5,7 @@ VisUI is licensed under Apache2 license.
 #####[Web demo!](http://vis.kotcrab.com/demo/ui)
 
 ![VisUI screenshot](http://dl.kotcrab.pl/github/vis/visui2.png)
+[Bigger version](http://dl.kotcrab.pl/github/vis/visui2.png)
 
 ##Adding VisUI to your project
 

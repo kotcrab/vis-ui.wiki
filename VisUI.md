@@ -45,7 +45,7 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 | 0.2.0 and older    | 1.4.1               |
 | 0.3.0              | 1.5.0               |
 | 0.3.1, 0.4.0, 0.4.1| 1.5.2               |
-| 0.4.2-SNAPSHOT     | 1.5.2               |
+| 0.4.2-SNAPSHOT     | 1.5.3               |
 
 Using not matching versions may cause runtime exceptions.
 

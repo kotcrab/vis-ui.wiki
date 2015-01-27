@@ -1,4 +1,4 @@
-DialogUtils is a utility class for displaying well... dialogs. It can display three types of dialog:
+DialogUtils is a utility class for displaying well... dialogs. It can display these types of dialog:
 * Standard confirmation dialog with OK button.
 * Error dialog with OK button.
 * Error dialog with OK button, and Details button. [Showcase](http://dl.kotcrab.pl/github/vis/viserrordialog.gif)

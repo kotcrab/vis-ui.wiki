@@ -20,7 +20,7 @@ As you can see tooltips are not part of actor (i.e. method like ``actor.setToolt
 Tooltip target can be changed by calling ``tooltip.setTarget(Actor newTarget)``, this will automatically detach tooltip from old target and attach it to new target.
 
 ### VisImageButton
-VisImageButton has constructor that allows to add tooltip along side with button icon, for example:
+VisImageButton has constructor that allows to add tooltip along side with button icon, for example (code from showcase):
 ```java
 VisImageButton exploreButton = new VisImageButton(Assets.getIcon("folder-open"), "Explore");
 VisImageButton settingsButton = new VisImageButton(Assets.getIcon("settings-view"), "Change view");

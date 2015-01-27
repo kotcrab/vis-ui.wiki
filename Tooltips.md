@@ -2,15 +2,24 @@
 
 Tooltips are widgets that appear bellow other widget after user hover mouse pointer on that other widget. [Showcase](http://dl.kotcrab.pl/github/vis/tooltips.gif)
 
-Tooltip can be attached to any actor, only one tooltip can be attached to actor at the same time.
+Tooltip can be attached to any actor, only one tooltip can be attached to actor at the same time.By default tooltip appears bellow actor, however if there is not enough space bellow actor tooltip will be displayed above it.
 
-Creating tooltip for label:
+Tooltip constuctors:
+```java
+//creates tooltip with provided text
+public Tooltip (Actor target, String text)
+
+//creates tooltip with custom provided actor as tooltip content
+public Tooltip (Actor target, Actor content)
+```
+
+Example, creating tooltip for ``VisLabel``:
 ```java
 VisLabel labelWithTooltip = new VisLabel("label with tooltip");
 new Tooltip(labelWithTooltip, "this label has a tooltip");
 ```
 
-Dettaching any tooltip from actor:
+Detaching any tooltip from actor:
 ```java
 Tooltip.removeTooltip(someActor)
 ```

@@ -11,7 +11,7 @@ VisUI is licensed under Apache2 license.
 
 ##Adding VisUI to your project
 
-Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](http://search.maven.org/#search|gav|1|g%3A%22pl.kotcrab.vis%22%20AND%20a%3A%22vis-ui%22).
+Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](http://search.maven.org/#search|gav|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-ui%22).
 
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:

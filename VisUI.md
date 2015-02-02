@@ -96,7 +96,7 @@ VisUI.setDefualtTitleAlign(int align)
 Calling this method does not affect windows that have been created before.
 
 ##Modifying skin
-[Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json, default.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/com/kotcrab/vis/ui) and load it by calling:
+[Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json and default.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/com/kotcrab/vis/ui) and load it by calling:
 ```java
 VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))
 ```

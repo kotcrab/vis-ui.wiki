@@ -39,7 +39,7 @@ Additionally you can set shortcut that will be displayed next to menu text, shor
 Please note that shortcuts are only decoration, listener won't be called if user will press key that you set for shortcut.
 
 # Menu and MenuBar
-MenuBar is a bar with menus displayed mostly on top of the stage. Constructor takes Stage.
+MenuBar is a bar with menus, usually displayed on top of the stage. Constructor takes Stage.
 
 #### Displaying
 Recommended way to add menu is:

@@ -1,8 +1,8 @@
 DialogUtils is a utility class for displaying well... dialogs. It can display these types of dialog:
 * Standard confirmation dialog with OK button.
-* Option dialog with buttons like Yes, No, Cancel.
-* Error dialog with OK button.
-* Error dialog with OK button, and Details button. [Showcase](http://dl.kotcrab.pl/github/vis/viserrordialog.gif)
+* Option dialog with buttons like Yes, No, Cancel
+* Error dialog with OK button
+* Error dialog with OK button, and Details button [Showcase](http://dl.kotcrab.pl/github/vis/viserrordialog.gif)
 * Input dialog [Screenshot](http://dl.kotcrab.pl/github/vis/inputdialog.png)
 * Input dialog with validator (see [VisValidableTextField](https://github.com/kotcrab/VisEditor/wiki/VisValidableTextField))
 

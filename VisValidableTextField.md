@@ -1,4 +1,4 @@
-VisValidableTextField is a text field that input can be validated, input validation is done by Validator. Text field can have any number of validators, if any of them return that input is invalid, field border is changed to red. [Demo](http://dl.kotcrab.pl/github/vis/valiabletextfield.gif)
+`VisValidableTextField` is a text field that input can be validated, input validation is done by implementation of `InputValidator`. Text field can have any number of validators, if any of them return that input is invalid, field border is changed to red. [Demo](http://dl.kotcrab.pl/github/vis/valiabletextfield.gif)
 
 Demo source:
 ```java
@@ -18,3 +18,14 @@ public class IntegerValidator implements InputValidator {
 	}
 }
 ```
+
+### Built-in validators
+
+The following validators are located in `Validators` class: (since VisUI 0.6.0)
+
+* `IntegerValidator`
+* `FloatValidator`
+* `GreaterThanValidator` (may also be used as greater or equal)
+* `LesserThanValidator` (may also be used as lesser or equal)
+
+One instance of `IntegerValidator` and `FloatValidator` may be shared between text fields. You can use static final fields `Validators.integers` and `Validators.floats`

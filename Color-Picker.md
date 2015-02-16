@@ -28,3 +28,7 @@ showPickerButton.addListener(new ChangeListener() {
 });
 
 ```
+
+
+### ColorUtils
+Class that provides unities to convert HSV to RGB color system and vice-versa.

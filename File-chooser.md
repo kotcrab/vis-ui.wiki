@@ -2,7 +2,7 @@ VisUI provides a file chooser widget.
  
 ![Screenshot](http://dl.kotcrab.pl/github/vis/filechooser.png)
 
-Chooser provides quick access to user home and desktop directory, quick access to drives partitions. User can add custom favorites that will appear bellow partitions list. Chooser is platform dependent and can be only used on desktop.
+Chooser provides quick access to user home and desktop directory, quick access to drives partitions and removable devices. User can add custom favorites that will appear bellow partitions list. Chooser is platform dependent and can be only used on desktop.
 
 File chooser should be created once and reused, if you reuse it will load much faster and it will remember last directory that user browsed.
 
@@ -31,7 +31,7 @@ selectFileButton.addListener(new ChangeListener() {
 ```
 
 ## Favorites storage
-Favorites are persistent so they have to be saved to a preferences file. If not changed file chooser will use default that may cause sharing favorites with other applications using VisUI. To avoid that call:
+Favorites must be persistent so they have to be saved to a preferences file. If not changed file chooser will use default that may cause sharing favorites with other applications using VisUI. To avoid that call:
 ```java
 FileChooser.setFavoritesPrefsName(String name)
 ```
@@ -95,4 +95,4 @@ File list showed in chooser can by filtered by setting a file filter. To set it 
 ```java
 chooser.setFilter(FileFilter filter)
 ```
-Default filters hidden files, and files that cannot be read (when in **OPEN** mode) or files that cannot be written to (when in **SAVE** mode)
+Default one filters hidden files, and files that cannot be read (when in **OPEN** mode) or files that cannot be written to (when in **SAVE** mode).

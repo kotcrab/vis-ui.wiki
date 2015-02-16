@@ -1,5 +1,6 @@
 DialogUtils is a utility class for displaying well... dialogs. It can display these types of dialog:
 * Standard confirmation dialog with OK button.
+* Option dialog with buttons like Yes, No, Cancel.
 * Error dialog with OK button.
 * Error dialog with OK button, and Details button. [Showcase](http://dl.kotcrab.pl/github/vis/viserrordialog.gif)
 * Input dialog [Screenshot](http://dl.kotcrab.pl/github/vis/inputdialog.png)
@@ -18,6 +19,9 @@ showErrorDialog (Stage stage, String text, Exception exception)
 
 //with custom details
 showErrorDialog (Stage stage, String text, String details)
+
+//option dialog (return OptionDialog because you may want to change buttons text)
+OptionDialog showOptionDialog (Stage stage, String title, String text, OptionDialogType type, final OptionDialogListener listener)
 ```
 
 Input dialog examples:

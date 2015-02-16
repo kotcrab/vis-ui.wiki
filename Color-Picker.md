@@ -9,6 +9,7 @@ Color picker is a heavy widget and should be reused whenever possible, picker un
 
 Usage:
 ```java
+//picker creation
 ColorPicker picker = new ColorPicker(new ColorPickerAdapter() {
 	@Override
 	public void finished (Color newColor) {
@@ -21,6 +22,7 @@ ColorPicker picker = new ColorPicker(new ColorPickerAdapter() {
 showPickerButton.addListener(new ChangeListener() {
 	@Override
 	public void changed (ChangeEvent event, Actor actor) {
+                //displaying picker with fade in animation
 		getStage().addActor(picker.fadeIn());
 	}
 });

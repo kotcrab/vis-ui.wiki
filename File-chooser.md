@@ -1,4 +1,6 @@
-VisUI provides a file chooser widget. [Screenshot](http://dl.kotcrab.pl/github/vis/filechooser.png)
+VisUI provides a file chooser widget.
+ 
+![Screenshot](http://dl.kotcrab.pl/github/vis/filechooser.png)
 
 Chooser provides quick access to user home and desktop directory, quick access to drives partitions. User can add custom favorites that will appear bellow partitions list. Chooser is platform dependent and can be only used on desktop.
 

@@ -38,10 +38,10 @@ FileChooser.setFavoritesPrefsName(String name)
 Where name is your program package for example: com.seriouscompay.seriousprogram
 
 ## Mode
-When creating file chooser you must pass mode that it will use, there are two possibilities **Mode.SAVE** and **Mode.OPEN**. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in **SAVE** mode.
+When creating file chooser you must pass mode that it will use, there are two possibilities ``Mode.SAVE`` and ``Mode.OPEN``. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in ``SAVE`` mode.
 
 ## Selection mode
-The following selection modes are available: **FILES, DIRECTORIES, FILES_AND_DIRECTORIES**. Please note that if dialog is in DIRECTORIES mode files still will be displayed, if user tries to select file, error message will be showed. Default is **SelectionMode.FILES**.
+The following selection modes are available: ``FILES, DIRECTORIES, FILES_AND_DIRECTORIES``. Please note that if dialog is in DIRECTORIES mode files still will be displayed, if user tries to select file, error message will be showed. Default is ``SelectionMode.FILES``.
 
 ## Current directory
 Default folder that will chooser display after creation is user home directory, this can be changed by calling:
@@ -53,22 +53,22 @@ chooser.setDirectory(File)
 chooser.setDirectory(FileHandle)
 ```
 
-String path will be tried to resolved using absolute FileHandle. Same for passing File (**dir.getAbsolutePath()** is called)
+String path will be tried to resolved using absolute FileHandle. Same for passing File (``dir.getAbsolutePath()`` is called)
 
 ## Locale
 All chooser text can be changed by creating locale object ([FileChooserLocale](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserLocale.java)). Please note that Locale object must be passed during chooser creation and cannot be changed later. When not passed chooser is using default one.
 
 ## Multiple selection
-Chooser allow to select mutiple files. It is disabled by default, to enable it call:
+Chooser allow to select multiple files. It is disabled by default, to enable it call:
 ```java
 chooser.setMultiselectionEnabled(true)
 ```
 
-To select multiple files you need to press a key on keyboard, default is **Keys.CONTROL_LEFT**, to change it call:
+To select multiple files you need to press a key on keyboard, default is ``Keys.CONTROL_LEFT``, to change it call:
 ```java
 chooser.setMultiselectKey (int multiselectKey)
 ```
-Where **multiselectKey** value comes from LibGdx **Keys** class.
+Where **multiselectKey** value comes from LibGDX ``Keys`` class.
 
 ## Listener
 Chooser will fire listener functions when a file (or files) is selected or when a file selection has been canceled.
@@ -80,7 +80,7 @@ Listener can be set and changed by calling:
 chooser.setListener(FileChooserListener listener)
 ```
 
-Listener has two **selected()** methods:
+Listener has two ``selected(...)`` methods:
 ```java
 public void selected (Array<FileHandle> files);
 public void selected (FileHandle file);
@@ -95,4 +95,4 @@ File list showed in chooser can by filtered by setting a file filter. To set it 
 ```java
 chooser.setFilter(FileFilter filter)
 ```
-Default one filters hidden files, and files that cannot be read (when in **OPEN** mode) or files that cannot be written to (when in **SAVE** mode).
+Default one filters hidden files, and files that cannot be read (when in ``OPEN`` mode) or files that cannot be written to (when in ``SAVE`` mode).

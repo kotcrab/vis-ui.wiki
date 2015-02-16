@@ -35,7 +35,7 @@ Favorites must be persistent so they have to be saved to a preferences file. If 
 ```java
 FileChooser.setFavoritesPrefsName(String name)
 ```
-Where name is your program package for example: com.seriouscompay.seriousprogram
+Where name is your program package for example: ``com.seriouscompay.seriousprogram``
 
 ## Mode
 When creating file chooser you must pass mode that it will use, there are two possibilities ``Mode.SAVE`` and ``Mode.OPEN``. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in ``SAVE`` mode.
@@ -68,7 +68,7 @@ To select multiple files you need to press a key on keyboard, default is ``Keys.
 ```java
 chooser.setMultiselectKey (int multiselectKey)
 ```
-Where **multiselectKey** value comes from LibGDX ``Keys`` class.
+Where ``multiselectKey`` value comes from LibGDX ``Keys`` class.
 
 ## Listener
 Chooser will fire listener functions when a file (or files) is selected or when a file selection has been canceled.

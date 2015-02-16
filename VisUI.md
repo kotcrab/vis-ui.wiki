@@ -1,4 +1,4 @@
-VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library contains scene2d.ui skin and custom UI widget classes to provide some extra functionality like focus borders, background change on over and click, etc. **This is not an UI editor**
+VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library contains scene2d.ui skin, useful widgets like color picker and file chooser, it also contains modified scene2d.ui widgets to provide some extra functionality like focus borders, background change on over and click, etc. **This is not an UI editor**
 
 VisUI is licensed under Apache2 license.
 
@@ -93,7 +93,7 @@ Default title align for VisWindow and VisDialog is `Align.left` this can be chan
 ```java
 VisUI.setDefualtTitleAlign(int align)
 ```
-Calling this method does not affect windows that have been created before.
+Calling this method does not affect windows that have been already created.
 
 ##Modifying skin
 [Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json and default.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/com/kotcrab/vis/ui) and load it by calling:

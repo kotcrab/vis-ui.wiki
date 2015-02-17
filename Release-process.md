@@ -1,0 +1,9 @@
+VisUI:
+
+1. Change pom.xml version: remove SNAPSHOT
+2. Check VisUI.version
+3. Do mvn clean deploy -P release
+4. Go to Sonatype, do release
+5. Update pom.xml with next version with SNAPSHOT
+6. Update VisUI.version
+7. Update CHANGES

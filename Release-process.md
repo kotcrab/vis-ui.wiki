@@ -7,4 +7,5 @@ VisUI:
 5. Update pom.xml with next version with SNAPSHOT
 6. Update VisUI.version
 7. Update CHANGES
-8. Update Github Wiki Page
+8. Commit changes
+9. Update Github Wiki Page

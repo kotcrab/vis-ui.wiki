@@ -9,3 +9,4 @@ VisUI:
 7. Update CHANGES
 8. Commit changes
 9. Update Github Wiki Page
+10. Do new snapshot deploy

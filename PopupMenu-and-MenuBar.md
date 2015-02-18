@@ -27,7 +27,7 @@ menu.setAutoRemove (true)
 ```
 Alternatively you can use **PopupMenu (boolean autoRemove)** constructor.
 
-Even if auto remove is enabled menu won't be removed if user clicked inside menu, that means clicking on menu items doesn't remove menu automatically. If you want to remove menu on menu item click you have to do that from menu item listener.
+Even if auto remove is enabled menu won't be removed if user clicked inside menu, that means clicking on menu items doesn't remove menu automatically. If you want to remove menu on menu item click you have to do that from menu item listener. However if you are using ``MenuBar`` then you don't have to do it, because ``MenuBar`` manages displaying and hiding it for you.
 
 # MenuItem
 MenuItem is a component that is displayed inside PopupMenu. It provides various constructors, that allows to construct MenuItem with text only, or with text and a icon. There are also constructors that takes ChangeListener along with text and icon. Best icon size is 22x22px.

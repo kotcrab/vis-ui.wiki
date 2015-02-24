@@ -13,4 +13,4 @@ collapseButton.addListener(new ChangeListener() {
 });
 ```
 
-[Another example (from demo gif)](https://github.com/kotcrab/VisEditor/blob/master/UI/test/com/kotcrab/vis/ui/test/TestCollapsible.java)
+[Another example (from demo gif)](https://github.com/kotcrab/VisEditor/blob/master/UI/test/com/kotcrab/vis/ui/test/manual/TestCollapsible.java)

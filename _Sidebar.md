@@ -9,6 +9,6 @@
    * [[FormValidator]]
  * [[DialogUtils]]
  * [[Tooltips]]
-* Misc
+* Miscellaneous
  * [[Release Process]]
  * [[Development Environment Setup]]

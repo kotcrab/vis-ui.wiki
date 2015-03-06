@@ -3,6 +3,7 @@
 Just import VisUI, VisEditor, VisRuntime projects via Maven integration in your IDE
 
 ### Resolving VisEditor and VisRuntime Spine dependency
+(not required for now)
 
 1.Clone https://github.com/EsotericSoftware/spine-runtimes repo <br>
 2.Import spine-libgdx project to Eclipse (use 'existing Eclipse project') <br>

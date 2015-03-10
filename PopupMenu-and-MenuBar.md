@@ -21,14 +21,16 @@ menu.remove ()
 Removed menu can be reused later. Method is called remove and not hide because the menu is actually completely removed from stage and not only hidden.
 
 #### Auto remove
+**WARNING:** From 0.7.0 `autoRemove` must be enabled during PopupMenu construction
+
 Menus can also be removed automatically if user clicked outside it, that feature is disabled by default. To enable it call:
 ```java
 menu.setAutoRemove (true) 
 ```
-Alternatively you can use **PopupMenu (boolean autoRemove)** constructor.
+Alternatively you can use `PopupMenu (boolean autoRemove)` constructor.
 
 Even if auto remove is enabled menu won't be removed if user clicked inside menu, that means clicking on menu items doesn't remove menu automatically. If you want to remove menu on menu item click you have to do that from menu item listener. However if you are using ``MenuBar`` then you don't have to do it, because ``MenuBar`` manages displaying and hiding it for you. <br>
-**WARNING: That behavior was changed in 0.7.0, now when auto remove is enabled and menu item was clicked, menu will remove itself. New behavior can be overridden by calling `addItem(MenuItem item, boolean autoRemove)`, however calling this for Menu will cause `UnsupportedOperationException`**
+**WARNING: That behavior was changed in 0.7.0, now when auto remove is enabled and menu item was clicked, menu will remove itself. If for some reason you would like to disable auto remove for single MenuItem, you can call event.stop() from that MenuItem change listener.**
 
 # MenuItem
 MenuItem is a component that is displayed inside PopupMenu. It provides various constructors, that allows to construct MenuItem with text only, or with text and a icon. There are also constructors that takes ChangeListener along with text and icon. Best icon size is 22x22px.

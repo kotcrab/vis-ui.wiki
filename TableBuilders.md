@@ -1,7 +1,6 @@
 Table builders allows to create complex tables using one table and without need to deal with colspan.
 
 ![](http://dl.kotcrab.com/github/vis/builders.png)
-[Source]https://github.com/kotcrab/VisEditor/blob/master/UI/test/com/kotcrab/vis/ui/test/manual/TestBuilders.java)
 
 Depending on table builder implementation, output table can be constructed in different way, pre made implementations are:
 * StandardTableBuilder
@@ -12,4 +11,4 @@ Depending on table builder implementation, output table can be constructed in di
 
 Because that part of code wasn't written by me (Kotcrab) it is very good documented, so I'm sure you will manage ;)
 
-[Example Usage]https://github.com/kotcrab/VisEditor/blob/master/UI/test/com/kotcrab/vis/ui/test/manual/TestBuilders.java)
+[Example usage](https://github.com/kotcrab/VisEditor/blob/master/UI/test/com/kotcrab/vis/ui/test/manual/TestBuilders.java)

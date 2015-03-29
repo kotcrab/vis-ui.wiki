@@ -28,4 +28,4 @@ The following validators are located in `Validators` class: (since VisUI 0.6.0)
 * `GreaterThanValidator` (may also be used as greater or equal)
 * `LesserThanValidator` (may also be used as lesser or equal)
 
-One instance of `IntegerValidator` and `FloatValidator` may be shared between text fields. You can use static final fields `Validators.integers` and `Validators.floats`.
+One instance of validator may be shared between text fields. You can use static final fields `Validators.INTEGERS` and `Validators.FLOATS`.

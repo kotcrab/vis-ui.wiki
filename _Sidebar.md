@@ -10,6 +10,8 @@
  * [[DialogUtils]]
  * [[Number Selector]]
  * [[Tooltips]]
+ * [[TableBuilders]]
+ * [[TabbedPane]]
 * Miscellaneous
  * [[Release Process]]
  * [[Development Environment Setup]]

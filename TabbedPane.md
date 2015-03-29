@@ -1,4 +1,4 @@
-TabbedPane is a well... tabbed pane like you can see in your browser or almost any text editor. 
+TabbedPane is a well... tabbed pane like you can see in your browser or almost any text editor. TabbedPane is available since VisUI 0.7.0
 
 ![](http://dl.kotcrab.com/github/vis/tabbedpane.png)
 

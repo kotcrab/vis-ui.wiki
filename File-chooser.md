@@ -41,10 +41,10 @@ Where name is your program package for example: ``com.seriouscompay.seriousprogr
 When creating file chooser you must pass mode that it will use, there are two possibilities ``Mode.SAVE`` and ``Mode.OPEN``. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in ``SAVE`` mode.
 
 ## Selection mode
-The following selection modes are available: ``FILES, DIRECTORIES, FILES_AND_DIRECTORIES``. Please note that if dialog is in DIRECTORIES mode files still will be displayed, if user tries to select file, error message will be showed. Default is ``SelectionMode.FILES``.
+The following selection modes are available: ``FILES, DIRECTORIES, FILES_AND_DIRECTORIES``. Please note that if dialog is in `DIRECTORIES` mode files still will be displayed, if user tries to select file, error message will be showed. Default selection mode is ``SelectionMode.FILES``.
 
 ## Current directory
-Default folder that will chooser display after creation is user home directory, this can be changed by calling:
+Default folder that chooser will display is user home directory, this can be changed by calling:
 ```java
 chooser.setDirectory(String)
 
@@ -56,7 +56,7 @@ chooser.setDirectory(FileHandle)
 String path will be tried to resolved using absolute FileHandle. Same for passing File (``dir.getAbsolutePath()`` is called)
 
 ## Locale
-All chooser text can be changed by creating locale object ([FileChooserLocale](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserLocale.java)). Please note that Locale object must be passed during chooser creation and cannot be changed later. When not passed chooser is using default one.
+Since 0.7.0, I18NBundles are used for managing chooser texts, please refer to [[I18N Guide|VisUI-I18N]]
 
 ## Multiple selection
 Chooser allow to select multiple files. It is disabled by default, to enable it call:
@@ -66,9 +66,15 @@ chooser.setMultiselectionEnabled(true)
 
 To select multiple files you need to press a key on keyboard, default is ``Keys.CONTROL_LEFT``, to change it call:
 ```java
-chooser.setMultiselectKey (int multiselectKey)
+chooser.setMultiselectKey (int)
 ```
-Where ``multiselectKey`` value comes from LibGDX ``Keys`` class.
+
+You can also do group selection on files, default key is ``Keys.SHIFT_LEFT``, to change it call:
+```java
+setGroupMultiselectKey (int)
+```
+
+Where int is value from LibGDX ``Keys`` class.
 
 ## Listener
 Chooser will fire listener functions when a file (or files) is selected or when a file selection has been canceled.

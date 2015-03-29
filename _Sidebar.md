@@ -12,7 +12,7 @@
  * [[Tooltips]]
  * [[TableBuilders]]
  * [[TabbedPane]]
- * [[I18N|VisUI I18N]
+ * [[I18N|VisUI I18N]]
 * Miscellaneous
  * [[Release Process]]
  * [[Development Environment Setup]]

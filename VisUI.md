@@ -89,7 +89,7 @@ VisTable allows to easily set default spacing for vis components, construct it l
 VisTable table = new VisTable(true);
 ```
 
-VisTable also allows adding vertical and horizontl separators to table:
+VisTable also allows adding vertical and horizontal separators to table:
 ```java
 table.addSeparator() //horizontal
 table.addSeparator(true) //vertical

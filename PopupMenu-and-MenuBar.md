@@ -1,4 +1,4 @@
-VisUI provides PopupMenu and MenuBar widgets. Currently menus cannot have submenus.
+VisUI provides PopupMenu and MenuBar widgets. Since 0.7.0 submenus are supported. Menu automatically hides itself when menu item was clicked.
 
 ![PopupMenu screenshot](http://dl.kotcrab.pl/github/vis/popupmenu.png)
 
@@ -20,20 +20,8 @@ menu.remove ()
 
 Removed menu can be reused later. Method is called remove and not hide because the menu is actually completely removed from stage and not only hidden.
 
-#### Auto remove
-**WARNING:** From 0.7.0 `autoRemove` must be enabled during PopupMenu construction
-
-Menus can also be removed automatically if user clicked outside it, that feature is disabled by default. To enable it call:
-```java
-menu.setAutoRemove (true) 
-```
-Alternatively you can use `PopupMenu (boolean autoRemove)` constructor.
-
-Even if auto remove is enabled menu won't be removed if user clicked inside menu, that means clicking on menu items doesn't remove menu automatically. If you want to remove menu on menu item click you have to do that from menu item listener. However if you are using ``MenuBar`` then you don't have to do it, because ``MenuBar`` manages displaying and hiding it for you. <br>
-**WARNING: That behavior was changed in 0.7.0, now when auto remove is enabled and menu item was clicked, menu will remove itself. If for some reason you would like to disable auto remove for single MenuItem, you can call event.stop() from that MenuItem change listener.**
-
 # MenuItem
-MenuItem is a component that is displayed inside PopupMenu. It provides various constructors, that allows to construct MenuItem with text only, or with text and a icon. There are also constructors that takes ChangeListener along with text and icon. Best icon size is 22x22px.
+MenuItem is a component that is displayed inside PopupMenu. It provides various constructors, that allows to construct MenuItem with text only, or with text and a icon. There are also constructors that takes ``ChangeListener`` along with text and icon. Best icon size is 22x22px.
 
 Listener is called when button has been clicked.
 
@@ -41,8 +29,18 @@ Listener is called when button has been clicked.
 Additionally you can set shortcut that will be displayed next to menu text, shortcut text is gray and is right aligned (see screenshot above). **setShortcut()** method can take int value from LibGDX Keys class or custom text. This methods returns current MenuItem for the purpose of chaining method together.
 Please note that shortcuts are only decoration, listener won't be called if user will press key that you set for shortcut.
 
+#### Submenus
+
+To create a submenu you have to create a standard PopupMenu and then assign it to a menu item.
+To include submenu in parent menu you have to set it for a menu item in that parent menu:
+```java
+menuItem.setSubMenu(somePopupMenu);
+```
+After that menu item will automatically display submenu when user moves mouse pointer over that item.
+You can have as many nested submenus as you want.
+
 # Menu and MenuBar
-MenuBar is a bar with menus, usually displayed on top of the stage. Constructor takes Stage.
+MenuBar is a bar with menus, usually displayed on top of the stage.
 
 #### Displaying
 Recommended way to add menu is:
@@ -58,4 +56,3 @@ To add menu to MenuBar call:
 menuBar.addMenu(Menu menu)
 ```
 The only difference between Menu and PopupMenu is that Menu constructor takes title, that will be used on MenuBar. You can add MenuItems and separators same way you added them to PopupMenu.
-

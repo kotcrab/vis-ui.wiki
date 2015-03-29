@@ -11,8 +11,9 @@ VisUI is licensed under Apache2 license meaning that you can use it for free in 
 
 ##Adding VisUI to your project
 
-Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](http://search.maven.org/#search|gav|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-ui%22).
+Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](http://search.maven.org/#search|gav|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-ui%22). If you are creating new project, you can use gdx-setup to automatically add VisUI for you. (press 'Show Third Party Extension' button)
 
+#### Manual Gradle setup: 
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
@@ -23,7 +24,6 @@ visuiVersion = '0.7.1'
 ```groovy
 compile "com.kotcrab.vis:vis-ui:$visuiVersion"
 ```
-
 
 **HTML dependency**
 ```groovy
@@ -89,6 +89,12 @@ VisTable allows to easily set default spacing for vis components, construct it l
 VisTable table = new VisTable(true);
 ```
 
+VisTable also allows adding vertical and horizontl separators to table:
+```java
+table.addSeparator() //horizontal
+table.addSeparator(true) //vertical
+```
+
 ##Default title align
 Default title align for VisWindow and VisDialog is `Align.left` this can be changed by calling:
 ```java
@@ -97,7 +103,7 @@ VisUI.setDefualtTitleAlign(int align)
 Calling this method does not affect windows that have been already created.
 
 ##Modifying skin
-[Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json and default.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/com/kotcrab/vis/ui) and load it by calling:
+[Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/ui_skin_raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json, default.fnt and font-small.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/com/kotcrab/vis/ui) and load it by calling:
 ```java
 VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))
 ```

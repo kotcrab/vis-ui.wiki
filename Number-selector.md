@@ -4,6 +4,7 @@ Number selector allows user to select number between specified values. User can 
 
 Example usage:
 ``` Java
+//initial value: 0, min value: 0, max value: 100, step: 1
 NumberSelector selector = new NumberSelector("number selector:", 0, 0, 100, 1);
 selector.addChangeListener(new NumberSelectorListener() {
 	@Override

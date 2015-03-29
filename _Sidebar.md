@@ -8,6 +8,7 @@
  * [[Validable text field|VisValidableTextField]]
    * [[FormValidator]]
  * [[DialogUtils]]
+ * [[Number Selector]]
  * [[Tooltips]]
 * Miscellaneous
  * [[Release Process]]

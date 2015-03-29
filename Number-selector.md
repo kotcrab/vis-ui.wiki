@@ -1,0 +1,14 @@
+![Number selector](http://dl.kotcrab.com/github/vis/numberselector.png)
+
+Number selector allows user to select number between specified values. User can change current number via buttons, mouse wheel and via entering the number by keyboard.
+
+Example usage:
+``` Java
+NumberSelector selector = new NumberSelector("number selector:", 0, 0, 100, 1);
+selector.addChangeListener(new NumberSelectorListener() {
+	@Override
+	public void changed (int number) {
+		//do something on change
+	}
+});
+```

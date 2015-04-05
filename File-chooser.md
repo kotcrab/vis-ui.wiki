@@ -9,6 +9,8 @@ File chooser should be created once and reused, if you reuse it will load much f
 ## Simple example
 
 ```java
+//somewhere during app loading (see below at "Favorites storage" for explanation)
+FileChooser.setFavoritesPrefsName("com.your.package.here");
 
 //chooser creation
 fileChooser = new FileChooser(Mode.OPEN);

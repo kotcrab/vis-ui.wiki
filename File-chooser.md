@@ -39,6 +39,8 @@ FileChooser.setFavoritesPrefsName(String name)
 ```
 Where name is your program package for example: ``com.seriouscompay.seriousprogram``
 
+If you don't do it, you will get warning printed to console.
+
 ## Mode
 When creating file chooser you must pass mode that it will use, there are two possibilities ``Mode.SAVE`` and ``Mode.OPEN``. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in ``SAVE`` mode.
 

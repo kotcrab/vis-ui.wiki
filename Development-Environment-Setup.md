@@ -21,4 +21,3 @@ Just import VisUI, VisEditor, VisRuntime projects via Maven integration in your 
 ```
 
 6.Execute `mvn install` from terminal<br>
-7.Ask yourself why Spine runtime is not in Maven Central Repository

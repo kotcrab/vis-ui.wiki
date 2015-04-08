@@ -4,6 +4,8 @@ VisUI is licensed under Apache2 license meaning that you can use it for free in 
 
 ##### See what's new in [VisUI 0.7.1](http://kotcrab.com/blog/2015/03/28/visui-071-released/)
 
+##### [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/UI/CHANGES) file (definitely read before updating!)
+
 #####[Web demo!](http://vis.kotcrab.com/demo/ui)
 
 ![VisUI screenshot](http://dl.kotcrab.pl/github/vis/visui2.png)
@@ -52,6 +54,7 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 | 0.7.2-SNAPSHOT     | 1.5.5               |
 
 Using not matching versions may cause runtime exceptions.
+##### [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/UI/CHANGES) file (definitely read before updating!)
 
 ##Usage
 

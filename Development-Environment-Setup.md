@@ -7,12 +7,12 @@ VisEditor uses Maven as it's build system. If you want to run editor without IDE
 
 Launching first time:
 ```
-E:\Git\VisEditor> mvn package -Peditor-plugin-jar
-E:\Git\VisEditor> cd Editor
-E:\Git\VisEditor\Editor> mvn exec:java
+E:\SomeFolder\VisEditor> mvn package -Peditor-plugin-jar
+E:\SomeFolder\VisEditor> cd Editor
+E:\SomeFolder\VisEditor\Editor> mvn exec:java
 ```
 
 Launching if nothing outside Editor folder was modified: (Editor source can be modified between launches but if you change something in runtime, ui or plugins you will execute same commands as during first launch)
 ```
-E:\Git\VisEditor\Editor> mvn exec:java
+E:\SomeFolder\VisEditor\Editor> mvn exec:java
 ```

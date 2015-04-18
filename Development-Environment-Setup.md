@@ -3,7 +3,9 @@
 Just import VisParent projects via Maven integration in your IDE. It should automatically import dependant project: VisUI, VisRuntime, VisEditor and 2 plugins: Spine and SpineRuntime. If that won't happen just import project one by one.
 
 ### Launching VisEditor from command line via Maven
-VisEditor uses Maven as it's build system. If you want to run editor without IDE you will have to install Maven 3.2.2 or newer. Command `mvn` must be available from command line. Start by cloning repository or by downloading zip file.
+VisEditor uses Maven for its build system. If you want to run editor without IDE you will have to install Maven. Command `mvn` must be available from command line. 
+
+Start by cloning repository or by downloading zip file.
 
 Launching first time:
 ```
@@ -12,7 +14,7 @@ E:\SomeFolder\VisEditor> cd Editor
 E:\SomeFolder\VisEditor\Editor> mvn exec:java
 ```
 
-Launching if nothing outside Editor folder was modified: (Editor source can be modified between launches but if you change something in runtime, ui or plugins you will execute same commands as during first launch)
+Launching if nothing outside editor folder was modified: (editor source can be modified between launches but if you change something in runtime, ui or plugins you will execute same commands as during first launch)
 ```
 E:\SomeFolder\VisEditor\Editor> mvn exec:java
 ```

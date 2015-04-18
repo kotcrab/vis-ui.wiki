@@ -13,6 +13,7 @@ E:\SomeFolder\VisEditor> mvn package -Peditor-plugin-jar
 E:\SomeFolder\VisEditor> cd Editor
 E:\SomeFolder\VisEditor\Editor> mvn exec:java
 ```
+First launch will take more time, Maven will have to download all required dependencies.
 
 Launching if nothing outside editor folder was modified: (editor source can be modified between launches but if you change something in runtime, ui or plugins you will execute same commands as during first launch)
 ```

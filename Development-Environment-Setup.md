@@ -1,23 +1,18 @@
 ### Setting up VisEditor development environment
 
-Just import VisUI, VisEditor, VisRuntime projects via Maven integration in your IDE
+Just import VisParent projects via Maven integration in your IDE. It should automatically import dependant project: VisUI, VisRuntime, VisEditor and 2 plugins: Spine and SpineRuntime. If that won't happen just import project one by one.
 
-### Resolving VisEditor and VisRuntime Spine dependency
-(not required for now)
+### Launching VisEditor from terminal via Maven
+VisEditor uses Maven as it's build system. If you want to run editor without IDE you will have to install Maven 3.2.2 or newer. Command `mvn` must be available from command line. Start by cloning repository or by downloading zip file.
 
-1.Clone https://github.com/EsotericSoftware/spine-runtimes repo <br>
-2.Import spine-libgdx project to Eclipse (use 'existing Eclipse project') <br>
-4.Right-click on project, `Configure` -> `Convert to Maven project`. Set version to `1.0.0`, click Finish. <br>
-5.Open pom.xml add dependency (change version to current newest): <br>
-
-```java
-<dependencies>
-	<dependency>
-		<groupId>com.badlogicgames.gdx</groupId>
-		<artifactId>gdx</artifactId>
-		<version>1.5.4</version>
-	</dependency>
-</dependencies>
+Launching first time:
+```
+E:\Git\VisEditor> mvn package -Peditor-plugin-jar
+E:\Git\VisEditor> cd Editor
+E:\Git\VisEditor\Editor> mvn exec:java
 ```
 
-6.Execute `mvn install` from terminal<br>
+Launching if nothing outside Editor folder was modified: (Editor source can be modified between launches but if you change something in runtime, ui or plugins you will execute same commands as during first launch)
+```
+E:\Git\VisEditor\Editor> mvn exec:java
+```

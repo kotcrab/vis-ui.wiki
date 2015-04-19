@@ -48,7 +48,7 @@ public class TestTab extends Tab {
 }
 ```
 then to add it to pane just do:
-```
+```java
 tabbedPane.add(new TestTab());
 // -- OR --
 tabbedPane.insert(index, new TestTab());

@@ -6,6 +6,7 @@ Except boring features like adding, removing, inserting tabs you can do: marking
 
 ### Displaying tab content
 TabbedPane doesn't manage displaying tab content for you, you have to do it manually. This approach gives more flexibility. TabbedPane#getTable() returns ONLY table for tab switcher:
+
 ![](http://dl.kotcrab.com/github/vis/tabswitcher.png)
 
 To display current content tab you have to add listener to TabbedPane and when tab was switched you have to get tab content table (tab.getContentTable()) and add it to some other table what will display tab view.
@@ -21,4 +22,34 @@ tabbedPane.addListener(new TabbedPaneAdapter(){
         someOtherTable.add(content).expand().fill();
     }
 });
+```
+
+### Example new tab code
+```java
+public class TestTab extends Tab {
+	Table content = new Table();
+
+	public TestTab () {
+		super(false, true); //tab is not savable, tab is closeable by user
+
+		content.add(new VisLabel("Some widget"));
+		//content.add(...)
+	}
+
+	@Override
+	public String getTabTitle () {
+		return "Test Tab";
+	}
+
+	@Override
+	public Table getContentTable () {
+		return content;
+	}
+}
+```
+then to add it to pane just do:
+```
+tabbedPane.add(new TestTab());
+// -- OR --
+tabbedPane.insert(index, new TestTab());
 ```

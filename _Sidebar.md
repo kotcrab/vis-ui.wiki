@@ -14,5 +14,6 @@
  * [[TabbedPane]]
  * [[I18N|VisUI I18N]]
 * Miscellaneous
+ * [[IRC Server]]
  * [[Release Process]]
  * [[Development Environment Setup]]

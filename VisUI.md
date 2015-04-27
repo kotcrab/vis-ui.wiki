@@ -111,6 +111,3 @@ Calling this method does not affect windows that have been already created.
 ```java
 VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))
 ```
-
-## IRC Server
-If you need help, have an idea or you want to report a bug then join our IRC server: **#vis** on **irc.kotcrab.com** or click [here](irc.kotcrab.com) for online IRC client. Please note that I (Kotcrab) may not be always available there.

@@ -14,7 +14,7 @@ Intellij IDEA is recommend IDE for Vis development. This section will explain ho
 1. Create new `Application` launch configuration.
 2. Set main class to `com.kotcrab.vis.editor.ui.EditorFrame`.
 4. Set VM options to `-Dfile.encoding=UTF-8`.
-5. In field 'Use classpath of module` select `vis-editor`
+5. In field `Use classpath of module` select `vis-editor`
 6. Save configuration and launch, use this configuration for future launches.
 
 ##### Launching Editor for built-in plugin development
@@ -31,14 +31,14 @@ Plugin development requires to put plugins jars in `root/Editor/target/plugins` 
 ##### Launching VisUI demo
 1. Create new `Application` launch configuration.
 2. Set main class to `com.kotcrab.vis.ui.test.manual.TestLauncher`.
-5. In field 'Use classpath of module` select `vis-ui`
-6. Save configuration and launch, use this configuration for future launches.
+3. In field `Use classpath of module` select `vis-ui`
+4. Save configuration and launch, use this configuration for future launches.
 
 ##### Launching VisLauncher
 1. Create new `Application` launch configuration.
 2. Set main class to `com.kotcrab.vis.launcher.Main`.
-5. In field 'Use classpath of module` select `vis-launcher`
-6. Save configuration and launch, use this configuration for future launches.
+3. In field `Use classpath of module` select `vis-launcher`
+4. Save configuration and launch, use this configuration for future launches.
 
 ### Launching VisEditor from command line
 VisEditor uses Maven for its build system. If you want to run editor without IDE you will need Maven. Command `mvn` must be available from command line. 

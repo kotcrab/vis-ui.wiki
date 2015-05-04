@@ -1,1 +1,1 @@
-If you need help, have an idea or you want to report a bug then join our IRC server: **#vis** on **irc.kotcrab.com** or click [here](http://irc.kotcrab.com) for online IRC client. Please note that I (Kotcrab) may not be always available there.
+If you need help, have an idea or you want to report a bug then join our IRC channel: **#viseditor** on **irc.freenode.net.**. Please note that I (Kotcrab) may not be always available there.

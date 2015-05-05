@@ -1,7 +1,5 @@
 # Table of Contents
 
-* VisEditor
- * [[Quick Start]]
 * [[VisUI]]
  * [[File chooser]]
  * [[Color picker]]

@@ -82,6 +82,8 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | VisSplitPane  | SplitPane           |
 | VisTextArea   | TextArea            |
 | VisTextButton | TextButton          |
+| VisImageTextButton | ImageTextButton |
+| VisImageButton | ImageButton        |
 | VisTextField  | TextField           |
 | VisTree       | Tree                |
 | VisWindow     | Window              |

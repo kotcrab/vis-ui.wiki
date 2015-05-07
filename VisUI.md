@@ -39,8 +39,6 @@ Refresh Gradle dependencies.
 <inherits name='com.kotcrab.vis.vis-ui' />
 ```
 
-**NOTE:** From version 0.4.0 VisUI is in ``com.kotcrab`` package, if you are updating from older version you will have to change your Gradle dependencies and imports. Also if you are using GWT update ``GdxDefinition.gwt.xml`` and ``GdxDefinitionSuperdev.gwt.xml`` files.
-
 **NOTE for VisUI 0.7.2 and VisUI 0.7.3:** Those version cannot be used due to invalid POM file.
 
 ## LibGDX compatibility
@@ -48,8 +46,6 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 
 | VisUI              | LibGDX              |
 | ------------------ | ------------------- |
-| 0.3.0              | 1.5.0               |
-| 0.4.1              | 1.5.2               |
 | 0.5.1              | 1.5.3               |
 | 0.6.1              | 1.5.4               |
 | 0.7.1              | 1.5.5               |

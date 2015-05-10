@@ -3,7 +3,7 @@ VisUI provides PopupMenu and MenuBar widgets. Since 0.7.0 submenus are supported
 ![PopupMenu screenshot](http://dl.kotcrab.pl/github/vis/popupmenu.png)
 
 # PopupMenu
-PopupMenu is standard standard menu that can be displayed anywhere on stage. Any widget can be added to it however it provides two methods for adding standard menu items and menu separators:
+PopupMenu is a standard menu that can be displayed anywhere on stage. Any widget can be added to it however it provides two methods for adding standard menu items and menu separators:
 
 ```java
 menu.addItem (MenuItem item)

@@ -25,7 +25,7 @@ MenuItem is a component that is displayed inside PopupMenu. It provides various 
 
 Listener is called when button has been clicked.
 
-#### Shorctus
+#### Shorcuts
 Additionally you can set shortcut that will be displayed next to menu text, shortcut text is gray and is right aligned (see screenshot above). **setShortcut()** method can take int value from LibGDX Keys class or custom text. This methods returns current MenuItem for the purpose of chaining method together.
 Please note that shortcuts are only decoration, listener won't be called if user will press key that you set for shortcut.
 

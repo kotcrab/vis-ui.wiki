@@ -1,4 +1,4 @@
-### Setting up Vis development environment
+### Building Vis Projects From Source
 
 Just import VisParent project via Maven integration in your IDE (pom.xml in root repository directory). Your IDE should automatically import dependent project: (VisUI, VisRuntime, VisEditor etc.) If that won't happen just import projects one by one.
 

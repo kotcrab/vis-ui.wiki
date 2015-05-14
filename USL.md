@@ -2,4 +2,47 @@ USL (UI Styling Language) is an alternative for writing skin styles in JSON file
 
 USL syntax is very similar to JSON but it allows extending and inheriting other styles which results in much cleaner skin file. Take a look at [VisUI style](https://github.com/kotcrab/VisEditor/blob/master/USL/src/com/kotcrab/vis/usl/visui-0.7.7.usl) written in USL, the same skin [in JSON](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/uiskin.json)
 
-USL files are converted to JSON by `vis-usl.jar`
+USL files are converted to JSON by `vis-usl.jar` you can download it [here](http://dl.kotcrab.com/vis/usl/). Note that this is *alpha* version, please report any issues you found. Usage: `java -jar vis-usl-x.y.z.jar <input usl file path> <output json file path>`
+
+### Examples:
+GDX default skin: [gdx.usl](https://github.com/kotcrab/VisEditor/blob/master/USL/src/com/kotcrab/vis/usl/gdx.usl)
+VisUI skin: [visui.usl](https://github.com/kotcrab/VisEditor/blob/master/USL/src/com/kotcrab/vis/usl/visui-0.7.7.usl)
+
+## Language Reference
+### Comment
+Line comments stars with `//` eg. `//this is a comment'. For now avoid putting comments inside styles or identifiers.
+
+### Include
+Include directive allows to include other USL files in current file. For example: `include "other.usl"' the path is relative to current parsed file. USL comes with 2 premade styles that can be included `gdx` and `visui`, to use them you have to use `<>` instead of `""`, for example: `include <visui>'
+
+### Style block
+Style blocks contains styles definition for single class in your code. Style blocks and styles are in a very similar way as is it done in JSON. Style blocks starts with `#`
+```
+#Button$ButtonStyle: {
+	//... styles definition
+}
+```
+
+Style blocks may extend other blocks:
+```
+#TextButton$TextButtonStyle extends ButtonStyle: {
+//... styles definition
+}
+```
+Extending other block will merge all its other styles into this style. If you add new style with the same name as in parent block then all properties from super style will by copied into new style.
+```
+#Button$ButtonStyle: {
+	default: { down: default-round-down, up: default-round }
+}
+
+#TextButton$TextButtonStyle extends ButtonStyle: {
+	default: { font: default-font, fontColor: white } // `down` and `up` property will be inherited from parent block
+}
+
+### Package
+Multiple styles block can be put into single package to avoid writing long names for every style block.
+```
+package com.foo.bar {
+//...
+}
+

@@ -1,5 +1,7 @@
 # Table of Contents
 
+* [[Building Vis Projects From Source]]
+* [[USL]]
 * [[VisUI]]
  * [[File chooser]]
  * [[Color picker]]
@@ -16,4 +18,3 @@
 * Miscellaneous
  * [[IRC Server]]
  * [[Release Process]]
- * [[Development Environment Setup]]

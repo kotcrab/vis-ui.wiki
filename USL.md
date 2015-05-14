@@ -26,7 +26,7 @@ Style blocks contains styles definition for single class in your code. Style blo
 Style blocks may extend other blocks:
 ```
 #TextButton$TextButtonStyle extends ButtonStyle: {
-//... styles definition
+	//... styles definition
 }
 ```
 Extending other block will merge all its other styles into this style. If you add new style with the same name as in parent block then all properties from super style will by copied into new style.
@@ -47,6 +47,7 @@ Styles are defined in style blocks (except global styles, see below). It doesn't
 	default: { down: default-round-down, up: default-round }
 	toggle inherits default: { checked: default-round-down }
 }
+```
 Internal styles can inherits form each other, the `toggle` style will have all properties of default.
 
 The style can be defined as meta-style. Meta-style can be inherited by other styles but the meta-style itself won't be inlcuded in output json styles. Meta-styles starts with `-`
@@ -79,6 +80,7 @@ Global style can be also inherited by nested identifiers:
 	default: { background: menu-bg, bottomBar: list-selection,
 	       	   buttonStyle inherits .font: { down: button-down, up: button, checked: button-down, over: button-over } }
 }
+```
 
 ### Package
 Multiple styles block can be put into single package to avoid writing long names for every style block.
@@ -86,4 +88,4 @@ Multiple styles block can be put into single package to avoid writing long names
 package com.foo.bar {
 //...
 }
-
+```

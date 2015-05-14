@@ -13,9 +13,9 @@ VisUI skin: [visui.usl](https://github.com/kotcrab/VisEditor/blob/master/USL/src
 Line comments stars with `//` eg. `//this is a comment'. For now avoid putting comments inside styles or identifiers.
 
 ### Include
-Include directive allows to include other USL files in current file. For example: `include "other.usl"' the path is relative to current parsed file. USL comes with 2 premade styles that can be included `gdx` and `visui`, to use them you have to use `<>` instead of `""`, for example: `include <visui>'
+Include directive allows to include other USL files in current file. For example: `include "other.usl"` the path is relative to current parsed file. USL comes with 2 premade styles that can be included `gdx` and `visui`, to use them you have to use `<>` instead of `""`, for example: `include <visui>`
 
-### Style block
+### Style blocks
 Style blocks contains styles definition for single class in your code. Style blocks and styles are in a very similar way as is it done in JSON. Style blocks starts with `#`
 ```
 #Button$ButtonStyle: {

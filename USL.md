@@ -92,7 +92,18 @@ Global style can be also inherited by nested identifiers:
 }
 ```
 ### Style blocks override
+Blocking overriding is useful when extending premade skin such as default libGDX skin or VisUI skin.
+Block overrides starts with `^` and doesn't have to specify full block name with package.
 
+For example:
+```
+include <visui>
+
+^VisTextButtonStyle: {
+	custom inherits default: { over: button-down }
+	custom2 { up: button-up, down: button-down }
+}
+```
 
 ### Package
 Multiple styles block can be put into single package to avoid writing long names for every style block.

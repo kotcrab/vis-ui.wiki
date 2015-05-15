@@ -91,6 +91,8 @@ Global style can be also inherited by nested identifiers:
 	       	   buttonStyle inherits .font: { down: button-down, up: button, checked: button-down, over: button-over } }
 }
 ```
+### Style blocks override
+
 
 ### Package
 Multiple styles block can be put into single package to avoid writing long names for every style block.

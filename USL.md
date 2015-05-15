@@ -12,10 +12,10 @@ GDX default skin: [gdx.usl](https://github.com/kotcrab/VisEditor/blob/master/USL
 VisUI skin: [visui.usl](https://github.com/kotcrab/VisEditor/blob/master/USL/src/com/kotcrab/vis/usl/visui-0.7.7.usl)
 
 # Language Reference
-### Comment
+### Comments
 Line comments stars with `//` e.g. `//this is a comment`. For now avoid putting comments inside styles or identifiers.
 
-### Include
+### Including Other Files
 Include directive allows to include other USL files in current file. For example: `include "other.usl"` the path is relative to current parsed file. USL comes with 2 premade styles that can be included `gdx` and `visui`, to use them you have to use `<>` instead of `""`, for example: `include <visui>`
 
 ```
@@ -25,7 +25,7 @@ include <gdx>
 include <visui>
 ```
 
-### Style blocks
+### Style Blocks
 Style blocks contains styles definition for single class in your code. Style blocks and styles are in a very similar way as is it done in JSON. Style blocks starts with `#`
 ```
 #Button$ButtonStyle: {
@@ -91,8 +91,8 @@ Global style can be also inherited by nested identifiers:
 	       	   buttonStyle inherits .font: { down: button-down, up: button, checked: button-down, over: button-over } }
 }
 ```
-### Style blocks override
-Blocking overriding is useful when extending premade skin such as default libGDX skin or VisUI skin.
+### Overriding Style Blocks
+Block overriding is useful when extending premade skin such as default libGDX skin or VisUI skin.
 Block overrides starts with `^` and doesn't have to specify full block name with package.
 
 For example:

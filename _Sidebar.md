@@ -1,6 +1,6 @@
 # Table of Contents
 
-* [[Building Vis Projects From Source]]
+* [[Building Vis From Source]]
 * [[USL]]
 * [[VisUI]]
  * [[File chooser]]

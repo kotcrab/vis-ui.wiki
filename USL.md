@@ -100,10 +100,12 @@ For example:
 include <visui>
 
 ^VisTextButtonStyle: {
-	custom inherits default: { over: button-down }
+	custom inherits default: { over: button-over }
 	custom2 { up: button-up, down: button-down }
 }
 ```
+
+`custom` and `custom2` will be merged into `VisTextButtonStyle` style block. New styles can also extend super-styles (`custom inherits default`).
 
 ### Package
 Multiple styles block can be put into single package to avoid writing long names for every style block.

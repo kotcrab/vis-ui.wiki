@@ -105,7 +105,7 @@ include <visui>
 }
 ```
 
-`custom` and `custom2` will be merged into `VisTextButtonStyle` style block. New styles can also extend super-styles (`custom inherits default`).
+`custom` and `custom2` will be merged into `VisTextButtonStyle` style block. New styles can also extend super-styles (`custom inherits default`). USL will print a warning when you will try to override style that already exists in super-style block.
 
 ### Package
 Multiple styles block can be put into single package to avoid writing long names for every style block.

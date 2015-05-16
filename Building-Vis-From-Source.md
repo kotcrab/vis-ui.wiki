@@ -46,6 +46,7 @@ Start by cloning repository or by downloading zip file.
 Launching first time:
 ```
 E:\SomeFolder\VisEditor> mvn package -Peditor-plugin-jar
+E:\SomeFolder\VisEditor> mvn install
 E:\SomeFolder\VisEditor> cd Editor
 E:\SomeFolder\VisEditor\Editor> mvn exec:java
 ```

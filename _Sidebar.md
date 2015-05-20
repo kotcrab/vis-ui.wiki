@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [[Building Vis From Source]]
-* [[USL]]
+* [[UI Styling Language (USL)|USL]]
 * [[VisUI]]
  * [[File chooser]]
  * [[Color picker]]

@@ -38,7 +38,7 @@ Style blocks contains styles definition for single class in your code. Style blo
 }
 ```
 
-Style blocks cannot be nested but then can extend other blocks, specifying full name with package is not required if you are sure that they won't be multiple style blocks with that name (USL will warn you in such situation):
+Style blocks cannot be nested but they can extend other blocks, specifying full name with package is not required if you are sure that they won't be multiple style blocks with that name (USL will warn you in such situation):
 ```
 #com.foo.bar.TextButton$TextButtonStyle extends ButtonStyle: {
 	//... styles definition

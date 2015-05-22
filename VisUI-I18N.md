@@ -7,6 +7,7 @@ If you want to change a text in VisUI, copy bundle file to your project and chan
 VisUI.setFileChooserBundle(I18NBundle) //sets file chooser bundle
 VisUI.setDialogUtilsBundle(I18NBundle) //sets dialog utils bundle
 VisUI.setTabbedPaneBundle(I18NBundle) //sets tabbed pane bundle
+VisUI.setColorPickerBundle(I18NBundle) //sets color picker bundle (since 0.7.7)
 ```
 
 Changing bundle will not affect already exiting dialogs / widgets.

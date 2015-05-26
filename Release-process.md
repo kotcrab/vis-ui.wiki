@@ -1,3 +1,5 @@
+This page contains some information on how to do Vis releases and is probably completely irrelevant for you.
+
 VisUI:
 
 1. Change pom.xml version: remove SNAPSHOT

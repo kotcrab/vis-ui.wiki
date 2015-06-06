@@ -115,3 +115,4 @@ Calling this method does not affect windows that have been already created.
 ```java
 VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))
 ```
+Since VisUI 0.7.7 `uiskin.json` is generated from USL file, you may consider using USL if you want to extend existing VisUI styles. [Read more](https://github.com/kotcrab/VisEditor/wiki/USL)

@@ -16,6 +16,7 @@
  * [[TabbedPane]]
  * [[EnumSelectBox]]
  * [[GridGroup]]
+ * [[LinkLabel]]
  * [[I18N|VisUI I18N]]
 * Miscellaneous
  * [[IRC Server]]

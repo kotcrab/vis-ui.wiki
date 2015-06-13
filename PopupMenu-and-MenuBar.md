@@ -21,7 +21,7 @@ menu.remove ()
 Removed menu can be reused later. Method is called remove and not hide because the menu is actually completely removed from stage and not only hidden.
 
 # MenuItem
-MenuItem is a component that is displayed inside PopupMenu. It provides various constructors, that allows to construct MenuItem with text only, or with text and a icon. There are also constructors that takes ``ChangeListener`` along with text and icon. Best icon size is 22x22px.
+MenuItem is a component that is displayed inside PopupMenu. It provides various constructors, that allows to construct MenuItem with text only, or with text and an icon. There are also constructors that takes ``ChangeListener`` along with text and icon. Best icon size is 22x22px.
 
 Listener is called when button has been clicked.
 
@@ -31,8 +31,7 @@ Please note that shortcuts are only decoration, listener won't be called if user
 
 #### Submenus
 
-To create a submenu you have to create a standard PopupMenu and then assign it to a menu item.
-To include submenu in parent menu you have to set it for a menu item in that parent menu:
+To create a submenu you have to create a standard PopupMenu and then assign it to a menu item in parent menu:
 ```java
 menuItem.setSubMenu(somePopupMenu);
 ```
@@ -46,7 +45,7 @@ MenuBar is a bar with menus, usually displayed on top of the stage.
 Recommended way to add menu is:
 ```java
 root.add(menuBar.getTable()).fillX().expandX().row();
-//or (if you have more than one column root in table)
+//or (if you have more than one column in root table)
 root.add(menuBar.getTable()).fillX().expandX().colspan(x).row();
 ```
 

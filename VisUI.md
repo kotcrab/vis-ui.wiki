@@ -51,7 +51,7 @@ android {
     }
 }
 ```
-This is because NetBeans invokes Lint before building your project and it will find AWT imports in FileChooser (which is desktop only but Lint doesn't know that). If you won't do it you will get build errors.
+This is because NetBeans invokes Lint before building your project and it will find AWT imports in FileChooser (which is desktop only but Lint doesn't know that). If you don't do it you will get build errors.
 
 ## LibGDX compatibility
 Table bellows shows what version of LibGDX you need for your version of VisUI.

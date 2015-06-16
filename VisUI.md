@@ -43,6 +43,16 @@ Refresh Gradle dependencies.
 
 **NOTE for VisUI 0.7.2 and VisUI 0.7.3:** Those version cannot be used due to invalid POM file.
 
+**NOTE for NetBeans users:** If you are targeting Android you must disable Android Lint in your `build.gradle` file:
+```groovy
+android {
+    lintOptions {
+        abortOnError false
+    }
+}
+```
+This is because NetBeans invokes Lint before building your project and it will find AWT imports in FileChooser (which is desktop only but Lint doesn't know that). If you won't do it you would get build errors.
+
 ## LibGDX compatibility
 Table bellows shows what version of LibGDX you need for your version of VisUI.
 

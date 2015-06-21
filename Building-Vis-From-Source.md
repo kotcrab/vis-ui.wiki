@@ -43,10 +43,9 @@ VisEditor uses Maven for its build system. If you want to run editor without IDE
 
 Start by cloning repository or by downloading zip file.
 
-Launching first time:
+Launching for the first time:
 ```
-E:\SomeFolder\VisEditor> mvn package -Peditor-plugin-jar
-E:\SomeFolder\VisEditor> mvn install
+E:\SomeFolder\VisEditor> mvn install -Peditor-plugin-jar
 E:\SomeFolder\VisEditor> cd Editor
 E:\SomeFolder\VisEditor\Editor> mvn exec:java
 ```

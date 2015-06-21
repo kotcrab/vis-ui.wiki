@@ -6,7 +6,7 @@ Intellij IDEA is recommend IDE for Vis development. This section will explain ho
 ##### Project Setup
 1. Clone repository
 2. Select `File -> Open...` then navigate to directory where you cloned repository.
-3. Select `pom.xml` in root directory and click OK. IDEA will open project and automatically import all dependent projects.
+3. Select `pom.xml` in root directory and click OK. IDEA will open project and automatically import all dependent projects. If you don't see projects in File Explorer, just wait. IDEA didn't finished downloading everything. You can check progress at the bottom of the screen.
 
 ##### Launching Editor
 1. Create new `Application` launch configuration.

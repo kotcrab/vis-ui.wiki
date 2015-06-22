@@ -1,6 +1,9 @@
 # Table of Contents
 
 * [[Building Vis From Source]]
+* [[VisEditor]]
+ * [[Quick start]]
+ * [[LibGDX Project Setup]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]
  * [[File chooser]]

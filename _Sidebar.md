@@ -21,5 +21,5 @@
  * [[LinkLabel]]
  * [[I18N|VisUI I18N]]
 * Miscellaneous
- * [[IRC Server]]
+ * [[IRC Channel]]
  * [[Release Process]]

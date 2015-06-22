@@ -1,4 +1,3 @@
-# Quick start guide
 This guide will teach you the basic of using VisEditor
 
 ### Setup

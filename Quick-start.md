@@ -126,6 +126,10 @@ In the above example we use `manager.loadSceneNow(...)`, but this isn't the only
 You are using FreeType fonts (TrueType ttf font files) you must enable it before loading scene:
 ```java
 manager = new VisAssetManager();
+//...
 manager.enableFreeType(new FreeTypeFontProvider());
 ```
 Remember that you must have [FreeType Gradle dependency](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle#freetypefont-gradle) in your project.
+
+### Enabling Spine for VisRuntime
+Follow guide for [[Spine Runtime Setup]].

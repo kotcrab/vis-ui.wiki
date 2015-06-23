@@ -78,8 +78,8 @@ For generic project type you will have to write your own loader. [VisEditor LibG
 [[images/quick_start/16.png]]  
 
 ## Loading scene from code (LibGDX only)
-
-Loading exporeted scene is really easy.
+Before continuing setup your [[LibGDX project | Libgdx Project Setup]].
+Loading exported scene is really easy.
 ```java
 public class ExampleApplcation extends ApplicationAdapter {
 	SpriteBatch batch;
@@ -132,4 +132,9 @@ manager.enableFreeType(new FreeTypeFontProvider());
 Remember that you must have [FreeType Gradle dependency](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle#freetypefont-gradle) in your project.
 
 ### Enabling Spine for VisRuntime
-Follow guide for [[Spine Runtime Setup]].
+If you are using Spine in your game then you must enable Spine support. First add vis-runtime-spine.jar to your project dependencies, follow [this guide](https://github.com/kotcrab/VisEditor/wiki/LibGDX-Project-Setup#spine-runtime-setup) for that, then simply register Spine support in VisAssetManager:
+```java
+manager = new VisAssetManager();
+//...
+manager.registerSupport(new SpineSupport());
+```

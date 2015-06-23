@@ -2,7 +2,7 @@
 
 * [[Building Vis From Source]]
 * VisEditor
- * [[Quick start]]
+ * [[Quick Start]]
  * [[LibGDX Project Setup]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]

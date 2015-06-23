@@ -37,4 +37,25 @@ Table bellows shows what version of LibGDX you need for your version of VisRunti
 Using not matching versions may cause runtime exceptions.
 
 ## Spine Runtime Setup
+Unfortunately due to Spine license, the Vis Spine Runtime cannot be distributed as Gradle dependency. This dependency must be added as JAR dependency.
 
+1. Navigate to VisEditor installation directory then `plugins/spine/lib`
+2. Copy `vis-runtime-spine.jar` to the directory `core/libs` in your Gradle project
+3. Alter your `build.gradle` script in the root directory as follows:
+ * Locate the `:core stub` where the core project's dependencies are declared
+ * Add the line in dependencies
+ ```grooovy
+ compile fileTree(dir: 'libs', include: '*.jar')
+ ```
+ * Your script should now look a little like this:
+ ```groovy
+project(":core") {
+   ...
+
+    dependencies {
+        ...
+        compile fileTree(dir: 'libs', include: '*.jar')
+    }
+}
+```
+Refresh your Gradle project dependencies, either on command line or from IDE.

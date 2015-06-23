@@ -1,3 +1,4 @@
+#WORK IN PROGRESS
 In order to load exported project from VisEditor you need to add VisRuntime dependency to your LibGDX project.
 Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](https://search.maven.org/#search|ga|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-runtime%22). If you are creating new project, you can use gdx-setup to automatically add VisRuntime for you. (press 'Show Third Party Extension' button) (**NOTE:** not available yet)
 

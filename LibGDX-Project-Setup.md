@@ -1,9 +1,5 @@
-# WORK IN PROGRESS
-
 In order to load exported project from VisEditor you need to add VisRuntime dependency to your LibGDX project.
 Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](https://search.maven.org/#search|ga|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-runtime%22). If you are creating new project, you can use gdx-setup to automatically add VisRuntime for you. (press 'Show Third Party Extension' button) (**NOTE:** not available yet)
-
-Latest version: 0.1.0
 
 #### Manual Gradle setup: 
 Open build.gradle in project root.
@@ -14,12 +10,12 @@ visRuntimeVersion = '0.1.0'
 
 **Core dependency**
 ```groovy
-compile "com.kotcrab.vis:vis-ui:$visRuntimeVersion "
+compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion "
 ```
 
 **HTML dependency**
 ```groovy
-compile "com.kotcrab.vis:vis-ui:$visRuntimeVersion:sources"
+compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion:sources"
 ```
 
 Refresh Gradle dependencies.
@@ -35,5 +31,6 @@ Table bellows shows what version of LibGDX you need for your version of VisRunti
 | VisRuntime         | LibGDX              |
 | ------------------ | ------------------- |
 | 0.1.0              | 1.6.2               |
+| 0.1.0-SNAPSHOT     | 1.6.2               |
 
 Using not matching versions may cause runtime exceptions.

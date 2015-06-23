@@ -2,7 +2,7 @@
 
 This guide will teach you the basic of using VisEditor
 
-### Setup
+## Setup
 After downloading and unpacking VisEditor simply double click the jar file. Alternatively you can run editor from command line:
 ```
 java -jar /path/to/VisEditor-x.y.z.jar
@@ -10,7 +10,7 @@ java -jar /path/to/VisEditor-x.y.z.jar
 
 Java 8 is required.
 
-### Project creation
+## Project creation
 
 After loading you will see startup page, to create new project simply click `New project` on start page or use menu bar: `File -> New project...`.
 On the right you will see @VisEditor Twitter feed, make sure to read it some times, you will get there information about news and updates.  
@@ -37,7 +37,7 @@ features focused for LibGDX development for example launching your game straight
 
 Press `Create`, you project will be automatically opened.
 
-### First scene
+## First scene
 
 Let's create out first scene, to do so use menu: `Scene -> New Scene...` you will see dialog like this:  
 [[images/quick_start/05.png]]  
@@ -77,6 +77,55 @@ Export progress window will appear. If you are using LibGDX based project you ca
 For generic project type you will have to write your own loader. [VisEditor LibGDX runtime](https://github.com/kotcrab/VisEditor/tree/master/Runtime) may be a good start.
 [[images/quick_start/16.png]]  
 
-### Loading scene from code
+## Loading scene from code (LibGDX only)
 
-# TODO
+Loading exporeted scene is really easy.
+```java
+public class ExampleApplcation extends ApplicationAdapter {
+	SpriteBatch batch;
+	VisAssetManager manager;
+
+	Scene scene;
+
+	@Override
+	public void create () {
+		batch = new SpriteBatch();
+
+		//VisAssetManager is a extension of standard LibGDX AssetManager, 
+		//it makes loading scene easier
+		manager = new VisAssetManager();
+
+		//here we load our scene, this is a blocking operation and it 
+		//will block your app until loading entire scene is finished
+		scene = manager.loadSceneNow("scene/test.scene");
+	}
+
+	@Override
+	public void render () {
+		Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+		scene.render(batch);
+	}
+
+	@Override
+	public void resize(int width, int height) {
+		scene.resize(width, height);
+	}
+
+	@Override
+	public void dispose () {
+		//here we must release used resources, Scene itself is 
+		//disposable but because we loaded it via AssetsManager will dispose it for us
+		batch.dispose();
+		manager.dispose();
+	}
+}
+```
+In the above example we use `manager.loadSceneNow(...)`, but this isn't the only way you can load scene, you can load is asyncrhoslu and display progress bar, refer to AssetManager guide for more infomration.
+
+### Enabling FreeType
+You are using FreeType fonts (TrueType ttf font files) you must enable it before loading scene:
+```java
+manager = new VisAssetManager();
+manager.enableFreeType(new FreeTypeFontProvider());
+```
+Remember that you must have [FreeType Gradle dependency](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle#freetypefont-gradle) in your project.

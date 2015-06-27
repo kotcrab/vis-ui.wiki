@@ -15,3 +15,14 @@ VisUI:
 11. Do new snapshot deploy
 12. Write blog post, update GitHub release and wiki
 12. PR LibGDX
+
+VisEditor:
+1. Disable Jenkins projects: runtime, parent, editor-edge
+1. Update POMs and App.version
+2. Do `mvn clean deploy -P release` on runtime
+3. Do `mvn clean deploy -P release` on parent
+4. Go to Sonatype, do release
+5. Commit changes, and build editor new stable and beta
+6. Update POMs and App.version with new version
+7. Re enable projects
+8. Commit changes

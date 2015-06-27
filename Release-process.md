@@ -13,10 +13,11 @@ VisUI:
 9. Update Github Wiki Page
 10. Create new release on GitHub
 11. Do new snapshot deploy
-12. Write blog post, update GitHub release and wiki
+12. Write blog post, update GitHub release
 12. PR LibGDX
 
 VisEditor:
+
 1. Disable Jenkins projects: runtime, parent, editor-edge
 1. Update POMs and App.version
 2. Do `mvn clean deploy -P release` on runtime

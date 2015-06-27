@@ -17,6 +17,7 @@ VisUI:
 12. PR LibGDX
 
 VisParent:
+
 1. Remove snapshot from version
 2. Do `mvn clean deploy -P release`
 3. Set new version with snapshot

@@ -32,12 +32,6 @@ Plugin development requires to put plugins jars in `root/Editor/target/plugins` 
 3. In field `Use classpath of module` select `vis-ui`
 4. Save configuration and launch, use this configuration for future launches.
 
-##### Launching VisLauncher
-1. Create new `Application` launch configuration.
-2. Set main class to `com.kotcrab.vis.launcher.Main`.
-3. In field `Use classpath of module` select `vis-launcher`
-4. Save configuration and launch, use this configuration for future launches.
-
 ### Launching VisEditor from command line
 VisEditor uses Maven for its build system. If you want to run editor without IDE you will need Maven. Command `mvn` must be available from command line. 
 

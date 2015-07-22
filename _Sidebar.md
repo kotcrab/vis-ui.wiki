@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [[Building Vis From Source]]
+* [[IRC Channel]]
 * VisEditor
  * [[Quick Start]]
  * [[LibGDX Project Setup]]
@@ -20,6 +21,3 @@
  * [[GridGroup]]
  * [[LinkLabel]]
  * [[I18N|VisUI I18N]]
-* Miscellaneous
- * [[IRC Channel]]
- * [[Release Process]]

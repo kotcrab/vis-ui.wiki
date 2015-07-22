@@ -11,8 +11,7 @@ VisUI:
 8. Commit changes
 9. Update Github Wiki Page
 10. Create new release on GitHub
-11. Do new snapshot deploy
-12. Write blog post, update GitHub release
+11. Write blog post, update GitHub release
 12. PR LibGDX
 
 VisParent:

@@ -93,7 +93,7 @@ public class ExampleApplcation extends ApplicationAdapter {
 
 		//VisAssetManager is a extension of standard LibGDX AssetManager, 
 		//it makes loading scene easier
-		manager = new VisAssetManager();
+		manager = new VisAssetManager(batch);
 
 		//here we load our scene, this is a blocking operation and it 
 		//will block your app until loading entire scene is finished
@@ -103,7 +103,7 @@ public class ExampleApplcation extends ApplicationAdapter {
 	@Override
 	public void render () {
 		Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
-		scene.render(batch);
+		scene.render();
 	}
 
 	@Override
@@ -125,7 +125,7 @@ In the above example we use `manager.loadSceneNow(...)`, but this isn't the only
 ### Enabling FreeType
 You are using FreeType fonts (TrueType ttf font files) you must enable it before loading scene:
 ```java
-manager = new VisAssetManager();
+manager = new VisAssetManager(batch);
 //...
 manager.enableFreeType(new FreeTypeFontProvider());
 ```
@@ -134,7 +134,7 @@ Remember that you must have [FreeType Gradle dependency](https://github.com/libg
 ### Enabling Spine for VisRuntime
 If you are using Spine in your game then you must enable Spine support. First add vis-runtime-spine.jar to your project dependencies, follow [this guide](https://github.com/kotcrab/VisEditor/wiki/LibGDX-Project-Setup#spine-runtime-setup) for that, then simply register Spine support in VisAssetManager:
 ```java
-manager = new VisAssetManager();
+manager = new VisAssetManager(batch);
 //...
 manager.registerSupport(new SpineSupport());
 ```

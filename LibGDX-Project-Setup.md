@@ -11,7 +11,7 @@ visRuntimeVersion = '0.2.0'
 
 **Core dependency**
 ```groovy
-compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion "
+compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion"
 ```
 
 **HTML dependency**

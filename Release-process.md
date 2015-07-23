@@ -14,7 +14,7 @@ VisUI:
 11. Write blog post, update GitHub release
 12. PR LibGDX
 
-VisParent:
+VisParent / VisRuntime:
 
 1. Remove snapshot from version
 2. Do `mvn clean deploy -P release`
@@ -23,6 +23,7 @@ VisParent:
 
 VisEditor:
 
+1. Release runtime.
 1. Disable Jenkins projects: runtime, editor-edge
 1. Update POMs and App.version
 2. Do `mvn clean deploy -P release` on runtime

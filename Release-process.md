@@ -30,3 +30,4 @@ VisEditor:
 6. Update POMs and App.version with new version
 7. Re enable projects
 8. Commit changes
+9. Update website, twitter etc.

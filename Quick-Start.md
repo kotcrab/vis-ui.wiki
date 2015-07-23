@@ -122,7 +122,7 @@ public class ExampleApplcation extends ApplicationAdapter {
 ```
 In the above example we use `manager.loadSceneNow(...)`, but this isn't the only way you can load scene, you can load is asynchronously and display progress bar, refer to AssetManager guide for more infomration.
 
-#### Adding own manager and system into entity engine
+#### Adding own managers and systems into entity engine
 ```java
 SceneParameter parameter = new SceneParameter();
 parameter.managers.add(new GameManager());
@@ -132,6 +132,8 @@ parameter.systems.add(new OtherGameSystem());
 
 scene = manager.loadSceneNow("scene/game.scene", parameter);
 ```
+
+`SceneParameter` passed into asset manager allows you to add your own managers and systems into entity engine.
 
 ### Enabling FreeType
 You are using FreeType fonts (TrueType ttf font files) you must enable it before loading scene:

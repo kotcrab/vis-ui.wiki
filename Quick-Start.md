@@ -1,5 +1,3 @@
-# WORK IN PROGRESS
-
 This guide will teach you the basic of using VisEditor
 
 ## Setup

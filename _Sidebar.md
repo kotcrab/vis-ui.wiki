@@ -2,7 +2,7 @@
 
 * [[Building Vis From Source]]
 * [[IRC Channel]]
-* VisEditor
+* [VisEditor](http://vis.kotcrab.com)
  * [[Quick Start]]
  * [[LibGDX Project Setup]]
 * [[USL - UI Styling Language|USL]]

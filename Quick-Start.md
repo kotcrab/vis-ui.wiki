@@ -120,7 +120,18 @@ public class ExampleApplcation extends ApplicationAdapter {
 	}
 }
 ```
-In the above example we use `manager.loadSceneNow(...)`, but this isn't the only way you can load scene, you can load is asyncrhoslu and display progress bar, refer to AssetManager guide for more infomration.
+In the above example we use `manager.loadSceneNow(...)`, but this isn't the only way you can load scene, you can load is asynchronously and display progress bar, refer to AssetManager guide for more infomration.
+
+#### Adding own manager and system into entity engine
+```java
+SceneParameter parameter = new SceneParameter();
+parameter.managers.add(new GameManager());
+parameter.systems.add(new GameSystem());
+parameter.systems.add(new OtherGameSystem());
+//...
+
+scene = manager.loadSceneNow("scene/game.scene", parameter);
+```
 
 ### Enabling FreeType
 You are using FreeType fonts (TrueType ttf font files) you must enable it before loading scene:
@@ -138,3 +149,7 @@ manager = new VisAssetManager(batch);
 //...
 manager.registerSupport(new SpineSupport());
 ```
+
+What's next?
+-[Learn more about Artemis and ECS frameworks](https://github.com/junkdog/artemis-odb/wiki/Introduction-to-Entity-Systems)
+-Check out source of [VisEditor SuperJumper demo](https://github.com/kotcrab/VisEditor-SuperJumper-Demo)

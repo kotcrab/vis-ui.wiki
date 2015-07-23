@@ -61,7 +61,7 @@ set on options. Tip: in any of the number filed in properties dialog you can pre
 
 Drag the background onto scene. You will notice that our scene size is too big.
 [[images/quick_start/11.png]]  
-We can quickly change that, use menu `Scene -> Scene Settings' and change width and height to 800 and 480.
+We can quickly change that, use menu `Scene -> Scene Settings' and change width and height to 8 and 4.8.
 [[images/quick_start/12.png]]
 [[images/quick_start/13.png]]  
 Now our background fits perfectly!

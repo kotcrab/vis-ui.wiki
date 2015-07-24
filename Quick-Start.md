@@ -81,7 +81,7 @@ For generic project type you will have to write your own loader. [VisEditor LibG
 Before continuing setup your [[LibGDX project | Libgdx Project Setup]].
 Loading exported scene is really easy.
 ```java
-public class ExampleApplcation extends ApplicationAdapter {
+public class ExampleApplication extends ApplicationAdapter {
 	SpriteBatch batch;
 	VisAssetManager manager;
 

@@ -8,6 +8,8 @@ java -jar /path/to/VisEditor-x.y.z.jar
 
 Java 8 is required.
 
+Tip for 4K display users: if editor UI is too small, launch with argument: `--scale-ui` or open **Settings** dialog and enable UI scaling option located in **Experimental** section.
+
 ## Project creation
 
 After loading you will see startup page, to create new project simply click `New project` on start page or use menu bar: `File -> New project...`.

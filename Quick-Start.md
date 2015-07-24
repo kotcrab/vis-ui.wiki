@@ -25,7 +25,7 @@ have to specify Project Root and Output folder. The project root is main project
 Output folder is like the names says directory where to you project will be exported.  
 [[images/quick_start/02.png]]  
 The other project type is LibGDX. For this project type you have to specify Gradle root directory. If you are using default 
-project from LibGDX gdx-setup then the source and assets folder are already set so you don't have to change them.
+project from LibGDX gdx-setup then the source and assets folder are already set so you don't have to change them. During project creation your assets from `root/android/asset` folder will be moved to `root/vis/assets`.
 
 Currently there aren't any differences between those two project types, but in the future LibGDX project would have more
 features focused for LibGDX development for example launching your game straight from the editor.

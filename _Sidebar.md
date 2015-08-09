@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [[Building Vis From Source]]
-* [[IRC Channel and forum]]
+* [[IRC Channel and Forum]]
 * [VisEditor](http://vis.kotcrab.com)
  * [[Quick Start]]
  * [[LibGDX Project Setup]]

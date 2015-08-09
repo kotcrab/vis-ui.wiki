@@ -6,6 +6,7 @@
  * [[Quick Start]]
  * [[LibGDX Project Setup]]
  * [[Adding assets to your project]]
+ * [[Using scene backup system]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]
  * [[File chooser]]

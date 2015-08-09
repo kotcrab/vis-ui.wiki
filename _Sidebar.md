@@ -5,9 +5,9 @@
 * [VisEditor](http://vis.kotcrab.com)
  * [[Quick Start]]
  * [[LibGDX Project Setup]]
- * [[Adding assets to your project]]
- * [[Using scene backup system]]
- * [[Tutorials and demos]]
+ * [[Adding Assets to Your Project]]
+ * [[Using Scene Backup System]]
+ * [[Tutorials and Demos]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]
  * [[File chooser]]

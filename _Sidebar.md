@@ -5,6 +5,7 @@
 * [VisEditor](http://vis.kotcrab.com)
  * [[Quick Start]]
  * [[LibGDX Project Setup]]
+ * [[Adding assets to your project]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]
  * [[File chooser]]

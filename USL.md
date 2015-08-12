@@ -30,7 +30,7 @@ include <gdx>
 include <visui>
 ```
 
-`include <visui>` will include latest available version of VisUI skin, if you want to use version from older VisUI just specify it in include for example: `include <visui-0.7.7>`. Available versions: 0.7.7, 0.8.0
+`include <visui>` will include latest available version of VisUI skin, if you want to use version from older VisUI just specify it in include for example: `include <visui-0.7.7>`. You can use all VisUI releases version starting from 0.7.7.
 
 ### Style Blocks
 Style blocks contains styles definition for single class in your code. Style blocks starts with `#`. The syntax is very similar to JSON.

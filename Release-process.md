@@ -27,6 +27,7 @@ VisEditor:
 2. Disable Jenkins projects: runtime, editor-edge
 3. Release runtime `mvn clean deploy -P release`
 4. Commit changes, and build editor new stable and beta
+5. Create release on github
 5. Update POMs and App.version with new version
 6. Re enable projects
 7. Commit changes

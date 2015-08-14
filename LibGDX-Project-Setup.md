@@ -36,6 +36,9 @@ Table bellows shows what version of LibGDX you need for your version of VisRunti
 
 Using not matching versions may cause runtime exceptions.
 
+## FreeType and Box2d
+If you want to use FreeType fonts you must add FreeType libGDX extension. If you want to use Box2d physics you must add Box2d libGDX extension.
+
 ## Spine Runtime Setup
 Unfortunately due to Spine license, the Vis Spine Runtime cannot be distributed as Gradle dependency. This dependency must be added as JAR dependency.
 

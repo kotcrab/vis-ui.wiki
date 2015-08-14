@@ -5,7 +5,7 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
-visRuntimeVersion = '0.2.0'
+visRuntimeVersion = '0.2.1'
 ```
 
 **Core dependency**

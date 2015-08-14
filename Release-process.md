@@ -23,12 +23,11 @@ VisParent:
 
 VisEditor:
 
-1. Update POMs
-1. Disable Jenkins projects: runtime, editor-edge
-1. Release runtime.
 1. Update POMs and App.version
-5. Commit changes, and build editor new stable and beta
-6. Update POMs and App.version with new version
-7. Re enable projects
-8. Commit changes
-9. Update website, twitter etc.
+2. Disable Jenkins projects: runtime, editor-edge
+3. Release runtime
+4. Commit changes, and build editor new stable and beta
+5. Update POMs and App.version with new version
+6. Re enable projects
+7. Commit changes
+8. Update website, twitter etc.

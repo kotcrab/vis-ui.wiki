@@ -1,11 +1,11 @@
 In order to load exported project from VisEditor you need to add VisRuntime dependency to your LibGDX project.
-Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](https://search.maven.org/#search|ga|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-runtime%22). If you are creating new project, you can use gdx-setup to automatically add VisRuntime for you. (press 'Show Third Party Extension' button) (**NOTE:** not available yet)
+Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](https://search.maven.org/#search|ga|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-runtime%22). If you are creating new project, you can use gdx-setup to automatically add VisRuntime for you. (press 'Show Third Party Extension' button)
 
 ### Manual Gradle setup: 
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
-visRuntimeVersion = '0.2.1'
+visRuntimeVersion = '0.2.2'
 ```
 
 **Core dependency**
@@ -32,7 +32,8 @@ Table bellows shows what version of LibGDX you need for your version of VisRunti
 | ------------------ | ------------------- |
 | 0.2.0              | 1.6.4               |
 | 0.2.1              | 1.6.4               |
-| 0.2.2-SNAPSHOT     | 1.6.4               |
+| 0.2.2              | 1.6.4               |
+| 0.2.3-SNAPSHOT     | 1.6.4               |
 
 Using not matching versions may cause runtime exceptions.
 

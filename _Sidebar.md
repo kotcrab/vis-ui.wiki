@@ -8,6 +8,7 @@
  * [[Adding Assets to Your Project]]
  * [[Using Scene Backup System]]
  * [[Tutorials and Demos]]
+ * [[Box2d Physics]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]
  * [[File chooser]]

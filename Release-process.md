@@ -23,6 +23,7 @@ VisParent:
 
 VisEditor:
 
+1. Update POMs
 1. Disable Jenkins projects: runtime, editor-edge
 1. Release runtime.
 1. Update POMs and App.version

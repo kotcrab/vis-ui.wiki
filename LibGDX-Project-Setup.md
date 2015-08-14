@@ -31,7 +31,8 @@ Table bellows shows what version of LibGDX you need for your version of VisRunti
 | VisRuntime         | LibGDX              |
 | ------------------ | ------------------- |
 | 0.2.0              | 1.6.4               |
-| 0.2.1-SNAPSHOT     | 1.6.4               |
+| 0.2.1              | 1.6.4               |
+| 0.2.2-SNAPSHOT     | 1.6.4               |
 
 Using not matching versions may cause runtime exceptions.
 

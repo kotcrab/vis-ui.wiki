@@ -4,11 +4,13 @@
 * [[IRC Channel and Forum]]
 * [VisEditor](http://vis.kotcrab.com)
  * [[Quick Start]]
- * [[LibGDX Project Setup]]
  * [[Adding Assets to Your Project]]
  * [[Using Scene Backup System]]
- * [[Tutorials and Demos]]
  * [[Box2d Physics]]
+ * [[Tutorials and Demos]]
+ * LibGDX Runtime
+    * [[Introduction|LibGDX Runtime Introduction]]
+    * [[Project Setup|LibGDX Project Setup]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]
  * [[File chooser]]

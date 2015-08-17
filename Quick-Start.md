@@ -152,7 +152,7 @@ manager = new VisAssetManager(batch);
 manager.registerSupport(new SpineSupport());
 ```
 
-## What's next?
+## Next steps
 
 * [Learn more about Artemis and ECS frameworks](https://github.com/junkdog/artemis-odb/wiki/Introduction-to-Entity-Systems)
 * Check out source of [VisEditor SuperJumper demo](https://github.com/kotcrab/VisEditor-SuperJumper-Demo)

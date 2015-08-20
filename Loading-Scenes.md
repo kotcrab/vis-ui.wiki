@@ -1,6 +1,6 @@
 Loading scene is done by using `VisAssetManager` which extends standard libGDX `AssetManager`. Using asset manager makes loading scenes much easier. You must pass SpriteBatch object to asset manager constructor.
 
-```
+```java
 VisAssetManager manager = new VisAssetManager(batch);
 Scene scene = manager.loadSceneNow("scene/test.scene");
 ```
@@ -19,17 +19,17 @@ Scene scene = manager.loadSceneNow("scene/test.scene", parameter);
 ```
 
 It's very useful to enable detailed error logging on manager, which will allow you to find error in scene loading:
-```
+```java
 manager.getLogger().setLevel(Logger.ERROR);
 ```
 
 You can also enable other extensions:
-```
+```java
 manager.enableFreeType(new FreeTypeFontProvider());
 manager.registerSupport(new SpineSupport());
 ```
 
-Enabling freetype requires you to have 
+Enabling FreeType requires you to have FreeType LibGDX extension in your project. For Spine support you must have vis-runtime-spine dependency. Refer to [[LibGDX Project Setup]] page for information how to add them.
 
 ### Full example
 ```java

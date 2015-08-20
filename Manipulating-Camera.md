@@ -1,6 +1,7 @@
 `CameraManager` allows you to access camera and change it's position, rotation etc.
 
-Example: moving camera using arrows keys
+### Example
+Moving camera using arrows keys
 ```java
 @Wire
 public class TestCamera extends BaseSystem {

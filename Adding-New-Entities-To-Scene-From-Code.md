@@ -11,7 +11,7 @@ world.createEntity().edit()
 ```
 
 ### Using Layers ID properly
-Changing layers order in VisEditor causes layer ID to change. Ff you are using multiple layers you shouldn't use constant int numbers but instead set layer string name in VisEditor and then in runtime retrive int id during runtime. For example:
+Changing layers order in VisEditor causes layer ID to change. If you are using multiple layers you shouldn't use constant int numbers but instead set layer string name in VisEditor and then in runtime retrieve int id during runtime. For example:
 ```
 int layerId = scene.getLayerDataByName("background").id;
 ```

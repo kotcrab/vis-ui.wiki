@@ -1,4 +1,4 @@
-CollapsibleWidget is a widget containing table that can be collapsed. [Showcase](http://dl.kotcrab.pl/github/vis/collapsiblewidget.gif)
+CollapsibleWidget [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/CollapsibleWidget.java) is a widget containing table that can be collapsed. [Showcase](http://dl.kotcrab.pl/github/vis/collapsiblewidget.gif)
 
 Example usage:
 ```java

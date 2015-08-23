@@ -1,4 +1,4 @@
-Color Picker allows user to choose color. Picker was added in VisUI 0.6.0
+Color Picker [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/color/ColorPicker.java) allows user to choose color. Picker was added in VisUI 0.6.0
 
 ![Color Picker SS](http://dl.kotcrab.com/github/vis/colorpicker.png)
 

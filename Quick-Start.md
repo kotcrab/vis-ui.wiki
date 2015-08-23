@@ -157,3 +157,4 @@ manager.registerSupport(new SpineSupport());
 * [Learn more about Artemis and ECS frameworks](https://github.com/junkdog/artemis-odb/wiki/Introduction-to-Entity-Systems)
 * Check out source of [VisEditor SuperJumper demo](https://github.com/kotcrab/VisEditor-SuperJumper-Demo)
 * Start reading libGDX runtime [[documentation|LibGDX Runtime Introduction]]
+* Read runtime [Javadoc](http://www.javadoc.io/doc/com.kotcrab.vis/vis-runtime/)

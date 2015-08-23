@@ -1,4 +1,4 @@
-`GridGroup` is as widget group that arranges multiple widgets into grid. Item size and spacing can be specified in constructors. `GridGroup` is available since VisUI 0.7.2
+`GridGroup` [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/layout/GridGroup.java) is as widget group that arranges multiple widgets into grid. Item size and spacing can be specified in constructors. `GridGroup` is available since VisUI 0.7.2
 
 [[images/ui/gridgroup.png | width=350px]]
 

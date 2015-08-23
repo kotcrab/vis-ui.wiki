@@ -1,4 +1,4 @@
-DialogUtils is a utility class for displaying well... dialogs. It can display these types of dialog:
+DialogUtils [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/util/dialog/DialogUtils.java) is a utility class for displaying well... dialogs. It can display these types of dialog:
 * Standard confirmation dialog with OK button.
 * Option dialog with buttons like Yes, No, Cancel
 * Error dialog with OK button

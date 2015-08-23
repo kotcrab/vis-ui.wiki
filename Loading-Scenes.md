@@ -5,9 +5,9 @@ VisAssetManager manager = new VisAssetManager(batch);
 Scene scene = manager.loadSceneNow("scene/test.scene");
 ```
 
-That's it all required to load scene. You must call two methods of Scene class: `render()` and `resize(width, height)`
+That's it all required to load scene. After loading you must call two methods of Scene class: `render()` and `resize(width, height)`
 
-In most situations you will want to add your own managers and systems into entity engine, those allows you to create your game logic. Refer to [artemis-odb wiki](https://github.com/junkdog/artemis-odb/wiki) on how managers and systems works. This can be done by creating `SceneParameter` object and by passing it to `loadSceneNow` method.
+In most situations you will want to add your own managers and systems into entity engine, those allows you to create your game logic. Refer to [artemis-odb wiki](https://github.com/junkdog/artemis-odb/wiki) on how managers and systems works. To add them create `SceneParameter` object, add your systems and managers and pass it to `loadSceneNow` method.
 
 ```java
 SceneParameter parameter = new SceneParameter();
@@ -18,7 +18,7 @@ VisAssetManager manager = new VisAssetManager(batch);
 Scene scene = manager.loadSceneNow("scene/test.scene", parameter);
 ```
 
-It's very useful to enable detailed error logging on manager, which will allow you to find error in scene loading:
+It's very useful to enable detailed error logging on manager, it will allow you to find errors in scene loading:
 ```java
 manager.getLogger().setLevel(Logger.ERROR);
 ```

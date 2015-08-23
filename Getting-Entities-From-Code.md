@@ -40,3 +40,4 @@ public class GroupManagerTest extends Manager implements AfterSceneInit {
 	}
 }
 ```
+`VisGroupManager` can be disabled in [[Runtime Configuration]]

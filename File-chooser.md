@@ -1,4 +1,4 @@
-VisUI provides a file chooser widget.
+VisUI provides a file chooser [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooser.java) widget.
  
 ![Screenshot](http://dl.kotcrab.pl/github/vis/filechooser.png)
 

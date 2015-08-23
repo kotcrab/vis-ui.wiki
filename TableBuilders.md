@@ -1,4 +1,4 @@
-Table builders [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/building/TableBuilder.java) allows to create complex tables using one table and without need to deal with colspan.
+[Table builders](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/building/TableBuilder.html) [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/building/TableBuilder.java) allows to create complex tables using one table and without need to deal with colspan.
 
 ![](http://dl.kotcrab.com/github/vis/builders.png)
 

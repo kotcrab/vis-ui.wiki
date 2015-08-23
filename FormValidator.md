@@ -1,4 +1,4 @@
-FormValidator [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/util/form/FormValidator.java) is a utility classes made for dialog that requires inputing various information and that information cannot be wrong. When input of any field in controlled form in invalid, accept button passed to FormValidaor will be displayed, and errorLabel text will be changed with error information. [Demo](http://dl.kotcrab.pl/github/vis/formvalidator.gif)
+[FormValidator](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/util/form/FormValidator.html) [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/util/form/FormValidator.java) is a utility classes made for dialog that requires inputing various information and that information cannot be wrong. When input of any field in controlled form in invalid, accept button passed to FormValidaor will be displayed, and errorLabel text will be changed with error information. [Demo](http://dl.kotcrab.pl/github/vis/formvalidator.gif)
 
 Currently `FormValidator` can check for following things:
 * Field is not empty

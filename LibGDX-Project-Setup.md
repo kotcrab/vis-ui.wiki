@@ -61,5 +61,17 @@ project(":core") {
         compile fileTree(dir: 'libs', include: '*.jar')
     }
 }
+ ```
+ * Locate the `:android` stub and add the same dependency again:
+ ```groovy
+project(":android") {
+   ...
+
+    dependencies {
+        ...
+        compile fileTree(dir: 'libs', include: '*.jar')
+    }
+}
 ```
+
 Refresh your Gradle project dependencies, either on command line or from IDE.

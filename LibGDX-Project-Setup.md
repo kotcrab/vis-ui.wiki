@@ -5,7 +5,7 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
-visRuntimeVersion = '0.2.2'
+visRuntimeVersion = '0.2.3'
 ```
 
 **Core dependency**
@@ -33,7 +33,8 @@ Table bellows shows what version of LibGDX you need for your version of VisRunti
 | 0.2.0              | 1.6.4               |
 | 0.2.1              | 1.6.4               |
 | 0.2.2              | 1.6.4               |
-| 0.2.3-SNAPSHOT     | 1.6.4               |
+| 0.2.3              | 1.6.4               |
+| 0.2.4-SNAPSHOT     | 1.6.4               |
 
 Using not matching versions may cause runtime exceptions.
 

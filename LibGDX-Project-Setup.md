@@ -43,13 +43,13 @@ If you want to use FreeType fonts you must add FreeType libGDX extension. If you
 ## Spine Runtime Setup
 Unfortunately due to Spine license, the Vis Spine Runtime cannot be distributed as Gradle dependency. This dependency must be added as JAR dependency.
 
-1. Navigate to VisEditor installation directory then `plugins/spine/lib`
-2. Copy `vis-runtime-spine.jar` to the directory `core/libs` in your Gradle project
+1. <s>Navigate to VisEditor installation directory then `plugins/spine/lib`</s> Use this [jar](http://dl.kotcrab.com/stuff/vis-runtime-spine.jar) for now (VisRuntime 0.2.3 only).
+2. Copy `vis-runtime-spine.jar` to the directory `Gradle project root/libs` (create libs folder)
 3. Alter your `build.gradle` script in the root directory as follows:
  * Locate the `:core` stub where the core project's dependencies are declared
  * Add the line in dependencies
  ```grooovy
- compile fileTree(dir: 'libs', include: '*.jar')
+ compile fileTree(dir: '../libs', include: '*.jar')
  ```
  * Your script should now look a little like this:
  ```groovy
@@ -58,7 +58,7 @@ project(":core") {
 
     dependencies {
         ...
-        compile fileTree(dir: 'libs', include: '*.jar')
+        compile fileTree(dir: '../libs', include: '*.jar')
     }
 }
  ```
@@ -69,7 +69,7 @@ project(":android") {
 
     dependencies {
         ...
-        compile fileTree(dir: 'libs', include: '*.jar')
+        compile fileTree(dir: '../libs', include: '*.jar')
     }
 }
 ```

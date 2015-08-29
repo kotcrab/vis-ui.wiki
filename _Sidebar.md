@@ -17,6 +17,7 @@
     * [[Getting Entities From Code]]
     * [[Adding New Entities To Scene From Code]]
     * [[Manipulating Camera]]
+    * [[Moving Physics Body]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]
  * [[File chooser]]

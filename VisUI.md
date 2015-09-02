@@ -103,7 +103,7 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 
 All VisUI widgets constructors do not have Skin argument, they are using VisUI.skin field.
 
-##VisTable
+### VisTable
 VisTable allows to easily set default spacing for vis components, construct it like this:
 ```
 VisTable table = new VisTable(true);
@@ -115,7 +115,10 @@ table.addSeparator() //horizontal
 table.addSeparator(true) //vertical
 ```
 
-##Default title align
+### Internal classes
+Classes inside `com.kotcrab.vis.[...].internal` packages are considered private and aren't part of public API. Changes to that classes won't be listed in change log.
+
+### Default title align
 Default title align for VisWindow and VisDialog is `Align.left` this can be changed by calling:
 ```java
 VisUI.setDefualtTitleAlign(int align)

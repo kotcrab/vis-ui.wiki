@@ -41,8 +41,6 @@ Refresh Gradle dependencies.
 <inherits name='com.kotcrab.vis.vis-ui' />
 ```
 
-**NOTE for VisUI 0.7.2 and VisUI 0.7.3:** Those version cannot be used due to invalid POM file.
-
 **NOTE for NetBeans users:** If you are targeting Android you must disable Android Lint in your `build.gradle` file:
 ```groovy
 android {

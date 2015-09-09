@@ -7,6 +7,7 @@
  * [[Adding Assets to Your Project]]
  * [[Using Scene Backup System]]
  * [[Box2d Physics]]
+ * [[Spriter]]
  * [[Grouping Entities]]
  * [[Tutorials and Demos]]
  * LibGDX Runtime

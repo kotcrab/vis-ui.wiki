@@ -15,10 +15,12 @@ compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion"
 
 **HTML dependency**
 ```groovy
-compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion:sources"
-compile "net.onedaybeard.artemis:artemis-odb:0.10.2:sources"
 compile "net.onedaybeard.artemis:artemis-odb-gwt:0.10.2"
 compile "net.onedaybeard.artemis:artemis-odb-gwt:0.10.2:sources"
+compile "net.onedaybeard.artemis:artemis-odb:0.10.2:sources"
+compile "com.kotcrab.vis:vis-runtime-gwt:$visRuntimeVersion"
+compile "com.kotcrab.vis:vis-runtime-gwt:$visRuntimeVersion:sources"
+compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion:sources"
 ```
 
 Refresh Gradle dependencies.

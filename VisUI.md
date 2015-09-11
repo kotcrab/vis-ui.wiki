@@ -4,7 +4,7 @@ VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library conta
 
 VisUI is licensed under Apache2 license meaning that you can use it for free in both commercial and non-commercial projects.
 
-##### See what's new in [VisUI 0.8.1](http://kotcrab.com/blog/2015/08/08/visui-081-released/)
+##### See what's new in [VisUI 0.8.2](http://kotcrab.com/blog/2015/09/11/visui-082-released/)
 
 ##### [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/UI/CHANGES) file (definitely read before updating!)
 

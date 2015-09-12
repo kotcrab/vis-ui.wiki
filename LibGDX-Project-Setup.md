@@ -31,16 +31,17 @@ Refresh Gradle dependencies.
 ```
 
 ### LibGDX compatibility
-Table bellows shows what version of LibGDX you need for your version of VisRuntime.
+Table bellows shows what version of LibGDX you need for your version of VisRuntime. It also shows what
+Artemis-odb version is using VisRuntime.
 
-| VisRuntime         | LibGDX              |
-| ------------------ | ------------------- |
-| 0.2.0              | 1.6.4               |
-| 0.2.1              | 1.6.4               |
-| 0.2.2              | 1.6.4               |
-| 0.2.3              | 1.6.4               |
-| 0.2.4              | 1.6.4               |
-| 0.2.5              | 1.6.5               |
+| VisRuntime         | Artemis-odb | LibGDX              |
+| ------------------ | ----------- | ------------------- |
+| 0.2.0              | 0.10.2      | 1.6.4               |
+| 0.2.1              | 0.10.2      | 1.6.4               |
+| 0.2.2              | 0.10.2      | 1.6.4               |
+| 0.2.3              | 0.10.2      | 1.6.4               |
+| 0.2.4              | 0.10.2      | 1.6.4               |
+| 0.2.5-SNAPSHOT              | 0.12.1      | 1.6.5               |
 
 Using not matching versions may cause runtime exceptions.
 

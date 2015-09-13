@@ -1,6 +1,6 @@
 Just import VisParent project via Maven integration in your IDE (pom.xml in root repository directory). Your IDE should automatically import dependent project: (VisUI, VisRuntime, VisEditor etc.) If that won't happen just import projects one by one.
 
-#### Intellij IDEA
+### Intellij IDEA
 Intellij IDEA is recommend IDE for Vis development. This section will explain how to setup Vis development environment.
 
 ##### Project Setup

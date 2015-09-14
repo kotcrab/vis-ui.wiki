@@ -41,7 +41,7 @@ Artemis-odb version is using VisRuntime.
 | 0.2.2              | 0.10.2      | 1.6.4               |
 | 0.2.3              | 0.10.2      | 1.6.4               |
 | 0.2.4              | 0.10.2      | 1.6.4               |
-| 0.2.5-SNAPSHOT              | 0.12.1      | 1.6.5               |
+| 0.2.5-SNAPSHOT              | 0.13.0      | 1.6.5               |
 
 Using not matching versions may cause runtime exceptions.
 

@@ -3,7 +3,7 @@ Adding assets to your project is very simple. To add assets open your project fo
 You will see multiple directories there.
 
 * **gfx** - add your textures here, `.png` and `.jpg` are supported
-* **atlas** - add your texture atlases here, each atlas must coexist of two files: `.atlas` and `.png` file. To create texture atlases you should use this free [tool](https://github.com/libgdx/libgdx/wiki/Texture-packer). Note: you should use texture atlases when you already have them and don't want to depackage them. VisEditor automtailcaly packages assets from gfx folder into texture atlas.
+* **atlas** - add your texture atlases here, each atlas must coexist of two files: `.atlas` and `.png` file. To create texture atlases you should use this free [tool](https://github.com/libgdx/libgdx/wiki/Texture-packer). Note: you should use texture atlases when you already have them and don't want to depackage them. VisEditor automatically packages assets from gfx folder into texture atlas.
 * **font** - TrueType fonts, file with `.ttf` format
 * **bmpfont** - Bitmap fonts files, each font must have to files: `.fnt` and `.png`. You can use free tool [Hiero](https://github.com/libgdx/libgdx/wiki/Hiero) to generate bitmap fonts, distance field fonts are supported
 * **music** - music files in `.ogg`, `.wav` or `.mp3` format (music is always streamed from file on disk)

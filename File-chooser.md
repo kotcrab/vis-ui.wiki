@@ -101,7 +101,7 @@ It is because single or multiple files can be selected. Both of them are always 
 When user selects multiple files (multi selection have to be enabled first) and you will use selected(FileHandle), you will only get first file from selected files list.
 
 ## Filter
-File list showed in chooser can by filtered by setting a file filter. To set it call:
+File list showed in chooser can be filtered by setting a file filter. To set it call:
 ```java
 chooser.setFilter(FileFilter filter)
 ```

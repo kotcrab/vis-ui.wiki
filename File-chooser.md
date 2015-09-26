@@ -33,7 +33,7 @@ selectFileButton.addListener(new ChangeListener() {
 ```
 
 ## Favorites storage
-Favorites must be persistent so they have to be saved to a preferences file. If not changed file chooser will use default that may cause sharing favorites with other applications using VisUI. To avoid that call:
+Favorites are persistent so they have to be saved to a preferences file. If not changed, file chooser will use default that may cause sharing favorites with other applications using VisUI. To avoid that call:
 ```java
 FileChooser.setFavoritesPrefsName(String name)
 ```

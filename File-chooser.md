@@ -105,4 +105,6 @@ File list showed in chooser can be filtered by setting a file filter. To set it 
 ```java
 chooser.setFilter(FileFilter filter)
 ```
-Default one filters hidden files, and files that cannot be read (when in ``OPEN`` mode) or files that cannot be written to (when in ``SAVE`` mode). Event if you only want to allow user selecting files, your filter should allow directories so user will be able to navigate in file hierarchy, use `SelectionMode.FILES` to limit selection to files only. Since VisUI 0.9.0 your filter can extend `DefaultFileFilter` to simplify it.
+Default one filters hidden files, and files that cannot be read (when in ``OPEN`` mode) or files that cannot be written to (when in ``SAVE`` mode). 
+
+Even if you only want to allow user selecting files, your filter should allow directories so user will be able to navigate in file hierarchy, use `SelectionMode.FILES` to limit selection to files only. Since VisUI 0.9.0 your filter can extend `DefaultFileFilter` to simplify it.

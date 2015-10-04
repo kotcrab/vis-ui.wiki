@@ -21,7 +21,7 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
-visuiVersion = '0.8.2'
+visuiVersion = '0.9.1'
 ```
 
 **Core dependency**
@@ -56,16 +56,15 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 
 | VisUI              | LibGDX              |
 | ------------------ | ------------------- |
-| 0.5.1              | 1.5.3               |
-| 0.6.1              | 1.5.4               |
-| 0.7.1              | 1.5.5               |
 | 0.7.5              | 1.5.6               |
 | 0.7.6              | 1.6.0               |
 | 0.7.7              | 1.6.1               |
 | 0.8.0              | 1.6.3               |
 | 0.8.1              | 1.6.4               |
 | 0.8.2              | 1.6.4               |
-| 0.9.0-SNAPSHOT     | 1.6.5               |
+| 0.9.0              | 1.6.5               |
+| 0.9.1              | 1.7.0               |
+| 0.9.2-SNAPSHOT     | 1.7.0               |
 
 Using not matching versions may cause runtime exceptions.
 ##### [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/UI/CHANGES) file (definitely read before updating!)

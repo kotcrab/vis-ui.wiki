@@ -11,5 +11,6 @@ You will see multiple directories there.
 * **scene** - your scene files, created from VisEditor
 * **particle** - particles files, each particle effect coexist of minimum two files: .p file and one or more .png images. You can use this free [tool](https://github.com/libgdx/libgdx/wiki/2D-Particle-Editor) to create particle effects.
 * **shader** - (since VisEditor 0.2.1) shader files, each shader must have two files: `.frag` (Fragment Shader) file and `.vert` (Vertex Shader) file
-* **spine** - spine anmations in either JSON or binary format. Each animation must have three files: `.atlas` file, `.png` file and `.json` (text) or `.skel` (binary), don't forget to enable Spine plugin first (File -> Settings -> Plugin tick `spine` and restart VisEditor.
+* **spine** - Spine animations in either JSON or binary format. Each animation must have three files: `.atlas` file, `.png` file and `.json` (text) or `.skel` (binary), don't forget to enable Spine plugin first (File -> Settings -> Plugin tick `spine` and restart VisEditor.
+* **spriter** - Spriter animations in SCML file. Each animation in separate folder. Follow this guide for more information: [[Using Spriter|Spriter]]
 

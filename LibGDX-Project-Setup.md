@@ -30,6 +30,15 @@ Refresh Gradle dependencies.
 <inherits name='com.kotcrab.vis.vis-runtime' />
 ```
 
+In same files declare your packages with components and systems like here:
+```xml
+<extend-configuration-property name="artemis.reflect.include" value="com.kotcrab.vis.demo.jumper.component" />
+<extend-configuration-property name="artemis.reflect.include" value="com.kotcrab.vis.demo.jumper.system" />
+<extend-configuration-property name="artemis.reflect.include" value="com.kotcrab.vis.demo.jumper.manager" />
+```
+
+**Important:** You need runtime 0.2.6-SNAPSHOT if you want to use GWT.
+
 ### LibGDX compatibility
 Table bellows shows what version of LibGDX you need for your version of VisRuntime. It also shows what
 Artemis-odb version is using VisRuntime.
@@ -42,7 +51,7 @@ Artemis-odb version is using VisRuntime.
 | 0.2.3              | 0.10.2      | 1.6.4               |
 | 0.2.4              | 0.10.2      | 1.6.4               |
 | 0.2.5              | 0.13.1      | 1.7.0               |
-| 0.2.5-SNAPSHOT              | 0.13.1      | 1.7.0               |
+| 0.2.6-SNAPSHOT              | 0.13.1      | 1.7.0               |
 
 Using not matching versions may cause runtime exceptions.
 

@@ -9,6 +9,7 @@ PopupMenu is a standard menu that can be displayed anywhere on stage. Any widget
 menu.addItem (MenuItem item)
 menu.addSeparator ()
 ```
+```setPosition()``` should be called after adding items to menu, not before. It makes sure that PopupMenu has proper alignment.
 
 #### Displaying menu
 To display or remove menu call:

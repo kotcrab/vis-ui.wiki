@@ -113,6 +113,12 @@ table.addSeparator() //horizontal
 table.addSeparator(true) //vertical
 ```
 
+### Using different `SkinScale`s
+Default VisUI skin can be too small for high resolution screens or mobile devices, in that case you can load a upscaled skin version simply by calling:
+```
+VisUI.load(SkinScale.X2);
+```
+
 ### Internal classes
 Classes inside `com.kotcrab.vis.[...].internal` packages are considered private and aren't part of public API. Changes to that classes won't be listed in change log.
 

@@ -98,6 +98,8 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | VisTree       | Tree                |
 | VisWindow     | Window              |
 | VisTable      | Table               |
+| DragPane      | -                   |
+| TabbedPane    | -                   |
 
 All VisUI widgets constructors do not have Skin argument, they are using VisUI.skin field.
 

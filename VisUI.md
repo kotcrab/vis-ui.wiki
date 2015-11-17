@@ -137,3 +137,7 @@ Calling this method does not affect windows that have been already created.
 VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))
 ```
 Since VisUI 0.7.7 `uiskin.json` is generated from USL file, you may consider using USL if you want to extend existing VisUI styles. [Read more](https://github.com/kotcrab/VisEditor/wiki/USL)
+
+## See also
+* [VisEditor](http://vis.kotcrab.com/) - open source 2D game level editor made using VisUI
+* [gdx-lml-vis](https://github.com/czyzby/gdx-lml-vis) - VisUI extension for [gdx-lml](https://github.com/czyzby/gdx-lml), LibGDX Markup Language for UI - [web demo](http://vis.kotcrab.com/demo/lml/)

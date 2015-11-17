@@ -3,7 +3,7 @@
 
 `DragPane` children are not draggable by default: not unless `Draggable` listener is set with `setDraggable` method. This method will automatically attach - or clear, if null - draggable listener to its children, adding the actual dragging functionality. `DragPane` itself is just a container of actors that allows to add children by dropping.
 ##Sample
-```
+```java
 // Creating a drag pane using an internal GridGroup:
 DragPane dragPane = new DragPane(new GridGroup()); 
 // Creating dragging listener:

@@ -82,6 +82,7 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | VisUI         | Standard scene2d.ui |
 | ------------- | ------------------- |
 | VisLabel      | Label               |
+| [LinkLabel](https://github.com/kotcrab/VisEditor/wiki/LinkLabel) | -                    |
 | VisCheckBox   | CheckBox            |
 | VisList       | List                |
 | VisProgressBar| ProgressBar         |
@@ -95,11 +96,14 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | VisImageTextButton | ImageTextButton |
 | VisImageButton | ImageButton        |
 | VisTextField  | TextField           |
+| [[VisValidableTextField]] | -       |
 | VisTree       | Tree                |
 | VisWindow     | Window              |
 | VisTable      | Table               |
-| DragPane      | -                   |
-| TabbedPane    | -                   |
+| [[DragPane]]  | -                   |
+| [[TabbedPane]]    | -               |
+| [[NumberSelector|Number selector]] | - |
+| [[CollapsibleWidget]] | -          |
 
 All VisUI widgets constructors do not have Skin argument, they are using VisUI.skin field.
 

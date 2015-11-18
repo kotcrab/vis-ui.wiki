@@ -9,6 +9,8 @@ DragPane dragPane = new DragPane(new GridGroup());
 Draggable draggable = new Draggable();
 // Children cannot be dragged out of the pane:
 draggable.setKeepWithinParent(true);
+// Other widgets will not receive mouse events during dragging:
+draggable.setBlockInput(true);
 // Original child actor is invisible during dragging; only dragged actor mimic is rendered:
 draggable.setInvisibleWhenDragged(true);
 // All dragPane children will have the listener attached:
@@ -25,6 +27,6 @@ If you need to filter dropped actors, implement `DragPaneListener` and use `Drag
 ##Draggable
 You're not forced to work with `DragPane`. `Draggable` can be attached to any actor, even to these not in a `DragPane`. If you need custom dragging functionality, you can implement your own `DragListener` and set it with `Draggable#setListener`.
 
-Note that default listener implementation handles `DragPane` functionality; if the change the listener without extending the default one, actors with this `Draggable` will no longer be added to `DragPane`s. This actually might be desired, as you can drop `DragPane` altogether and use your custom containers of dragged actors.
+Note that default listener implementation handles `DragPane` functionality; if you set a custom listener without extending the `DragPane$DefaultDragListener`, actors with this `Draggable` will no longer be added to `DragPane`s. This actually might be desired, as you can drop `DragPane` altogether and use your custom containers of dragged actors.
 
 Also, `Draggable` contains a few static, modifiable fields that allow you to change default settings. If you want to globally change initial `DragListener` or general look settings, modify static fields - they are used while constructing new `Draggable` objects.

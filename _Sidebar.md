@@ -32,7 +32,7 @@
  * [[Tooltips]]
  * [[TableBuilders]]
  * [[TabbedPane]]
+ * [[DragPane]]
  * [[GridGroup]]
  * [[LinkLabel]]
  * [[I18N|VisUI I18N]]
- * [[DragPane]]

@@ -9,7 +9,7 @@ group.addActor(actor2)
 //...
 ```
 
-Grid group can be embedded in scrollpane. However in such case scrolling in X direction must be disabled.
+Grid group can be embedded in scroll pane. However in such case scrolling in X direction must be disabled.
 
 ```java
 VisScrollPane scrollPane = new VisScrollPane(group);

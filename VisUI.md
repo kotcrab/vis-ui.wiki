@@ -6,7 +6,7 @@ VisUI is licensed under Apache2 license meaning that you can use it for free in 
 
 ##### See what's new in [VisUI 0.9.3/0.9.4](http://kotcrab.com/blog/2015/11/23/visui-093-released/)
 
-##### [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/UI/CHANGES) file (definitely read before updating!)
+##### [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/UI/CHANGES.md) file (definitely read before updating!)
 
 #####[Web demo!](http://vis.kotcrab.com/demo/ui)
 

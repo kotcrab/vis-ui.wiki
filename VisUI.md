@@ -29,17 +29,17 @@ visuiVersion = '0.9.4'
 compile "com.kotcrab.vis:vis-ui:$visuiVersion"
 ```
 
-**HTML dependency**
+**HTML dependency** (only if you are using HTML)
 ```groovy
 compile "com.kotcrab.vis:vis-ui:$visuiVersion:sources"
 ```
 
-Refresh Gradle dependencies.
-
-``GdxDefinition.gwt.xml`` and ``GdxDefinitionSuperdev.gwt.xml`` (only if you are using HTML)
+``GdxDefinition.gwt.xml`` and ``GdxDefinitionSuperdev.gwt.xml``:
 ```xml
 <inherits name='com.kotcrab.vis.vis-ui' />
 ```
+
+Refresh Gradle dependencies.
 
 **NOTE for NetBeans users:** If you are targeting Android you must disable Android Lint in your `build.gradle` file:
 ```groovy
@@ -56,13 +56,6 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 
 | VisUI              | LibGDX              |
 | ------------------ | ------------------- |
-| 0.7.5              | 1.5.6               |
-| 0.7.6              | 1.6.0               |
-| 0.7.7              | 1.6.1               |
-| 0.8.0              | 1.6.3               |
-| 0.8.2              | 1.6.4               |
-| 0.9.0              | 1.6.5               |
-| 0.9.1              | 1.7.0               |
 | 0.9.4              | 1.7.1               |
 | 0.9.5-SNAPSHOT     | 1.7.1               |
 

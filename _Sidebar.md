@@ -11,6 +11,9 @@
  * [[Grouping Entities]]
  * [[VisEditor and Version Control]]
  * [[Tutorials and Demos]]
+ * Troubleshooting
+    * [[Locating Log Files]]
+    * [[Damaged Assets Metadata|Troubleshooting:-Damaged-Assets-Metadata]]
  * LibGDX Runtime
     * [[Introduction|LibGDX Runtime Introduction]]
     * [[Project Setup|LibGDX Project Setup]]

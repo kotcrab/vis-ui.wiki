@@ -9,6 +9,7 @@
  * [[Box2d Physics]]
  * [[Spriter]]
  * [[Grouping Entities]]
+ * [[VisEditor and Version Control]]
  * [[Tutorials and Demos]]
  * LibGDX Runtime
     * [[Introduction|LibGDX Runtime Introduction]]

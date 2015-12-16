@@ -1,21 +1,20 @@
-Box2d physics body can be obtained from `PhysicsComponent`. Then you can use standard box2d methods to set velocity, apply forces, impulses etc. If Entity has `SpriteComponent`, it will be automatically updated by VisRuntime, this behavior can be disabled in [[Runtime Configuration]]
+Box2d physics body can be obtained from `PhysicsBody`. Then you can use standard box2d methods to set velocity, apply forces, impulses etc. If Entity has `VisSprite`, it will be automatically updated by VisRuntime, this behavior can be disabled in [[SceneConfig]].
 
 Example of moving physics body:
 ```java
-@Wire
 public class PlayerSystem extends BaseSystem implements AfterSceneInit {
-		//assigned by artemis, see @Wire annotation at the top
-        ComponentMapper<SpriteComponent> spriteCm;
-        ComponentMapper<PhysicsComponent> physicsCm;
+		//assigned by artemis
+		ComponentMapper<VisSprite> spriteCm;
+        ComponentMapper<PhysicsBody> physicsCm;
         VisIDManager idManager;
  
-        Sprite sprite;
+        VisSprite sprite;
         Body body;
        
         @Override
         public void afterSceneInit() {
                 Entity player = idManager.get("player");
-                sprite = spriteCm.get(player).sprite;
+                sprite = spriteCm.get(player);
                 body = physicsCm.get(player).body;
         }
  

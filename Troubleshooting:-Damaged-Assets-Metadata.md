@@ -1,6 +1,6 @@
 _This article applies to VisEditor 0.3_
 
-Assets metadata stores information about directorates you marked as certain contest roots. Eg. you need to mark gieven folder as "Music Folder" before you will be able to add music entities to scene. If you see message that your assets metadata then it means that VisEditor failed at saving or loading your metadata file. You should do the following things:
+Assets metadata stores information about directorates you marked as certain contest roots. Eg. you need to mark given folder as "Music Folder" before you will be able to add music entities to scene. If you see message telling you that assets metadata is missing then it means that VisEditor failed to load or save your metadata file. You should do the following things:
 
 **If problem occurred during metadata loading:**
 

@@ -8,7 +8,7 @@ world.createEntity().edit()
 	.add(new Renderable(0)) //z index
 	.add(new Layer(0)) //layer id
 	.add(new VisSprite(textureRegion))
-        .add(new Transform(), new Tint(), new Origin())
+	.add(new Transform(), new Tint(), new Origin())
 ```
 
 ### Using Layers ID properly

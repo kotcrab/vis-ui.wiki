@@ -7,4 +7,4 @@ VisEditor 0.3.0 uses different project format and saves scenes in JSON, for this
 5. If you are using libGDX runtime, update it to 0.3.0 and refactor your code. See [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/Runtime/CHANGES.md) file. Create thread on our [forums](http://forum.kotcrab.com/) if you are stuck or need help with new runtime.
 
 ##### Help, conversion went wrong
-Create thread on our [forums](http://forum.kotcrab.com/) describing what went wrong, don't forget to include conversion-log.txt, conversion-error-log.txt (located it new project folder) and VisEditor log file.
+Create thread on our [forums](http://forum.kotcrab.com/) describing what went wrong, don't forget to include `conversion-log.txt`, `conversion-error-log.txt` (located in new project folder) and VisEditor log file.

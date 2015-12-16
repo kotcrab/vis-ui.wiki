@@ -20,6 +20,7 @@
     * [[Project Setup|LibGDX Project Setup]]
     * [[Loading Scenes]]
     * [[Runtime Configuration]]
+    * [[Scene Config]]
     * [[Getting Entities From Code]]
     * [[Adding New Entities To Scene From Code]]
     * [[Manipulating Camera]]

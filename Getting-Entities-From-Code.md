@@ -7,9 +7,8 @@ Runtime has two built-in managers that allows to get entities and group by their
 
 #### VisIDManager
 ```java
-@Wire
 public class TestManager extends Manager implements AfterSceneInit {
-	//this will be automatically assigned by artemis-odb, see @Wire annotation above
+	//this will be automatically assigned by artemis-odb
 	private VisIDManager idManager;
 
 	@Override
@@ -25,9 +24,8 @@ public class TestManager extends Manager implements AfterSceneInit {
 
 #### VisGroupManager
 ```java
-@Wire
 public class GroupManagerTest extends Manager implements AfterSceneInit {
-	//this will be automatically assigned by artemis-odb, see @Wire annotation above
+	//this will be automatically assigned by artemis-odb
 	private VisGroupManager groupManager;
 
 	@Override

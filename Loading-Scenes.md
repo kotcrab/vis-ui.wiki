@@ -11,8 +11,8 @@ In most situations you will want to add your own managers and systems into entit
 
 ```java
 SceneParameter parameter = new SceneParameter();
-parameter.managers.add(new TestManager());
-parameter.systems.add(new TestSystem());
+parameter.config.addSystem(new TestManager());
+parameter.config.addSystem(new TestSystem());
 
 VisAssetManager manager = new VisAssetManager(batch);
 Scene scene = manager.loadSceneNow("scene/test.scene", parameter);
@@ -63,8 +63,8 @@ public class MyGame extends ApplicationAdapter {
 
 		//allows to add own managers and systems into artemis-odb
 		SceneParameter parameter = new SceneParameter();
-		parameter.managers.add(new TestManager());
-		parameter.systems.add(new TestSystem());
+		parameter.config.addSystem(new TestManager());
+		parameter.config.addSystem(new TestSystem());
 
 		//loads scene
 		scene = manager.loadSceneNow("scene/test.scene", parameter);

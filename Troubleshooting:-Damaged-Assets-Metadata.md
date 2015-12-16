@@ -5,6 +5,7 @@ Assets metadata stores information about directorates you marked as certain cont
 **If problem occurred during metadata loading:**
 
 1. Don't panic, it is relatively easy to fix this problem. Don't open any scenes before you restore metadata.
+1. Make sure that you all needed plugins were loaded correctly.
 2. If possible use your version control to restore file `vis\modules\assetsMetadata.json`
 3. If you don't have version control then try restoring from backup file located in `vis\modules\.backup\assetsMetadata.json.bak`, simply copy this file to `vis\modules\assetsMetadata.json` (don't forget to remove `.bak` extension)
 4. If problem still persists you will have to manually rebuild metadata. Backup your project then in VisEditor mark all directories as they were marked before problem occurred. After you are done you can use VisEditor normally. Don't worry if you forget about one or mark it wrong, nothing bad should happen.

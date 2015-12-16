@@ -1,13 +1,14 @@
 Each entity that is rendered on screen have at least 3 components:
-* RenderableComponent - stores Z index
-* LayerComponent - stores layer ID
-* Component holding content to render: eg. SpriteComponent, TextComponent, ParticleComponent etc.
+* Renderable - stores Z index
+* Layer - stores layer ID
+* Component holding content to render: eg. VisSprite, VisText, VisParticle etc.
 
 ```java
 world.createEntity().edit()
-	.add(new RenderableComponent(0)) //z index
-	.add(new LayerComponent(0)) //layer id
-	.add(new SpriteComponent(new Sprite(texture)))
+	.add(new Renderable(0)) //z index
+	.add(new Layer(0)) //layer id
+	.add(new VisSprite(textureRegion))
+        .add(new Transform(), new Tint(), new Origin())
 ```
 
 ### Using Layers ID properly

@@ -5,7 +5,7 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
-visRuntimeVersion = '0.2.5'
+visRuntimeVersion = '0.3.0'
 ```
 
 **Core dependency**
@@ -15,9 +15,9 @@ compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion"
 
 **HTML dependency**
 ```groovy
-compile "net.onedaybeard.artemis:artemis-odb-gwt:0.13.1"
-compile "net.onedaybeard.artemis:artemis-odb-gwt:0.13.1:sources"
-compile "net.onedaybeard.artemis:artemis-odb:0.13.1:sources"
+compile "net.onedaybeard.artemis:artemis-odb-gwt:1.2.1"
+compile "net.onedaybeard.artemis:artemis-odb-gwt:1.2.1:sources"
+compile "net.onedaybeard.artemis:artemis-odb:1.2.1:sources"
 compile "com.kotcrab.vis:vis-runtime-gwt:$visRuntimeVersion"
 compile "com.kotcrab.vis:vis-runtime-gwt:$visRuntimeVersion:sources"
 compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion:sources"
@@ -37,8 +37,6 @@ In same files declare your packages with components and systems like here:
 <extend-configuration-property name="artemis.reflect.include" value="com.kotcrab.vis.demo.jumper.manager" />
 ```
 
-**Important:** You need runtime 0.2.6-SNAPSHOT if you want to use GWT.
-
 ### LibGDX compatibility
 Table bellows shows what version of LibGDX you need for your version of VisRuntime. It also shows what
 Artemis-odb version is using VisRuntime.
@@ -51,7 +49,9 @@ Artemis-odb version is using VisRuntime.
 | 0.2.3              | 0.10.2      | 1.6.4               |
 | 0.2.4              | 0.10.2      | 1.6.4               |
 | 0.2.5              | 0.13.1      | 1.7.0               |
-| 0.2.6-SNAPSHOT              | 0.13.1      | 1.7.0               |
+| 0.2.6              | 0.13.1      | 1.7.0               |
+| 0.3.0              | 1.2.1      | 1.7.1               |
+| 0.3.1-SNAPSHOT     | 1.2.1       | 1.7.1               |
 
 Using not matching versions may cause runtime exceptions.
 
@@ -61,7 +61,7 @@ If you want to use FreeType fonts you must add FreeType libGDX extension. If you
 ## Spine Runtime Setup
 Unfortunately due to Spine license, the Vis Spine Runtime cannot be distributed as Gradle dependency. This dependency must be added as JAR dependency.
 
-1. <s>Navigate to VisEditor installation directory then `plugins/spine/lib`</s> Use this [jar](http://dl.kotcrab.com/stuff/vis-runtime-spine.jar) for now.
+1. Navigate to VisEditor installation directory then `plugins/spine/lib`
 2. Copy `vis-runtime-spine.jar` to the directory `Gradle project root/libs` (create libs folder)
 3. Alter your `build.gradle` script in the root directory as follows:
  * Locate the `:core` stub where the core project's dependencies are declared

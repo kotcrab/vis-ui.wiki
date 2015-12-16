@@ -5,6 +5,7 @@
 * [VisEditor](http://vis.kotcrab.com)
  * [[Quick Start]]
  * [[Adding Assets to Your Project]]
+   * [[Marking Assets Directories]]
  * [[Using Scene Backup System]]
  * [[Box2d Physics]]
  * [[Spriter]]

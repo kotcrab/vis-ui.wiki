@@ -25,6 +25,7 @@
     * [[Adding New Entities To Scene From Code]]
     * [[Manipulating Camera]]
     * [[Moving Physics Body]]
+    * [[Converting projects from VisEditor 0.2.x]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]
  * [[File chooser]]

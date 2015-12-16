@@ -1,4 +1,4 @@
-Box2d physics body can be obtained from `PhysicsBody`. Then you can use standard box2d methods to set velocity, apply forces, impulses etc. If Entity has `VisSprite`, it will be automatically updated by VisRuntime, this behavior can be disabled in [[SceneConfig]].
+Box2d physics body can be obtained from `PhysicsBody`. Then you can use standard box2d methods to set velocity, apply forces, impulses etc. If Entity has `VisSprite`, it will be automatically updated by VisRuntime, this behavior can be disabled in [[Scene Config]].
 
 Example of moving physics body:
 ```java

@@ -124,7 +124,7 @@ Classes inside `com.kotcrab.vis.[...].internal` packages are considered private 
 ### Default title align
 Default title align for VisWindow and VisDialog is `Align.left` this can be changed by calling:
 ```java
-VisUI.setDefualtTitleAlign(int align)
+VisUI.setDefaultTitleAlign(int align)
 ```
 Calling this method does not affect windows that have been already created.
 

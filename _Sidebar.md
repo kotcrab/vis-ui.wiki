@@ -12,6 +12,7 @@
  * [[Grouping Entities]]
  * [[VisEditor and Version Control]]
  * [[Tutorials and Demos]]
+ * [[Converting projects from VisEditor 0.2.x]]
  * Troubleshooting
     * [[Locating Log Files]]
     * [[Damaged Assets Metadata|Troubleshooting:-Damaged-Assets-Metadata]]
@@ -25,7 +26,6 @@
     * [[Adding New Entities To Scene From Code]]
     * [[Manipulating Camera]]
     * [[Moving Physics Body]]
-    * [[Converting projects from VisEditor 0.2.x]]
 * [[USL - UI Styling Language|USL]]
 * [[VisUI]]
  * [[File chooser]]

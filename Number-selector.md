@@ -8,7 +8,7 @@ Example usage:
 NumberSelector selector = new NumberSelector("number selector:", 0, 0, 100, 1);
 selector.addChangeListener(new NumberSelectorListener() {
 	@Override
-	public void changed (int number) {
+	public void changed (float number) {
 		//do something on change
 	}
 });

@@ -20,7 +20,9 @@ VisEditor loads plugins from: `app folder/plugins/`. Each plugin has it's own se
 
 As the time of writing this, plugins can't be hot swapped and can't be loaded after VisEditor initialization phase however this might change in the future.
 
-### Plugin Manifest
+Writing plugins required knowledge of VisRuntime ([javadocs](http://vis.kotcrab.com/docs/runtime/)) and VisEditor public API ([javadocs](http://vis.kotcrab.com/docs/plugin-api/))
+
+#### Plugin Manifest
 Plugin manifest must contain following entries or it won't be loaded by editor:
 ```
 Plugin-Id: fancy-plugin

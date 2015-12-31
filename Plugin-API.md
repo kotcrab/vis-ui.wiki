@@ -40,7 +40,11 @@ Plugin-Compatibility: 4     # target editor compatibility, 4 for 0.3.X
 Tools like Maven or Gradle can be used to automate plugin manifest generation.
 
 ### Tools setup
-1. VisEditor jar is not available in Maven Central and must be installed manually, [download stable editor](http://dl.kotcrab.com/vis/editor/stable/) version you want to target, navigate to that folder and execute following command to install it to your local repository: `mvn install:install-file -Dfile=vis-editor-x.y.z.jar`
+1. VisEditor jar is not available in Maven Central and must be installed manually. In clonned repository execute following commands:
+```
+git checkout editor-xyz #eg. git checkout editor-030
+mvn install
+```
 2. Setup your Vis development environment in Intellij IDEA as described in [[Building Vis From Source]] (you only need to do "Project Setup" and "Launching Editor" parts)
 
 ### Workflow

@@ -81,3 +81,14 @@ Let's create our plugin project.
 3. Look for `outputDirectory` and modify it so it will match your case, you can even set it to absolute path if needed. Generally it needs to points into: `your cloned repository/Editor/target/your plugin id`
 4. At the bottom modify version field so it will match your editor version that you are targeting.
 5. In project explorer, in your project folder delete `src` directory, then recreate it, inside it create your package like in any other Java project (eg. `src/com/kotcrab/vis/firstplugin`)
+
+### Launching editor with your plugin
+Now, when everyting is ready you can compile your plugin and launch editor, thanks to IDEA this can be combined into single launch laction. 
+1. Open `Run configurations` settings (Ctrl+Shift+A then search for Edit Configurations). Clone you normal Editor launch configuration and call it eg. `Editor with MyPlguin`
+2. Find `Before launch` section, add new item `Run Maven Goal`
+3. Select your plugin project folter
+4. In command line field put `package`, press OK
+5. Save and run your config. Your plugin will be automatically compiled, packaged and placed in editor directory then Editor will be run.
+6. In Editor go to Plugins settings, active your new plugin and close editor.
+
+### First plugin class

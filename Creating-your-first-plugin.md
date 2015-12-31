@@ -25,6 +25,7 @@ Let's create our plugin project.
     </properties>
 
     <build>
+        <sourceDirectory>src</sourceDirectory>
         <resources>
             <resource>
                 <directory>src</directory>
@@ -83,7 +84,8 @@ Let's create our plugin project.
 5. In project explorer, in your project folder delete `src` directory, then recreate it, inside it create your package like in any other Java project (eg. `src/com/kotcrab/vis/firstplugin`)
 
 ### Launching editor with your plugin
-Now, when everyting is ready you can compile your plugin and launch editor, thanks to IDEA this can be combined into single launch laction. 
+Now, when everything is ready you can compile your plugin and launch editor, thanks to IDEA this can be combined into single launch action. 
+
 1. Open `Run configurations` settings (Ctrl+Shift+A then search for Edit Configurations). Clone you normal Editor launch configuration and call it eg. `Editor with MyPlguin`
 2. Find `Before launch` section, add new item `Run Maven Goal`
 3. Select your plugin project folter
@@ -92,3 +94,5 @@ Now, when everyting is ready you can compile your plugin and launch editor, than
 6. In Editor go to Plugins settings, active your new plugin and close editor.
 
 ### First plugin class
+
+### Project auto loading

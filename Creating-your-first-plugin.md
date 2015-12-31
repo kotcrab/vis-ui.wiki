@@ -95,4 +95,27 @@ Now, when everything is ready you can compile your plugin and launch editor, tha
 
 ### First plugin class
 
+Let's create our first plugin class, create new Java file in your package. It swill simply say something when editor is loading:
+```java
+import com.kotcrab.vis.editor.Log;
+import com.kotcrab.vis.editor.module.Module;
+import com.kotcrab.vis.editor.module.editor.EditorModule;
+import com.kotcrab.vis.editor.plugin.api.ContainerExtension;
+import com.kotcrab.vis.runtime.plugin.VisPlugin;
+
+@VisPlugin
+public class FirstClass extends EditorModule implements ContainerExtension {
+	private static final String TAG = "FirstClass";
+
+	@Override
+	public void init () {
+		Log.info(TAG, "Hello from plugin!");
+	}
+
+	@Override
+	public ExtensionScope getScope () {
+		return ExtensionScope.EDITOR;
+	}
+}
+
 ### Project auto loading

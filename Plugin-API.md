@@ -1,10 +1,11 @@
 # WORK IN PROGRESS
+# Don't try to do anything yet, please
 
 ***
 
 VisEditor possibilities can be extended by writing plugins. This article will show you general principles of creating plugins. Note that VisEditor plugin API is not mature and it subject to change in the future, consider contacting me (Kotcrab) before you start doing something super complex.
 
-VisEditor loads plugins from: `app folder/plugins/`. Each plugin has it's own separate folder. Inside that folder there is one jar plugin file with valid plugin manifest. Optionally there may be additional directory there called `lib` where external plugin libraries are stored. Example:
+VisEditor loads plugins from: `app folder/plugins/`. Each plugin has it's own separate folder. Inside that folder there is one jar plugin file. Optionally there may be additional directory there called `lib` where external plugin libraries are stored. Example directory structure:
 ```
 -editor app directory
  |- vis-editor-x.y.z.jar           # main editor jar file
@@ -20,10 +21,13 @@ VisEditor loads plugins from: `app folder/plugins/`. Each plugin has it's own se
 
 As the time of writing this, plugins can't be hot swapped and can't be loaded after VisEditor initialization phase however this might change in the future.
 
-Writing plugins required knowledge of VisRuntime ([javadocs](http://vis.kotcrab.com/docs/runtime/)) and VisEditor public API ([javadocs](http://vis.kotcrab.com/docs/plugin-api/)). Maven must be installed and command `mvn` must be available from terminal.
+Requirements:
+* knowledge of VisRuntime ([javadocs](http://vis.kotcrab.com/docs/runtime/)) and VisEditor public API ([javadocs](http://vis.kotcrab.com/docs/plugin-api/)). 
+* Maven must be installed and command `mvn` must be available from terminal.
+* Intellij IDEA (not required however this article will only cover setup in IDEA)
 
 #### Plugin Manifest
-Plugin manifest must contain following entries or it won't be loaded by editor:
+Plugin jar manifest must contain following entries or it won't be loaded by editor:
 ```
 Plugin-Id: fancy-plugin     # plugin id in lowercase, words separated by dash
 Plugin-Name: Fancy Plugin   # human readable name
@@ -35,14 +39,11 @@ Plugin-Compatibility: 4     # target editor compatibility, 4 for 0.3.X
 Tools like Maven or Gradle can be used to automate plugin manifest generation. (see bellow)
 
 ### Tools setup
-1. VisEditor jar is not available in Maven Central and must be installed manually, [download stable editor](http://dl.kotcrab.com/vis/editor/stable/) version you want to target, navigate to that folder and execute command to install it to your local repository: `mvn install:install-file -Dfile=vis-editor-x.y.z.jar`
-2. Setup your Vis development environment as described in [[Building Vis From Source]]
+1. VisEditor jar is not available in Maven Central and must be installed manually, [download stable editor](http://dl.kotcrab.com/vis/editor/stable/) version you want to target, navigate to that folder and execute following command to install it to your local repository: `mvn install:install-file -Dfile=vis-editor-x.y.z.jar`
+2. Setup your Vis development environment in Intellij IDEA as described in [[Building Vis From Source]] (you only need to do "Project Setup" and "Launching Editor" parts)
 
 ### Workflow
-WIP
-
-### Debugging
-If you followed previous steps all you need to do is to set breakpoints in your plugin code and run your launch config in debug mode 
+Write some plugin code, compile plugin and put it in `editor/plugins/your-plguin-folder`, run editor and test changes, rinse and repeat. 
 
 ### Build tools examples
 

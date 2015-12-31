@@ -13,7 +13,7 @@
  * [[VisEditor and Version Control]]
  * [[Tutorials and Demos]]
  * [[Converting projects from VisEditor 0.2.x]]
- * [[Plugin API]]
+ * [[Plugin API]] (work in progress)
  * Troubleshooting
     * [[Locating Log Files]]
     * [[Damaged Assets Metadata|Troubleshooting:-Damaged-Assets-Metadata]]

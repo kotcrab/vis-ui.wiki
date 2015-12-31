@@ -117,5 +117,12 @@ public class FirstClass extends EditorModule implements ContainerExtension {
 		return ExtensionScope.EDITOR;
 	}
 }
+```
 
 ### Project auto loading
+Creating plugin requires launching editor many times, it may be inconvient to load project manually every time. There is one trick that will allow to automatize it. In VisEditor click `Help|About` and `Open App Data Folder`, there create new file `debug.this`, open it in text editor and put two lines, one with project path to load and second with full scene path to load. If you don't want to auto load scene put single space in second line but don't leave it empty. Example file:
+
+```
+E:\Git\VisEditor-SuperJumper-Demo\
+E:\Git\VisEditor-SuperJumper-Demo\vis\assets\scene\game.scene
+```

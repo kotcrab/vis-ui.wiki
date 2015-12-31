@@ -20,16 +20,100 @@ VisEditor loads plugins from: `app folder/plugins/`. Each plugin has it's own se
 
 As the time of writing this, plugins can't be hot swapped and can't be loaded after VisEditor initialization phase however this might change in the future.
 
-Writing plugins required knowledge of VisRuntime ([javadocs](http://vis.kotcrab.com/docs/runtime/)) and VisEditor public API ([javadocs](http://vis.kotcrab.com/docs/plugin-api/))
+Writing plugins required knowledge of VisRuntime ([javadocs](http://vis.kotcrab.com/docs/runtime/)) and VisEditor public API ([javadocs](http://vis.kotcrab.com/docs/plugin-api/)). Maven must be installed and command `mvn` must be available from terminal.
 
 #### Plugin Manifest
 Plugin manifest must contain following entries or it won't be loaded by editor:
 ```
-Plugin-Id: fancy-plugin
-Plugin-Name: Fancy Plugin
-Plugin-Description: Plugin that does all the fancy things
-Plugin-Provider: Kotcrab
-Plugin-Version: 1.0.0
-Plugin-Compatibility: 4
+Plugin-Id: fancy-plugin     # plugin id in lowercase, words separated by dash
+Plugin-Name: Fancy Plugin   # human readable name
+Plugin-Description: Plugin that does all the fancy things  #short description
+Plugin-Provider: Kotcrab    # author name
+Plugin-Version: 1.0.0       # plugin version
+Plugin-Compatibility: 4     # target editor compatibility, 4 for 0.3.X
 ```
 Tools like Maven or Gradle can be used to automate plugin manifest generation. (see bellow)
+
+### Tools setup
+1. VisEditor jar is not available in Maven Central and must be installed manually, [download stable editor](http://dl.kotcrab.com/vis/editor/stable/) version you want to target, navigate to that folder and execute command to install it to your local repository: `mvn install:install-file -Dfile=vis-editor-x.y.z.jar`
+2. Setup your Vis development environment as described in [[Building Vis From Source]]
+
+### Workflow
+WIP
+
+### Debugging
+If you followed previous steps all you need to do is to set breakpoints in your plugin code and run your launch config in debug mode 
+
+### Build tools examples
+
+Example Maven POM file for plugin
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>fancy-plugin</artifactId>
+    <packaging>jar</packaging>
+    <version>1.0.0</version>
+    <name>Fancy plugin</name>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <build>
+        <resources>
+            <resource>
+                <directory>src</directory>
+                <includes>
+                    <include>**/*</include>
+                </includes>
+                <excludes>
+                    <exclude>**/*.java</exclude>
+                </excludes>
+            </resource>
+        </resources>
+
+        <plugins>
+            <plugin>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.3</version>
+                <configuration>
+                    <source>1.8</source>
+                    <target>1.8</target>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <version>2.6</version>
+                <configuration>
+                    <archive>
+                        <manifestEntries>
+                            <Plugin-Id>${project.artifactId}</Plugin-Id>
+                            <Plugin-Name>${project.name}</Plugin-Name>
+                            <Plugin-Description>Plugin that does all the fancy things</Plugin-Description>
+                            <Plugin-Provider>Kotcrab</Plugin-Provider>
+                            <Plugin-Version>${project.version}</Plugin-Version>
+                            <Plugin-Compatibility>4</Plugin-Compatibility>
+                        </manifestEntries>
+                    </archive>
+                    <outputDirectory>../../Editor/target/plugins/fancy-plugin</outputDirectory>
+                    <finalName>${project.artifactId}</finalName>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.kotcrab.vis</groupId>
+            <artifactId>vis-editor</artifactId>
+            <version>0.3.0</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+</project>
+```

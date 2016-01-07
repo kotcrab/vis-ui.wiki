@@ -98,7 +98,7 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | [[NumberSelector|Number selector]] | - |
 | [[CollapsibleWidget]] | -          |
 
-All VisUI widgets constructors do not have Skin argument, they are using VisUI.skin field.
+Using Vis widgets is necessary for proper focus border management. All VisUI widgets constructors do not have Skin argument, they are using VisUI.skin field.
 
 ### VisTable
 VisTable allows to easily set default spacing for vis components, construct it like this:

@@ -1,9 +1,9 @@
-[`VisValidableTextField`](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/VisValidableTextField.html) [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/VisValidableTextField.java) is a text field that input can be validated, input validation is done by implementation of `InputValidator`. Text field can have any number of validators, if any of them return that input is invalid, field border is changed to red. [Demo](http://dl.kotcrab.pl/github/vis/valiabletextfield.gif)
+[`VisValidatableTextField`](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/VisValidatableTextField.html) [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/VisValidatableTextField.java) is a text field that input can be validated, input validation is done by implementation of `InputValidator`. Text field can have any number of validators, if any of them return that input is invalid, field border is changed to red. [Demo](http://dl.kotcrab.pl/github/vis/valiabletextfield.gif)
 
 Demo source:
 ```java
 //field creation
-textField = new VisValidableTextField(new IntegerValidator());
+textField = new VisValidatableTextField(new IntegerValidator());
 
 //validator implementation
 public class IntegerValidator implements InputValidator {

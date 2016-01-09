@@ -89,7 +89,7 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | VisImageTextButton | ImageTextButton |
 | VisImageButton | ImageButton        |
 | VisTextField  | TextField           |
-| [[VisValidableTextField]] | -       |
+| [[VisValidatableTextField]] | -       |
 | VisTree       | Tree                |
 | VisWindow     | Window              |
 | VisTable      | Table               |

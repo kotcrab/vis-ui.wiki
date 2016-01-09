@@ -33,7 +33,7 @@
  * [[Color picker]]
  * [[PopupMenu and MenuBar]]
  * [[Collapsible Widget|CollapsibleWidget]]
- * [[Validable text field|VisValidableTextField]]
+ * [[Validatable text field|VisValidatableTextField]]
    * [[FormValidator]]
  * [[DialogUtils]]
  * [[Number Selector]]

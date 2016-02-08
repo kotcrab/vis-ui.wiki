@@ -42,5 +42,6 @@
  * [[TabbedPane]]
  * [[DragPane]]
  * [[GridGroup]]
+ * [[ListView]]
  * [[LinkLabel]]
  * [[I18N|VisUI I18N]]

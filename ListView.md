@@ -23,6 +23,14 @@ listView.setItemClickListener(new ItemClickListener<Model>() {
 		System.out.println("Clicked: " + item.name);
 	}
 });
+```
+
+# TODO
 
 ## Creating custom adapter
 
+## Items selection
+
+## View header and footer
+
+## View UpdatePolicy

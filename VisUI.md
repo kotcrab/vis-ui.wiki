@@ -75,7 +75,7 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | VisUI         | Standard scene2d.ui |
 | ------------- | ------------------- |
 | VisLabel      | Label               |
-| [LinkLabel](https://github.com/kotcrab/VisEditor/wiki/LinkLabel) | -                    |
+| [[LinkLabel]] | -                   |
 | VisCheckBox   | CheckBox            |
 | VisList       | List                |
 | VisProgressBar| ProgressBar         |
@@ -94,11 +94,13 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | VisWindow     | Window              |
 | VisTable      | Table               |
 | [[DragPane]]  | -                   |
-| [[GridGroup]] | -          |
-| [[ListView]] | -          |
-| [[TabbedPane]]    | -               |
-| [[NumberSelector|Number selector]] | - |
-| [[CollapsibleWidget]] | -          |
+| [[GridGroup]] | -                   |
+| [[ListView]]  | -                   |
+| [[TabbedPane]]  | -                 |
+| [[NumberSelector|Number selector]]  | - |
+| [[CollapsibleWidget]] | -           |
+| [[ButtonBar]] | -           |
+| [[FlowGroups]] | -           |
 
 Using Vis widgets is necessary for proper focus border management. All VisUI widgets constructors do not have Skin argument, they are using VisUI.skin field.
 

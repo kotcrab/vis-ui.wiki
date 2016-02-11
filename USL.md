@@ -6,7 +6,7 @@ USL files are converted to JSON by `vis-usl.jar` utility which can be downloaded
 
 Usage: `java -jar vis-usl-x.y.z.jar <input usl file path> <output json file path>`
 
-[Download USL](http://dl.kotcrab.com/vis/usl/)
+[Download USL](http://dl.kotcrab.com/vis/usl/). USL is also available on Maven Central repository.
 
 **Examples**  
 [GDX default skin](https://github.com/kotcrab/VisEditor/blob/master/USL/src/com/kotcrab/vis/usl/gdx.usl)  

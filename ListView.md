@@ -25,9 +25,38 @@ listView.setItemClickListener(new ItemClickListener<Model>() {
 });
 ```
 
-# TODO
-
 ## Creating custom adapter
+
+Creating custom adapter will give you option to customize how `ListView` displays array items. Instead of implementing `ListAdapter` directly your adapter class should extend `ArrayAdapter` (if you are using libGDX's `Array` class) or `ArrayListAdapter` (if you are using `ArrayList`). If you want to implement adapter for custom collection extend `AbstractListAdapter` and see `ArrayAdapter` or `ArrayListAdapter` for example how to do so.
+
+In this simple adapter for `Array` we create `VisLabel` to display `String` content.
+```java
+private static class ExampleAdapter extends ArrayAdapter<String, VisTable> {
+	public ExampleAdapter (Array<String> array) {
+		super(array);
+	}
+
+	@Override
+	protected VisTable createView (String item) {
+		VisLabel label = new VisLabel(item);
+
+		VisTable table = new VisTable();
+		table.left();
+		table.add(label);
+		return table;
+	}
+}
+```
+ArrayAdapater is a generic type, first type is item type that will be stored and the second one is the type of view. 
+
+String is immutable but your items may need updating, in that case you can additionally override `updateView`:
+```java
+	@Override
+	protected void updateView (VisTable view, String item) {
+		//update your view here...
+	}
+```
+Note that you need to notify adapter that items data has changed by calling `adapter.itemsDataChanged()`
 
 ## Items selection
 

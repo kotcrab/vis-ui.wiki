@@ -1,6 +1,6 @@
 *This article applies to VisUI 1.0.0*
 
-[ListView](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/ListView.html) [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/ListView.java) allows to create advanced lists. ListView is powerful and flexible, items views are created using list adapter which allows to huge view customization. List item selection can be enabled, it allows to both single and multiple selection mode. List is scrollable, you can specify custom table header and footer. Items can be sorted using supplied comparator.
+[ListView](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/ListView.html) [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/ListView.java) allows to create advanced lists. `ListView` is powerful and flexible, items views are created using list adapter which allows for huge view customization. List's items selection can be enabled, either in single or multiple selection mode. List is scrollable, you can specify custom table header and footer. Items can be sorted using supplied comparator.
 
 ![](http://dl.kotcrab.com/github/vis/listview.png)
 
@@ -12,10 +12,10 @@ ListView<Model> view = new ListView<Model>(adapter);
 table.add(view.getMainTable()).grow();
 ```
 
-Creating `ListView` requires to pass instance of `ListAdapter` which is responsible for creating views to array items. In this case we pass `SimpleListAdapter` instance which uses `toString()` to create item view. Adapters also provide methods to manipulate collection elements such as add, remove etc. Those methods should always be used when manipulating collection displayed by ListView because they will automatically update `ListView`. If array was modified directly `adapter.itemsChanged()` must be called before user interacts with `ListView`.
+Creating `ListView` requires to pass instance of `ListAdapter` which is responsible for creating views for array items. In this case we pass `SimpleListAdapter` instance which uses `toString()` to create item view. Adapters also provide methods to manipulate collection elements such as add, remove etc. Those methods should always be used when manipulating collection displayed by `ListView` because they will automatically update `ListView`. If array was modified directly `adapter.itemsChanged()` must be called before user interacts with `ListView`.
 
 ## ItemClickListener
-If you want to get notified when user has clicked an view you can set `ItemClickListener` for ListView:
+If you want to get notified when user has clicked an view you can set `ItemClickListener` for `ListView`:
 ```java
 listView.setItemClickListener(new ItemClickListener<Model>() {
 	@Override
@@ -47,20 +47,20 @@ private static class ExampleAdapter extends ArrayAdapter<String, VisTable> {
 	}
 }
 ```
-ArrayAdapater is a generic type, first type is item type that will be stored and the second one is the type of view. 
+`ArrayAdapater` is a generic type, first type is item type that is stored in collection and the second one is the type of view. 
 
-String is immutable but your items may need updating, in that case you can additionally override `updateView`:
+String is immutable so views never need updating but your items might be mutable, in that case you can additionally override `updateView`:
 ```java
-	@Override
-	protected void updateView (VisTable view, String item) {
-		//update your view here...
-	}
+@Override
+protected void updateView (VisTable view, String item) {
+	//update your view here...
+}
 ```
 Note that you need to notify adapter that items data has changed by calling `adapter.itemsDataChanged()`
 
 ## Items selection
 
-Adapater extends `AbstractListAdapater` allows to enable items selection. This requires setting selection mode and overriding `selectView` and `deselectView`.
+All adapters extending `AbstractListAdapater` allows for enabling items selection. This requires setting selection mode and overriding `selectView` and `deselectView` methods.
 
 ```java
 private static class ExampleAdapter extends ArrayAdapter<String, VisTable> {
@@ -107,7 +107,7 @@ private static class ExampleAdapter extends ArrayAdapter<String, VisTable> {
 }
 ```
 
-That's all needed to enable selection, you can also allow multiple items selection by calling `setSelectionMode(SelectionMode.MULTIPLE);` to get selected items call `adapter.getSelection()`, returned array must not be modified.
+That's all needed to enable selection. You can also allow multiple selection by calling `setSelectionMode(SelectionMode.MULTIPLE);`. To get selected items call `adapter.getSelection()`, returned array must not be modified.
 
 ## Other functions
 

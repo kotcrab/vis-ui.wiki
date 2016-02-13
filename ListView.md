@@ -60,6 +60,84 @@ Note that you need to notify adapter that items data has changed by calling `ada
 
 ## Items selection
 
-## View header and footer
+Adapater extends `AbstractListAdapater` allows to enable items selection. This requires setting selection mode and overriding `selectView` and `deselectView`.
 
-## View UpdatePolicy
+```java
+private static class ExampleAdapter extends ArrayAdapter<String, VisTable> {
+	public ExampleAdapter (Array<String> array) {
+		super(array);
+		setSelectionMode(SelectionMode.SINGLE);
+	}
+
+	@Override
+	protected void selectView (VisTable view) {
+	}
+
+	@Override
+	protected void deselectView (VisTable view) {
+	}
+
+	//remainder omitted
+}
+```
+
+The role of `selectView` and `deselectView` is to update your view when it was selected and deselected. Most of the time you would want to highlight it so user can see it's selected:
+```java
+private static class ExampleAdapter extends ArrayAdapter<String, VisTable> {
+	//consider creating Style class, see SimpleListAdapter source for example
+	private final Drawable bg = VisUI.getSkin().getDrawable("window-bg");
+	private final Drawable selection = VisUI.getSkin().getDrawable("list-selection");
+
+	public ExampleAdapter (Array<String> array) {
+		super(array);
+		setSelectionMode(SelectionMode.SINGLE);
+	}
+
+	@Override
+	protected void selectView (VisTable view) {
+		view.setBackground(selection);
+	}
+
+	@Override
+	protected void deselectView (VisTable view) {
+		view.setBackground(bg);
+	}
+
+	//remainder omitted
+}
+```
+
+That's all needed to enable selection, you can also allow multiple items selection by calling `setSelectionMode(SelectionMode.MULTIPLE);` to get selected items call `adapter.getSelection()`, returned array must not be modified.
+
+## Other functions
+
+### Sorting items
+
+You can also specify comparator that will be used to sort items:
+```java
+//should be called inside your adapter constructor
+setItemsSorter(new Comparator<String>() {
+	@Override
+	public int compare (String o1, String o2) {
+		return o1.toLowerCase().compareTo(o2.toLowerCase());
+	}
+});
+```
+Note that this will sort and change order of items in underlying collection.
+
+### View header and footer
+
+You can specify custom elements that will be displayed at the top or bottom of the table. There are two methods:
+`listView.setHeader(Actor)` and `listView.setFooter(Actor)`. For example:
+```java
+VisTable footerTable = new VisTable();
+footerTable.addSeparator();
+footerTable.add("Table Footer");
+view.setFooter(footerTable);
+```
+
+### View `UpdatePolicy`
+By default views are updated right after data was invalidated, this behavior may be changed by setting `ListView` update policy, if you want to only update views before `ListView` is drawn call:
+```java
+view.setUpdatePolicy(UpdatePolicy.ON_DRAW);
+```

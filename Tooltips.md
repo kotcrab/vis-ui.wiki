@@ -2,19 +2,12 @@
 
 Tooltip can be attached to any actor, only one tooltip can be attached to actor at the same time. By default tooltip appears bellow actor, however if there is not enough space bellow actor, tooltip will be displayed above it.
 
-Tooltip constructors:
-```java
-//creates tooltip with provided text
-public Tooltip (Actor target, String text)
-
-//creates tooltip with provided actor as tooltip content
-public Tooltip (Actor target, Actor content)
-```
+Tooltip has only basic constructors taking style this is because tooltips are meant to be created using `TooltipBuilder`.
 
 Example, creating tooltip for ``VisLabel``:
 ```java
 VisLabel labelWithTooltip = new VisLabel("label with tooltip");
-new Tooltip(labelWithTooltip, "this label has a tooltip");
+new Tooltip.Builder("this label has a tooltip").target(labelWithTooltip).build();
 ```
 
 Detaching any tooltip from actor:
@@ -29,8 +22,7 @@ Tooltip target can be changed by calling ``tooltip.setTarget(Actor newTarget)``,
 ### VisImageButton
 VisImageButton has constructor that allows to add tooltip alongside with button icon, for example (code from showcase):
 ```java
-VisImageButton exploreButton = new VisImageButton(Assets.getIcon("folder-open"), "Explore");
-VisImageButton settingsButton = new VisImageButton(Assets.getIcon("settings-view"), "Change view");
-VisImageButton importButton = new VisImageButton(Assets.getIcon("import"), "Import");
+VisImageButton exploreButton = new VisImageButton(folderIconDrawable, "Explore");
+VisImageButton settingsButton = new VisImageButton(settingsIconDrawable, "Change view");
+VisImageButton importButton = new VisImageButton(importIconDrawable, "Import");
 ```
-(``Assets`` class is part of **VisEditor**, ``getIcon(...)`` returns ``Drawable``)

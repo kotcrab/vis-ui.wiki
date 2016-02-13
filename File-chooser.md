@@ -17,7 +17,7 @@ fileChooser = new FileChooser(Mode.OPEN);
 fileChooser.setSelectionMode(SelectionMode.DIRECTORIES);
 fileChooser.setListener(new FileChooserAdapter() {
 	@Override
-	public void selected (FileHandle file) {
+	public void selected (Array<FileHandle> file) {
 		textField.setText(file.file().getAbsolutePath());
 	}
 });
@@ -83,22 +83,12 @@ Where int is value from LibGDX ``Keys`` class.
 ## Listener
 Chooser will fire listener functions when a file (or files) is selected or when a file selection has been canceled.
 
-[Listener](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserListener.java) and its empty implementation: [FileChooserAdapater](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserAdapter.java)
+[Listener](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserListener.java) and its empty implementation: [FileChooserAdapater](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserAdapter.java). You can also use `StreamingFileChooserListener`. If user is able only to select one file you can use `SingleFileChooserListener` which has more convenient `seleced(FileHandle)` method.
 
 Listener can be set and changed by calling:
 ```java
 chooser.setListener(FileChooserListener listener)
 ```
-
-Listener has two ``selected(...)`` methods:
-```java
-public void selected (Array<FileHandle> files);
-public void selected (FileHandle file);
-```
-
-It is because single or multiple files can be selected. Both of them are always called after file selection, you should choose what you need. If you need multiple files use first one, if user can only select one file use second one.
-
-When user selects multiple files (multi selection have to be enabled first) and you will use selected(FileHandle), you will only get first file from selected files list.
 
 ## Filter
 File list showed in chooser can be filtered by setting a file filter. To set it call:

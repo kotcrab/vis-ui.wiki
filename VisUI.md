@@ -57,7 +57,7 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 | VisUI              | LibGDX              |
 | ------------------ | ------------------- |
 | 1.0.1              | 1.9.2               |
-| 1.0.2-SNAPSOHT     | 1.9.2               |
+| 1.0.2-SNAPSHOT     | 1.9.2               |
 
 Using not matching versions may cause runtime exceptions.
 ##### [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/UI/CHANGES.md) file (definitely read before updating!)

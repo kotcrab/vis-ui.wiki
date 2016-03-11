@@ -1,4 +1,4 @@
-[DialogUtils](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/util/dialog/DialogUtils.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/util/dialog/DialogUtils.java) is a utility class for displaying well... dialogs. It can display these types of dialog:
+[Dialogs](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/util/dialog/Dialogs.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/util/dialog/Dialogs.java) is a utility class for displaying well... dialogs. It can display these types of dialog:
 * Standard confirmation dialog with OK button.
 * Option dialog with buttons like Yes, No, Cancel
 * Error dialog with OK button
@@ -6,7 +6,7 @@
 * Input dialog [Screenshot](http://dl.kotcrab.pl/github/vis/inputdialog.png)
 * Input dialog with validator (see [VisValidableTextField](https://github.com/kotcrab/vis-editor/wiki/VisValidableTextField))
 
-DialogUtils has only static methods.
+Dialogs has only static methods.
 
 ```java
 showOKDialog (Stage stage, String title, String text)
@@ -27,19 +27,19 @@ OptionDialog showOptionDialog (Stage stage, String title, String text, OptionDia
 Input dialog examples:
 ```java
 //input dialog
-DialogUtils.showInputDialog(getStage(), "enter your name", "name: ", new InputDialogAdapter() {
+Dialogs.showInputDialog(getStage(), "enter your name", "name: ", new InputDialogAdapter() {
 	@Override
 	public void finished (String input) {
-		DialogUtils.showOKDialog(getStage(), "result", "your name is: " + input);
+		Dialogs.showOKDialog(getStage(), "result", "your name is: " + input);
 	}
 });
 
 //input dialog that only allows to enter integer
 //see IntegerValidator: https://github.com/kotcrab/vis-editor/blob/master/ui/test/com/kotcrab/vis/ui/test/IntegerValidator.java
-DialogUtils.showInputDialog(getStage(), "enter int number", null, new IntegerValidator(), new InputDialogAdapter() {
+Dialogs.showInputDialog(getStage(), "enter int number", null, new IntegerValidator(), new InputDialogAdapter() {
 	@Override
 	public void finished (String input) {
-		DialogUtils.showOKDialog(getStage(), "result", "you entered: " + input);
+		Dialogs.showOKDialog(getStage(), "result", "you entered: " + input);
 	}
 });
 ```

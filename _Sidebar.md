@@ -34,7 +34,7 @@
  * [[Collapsible Widget|CollapsibleWidget]]
  * [[Validatable text field|VisValidatableTextField]]
    * [[FormValidator]]
- * [[DialogUtils]]
+ * [[Dialogs]]
  * [[Number Selector]]
  * [[Tooltips]]
  * [[TableBuilders]]

@@ -4,5 +4,5 @@ VisRuntime uses Artemis-odb for entity-component-system framework. You can refer
 
 #### Useful VisRuntime links
 * [Javadoc](http://www.javadoc.io/doc/com.kotcrab.vis/vis-runtime/)
-* [Source code](https://github.com/kotcrab/VisEditor/tree/master/Runtime)
-* [CHANGES file](https://github.com/kotcrab/VisEditor/blob/master/Runtime/CHANGES.md)
+* [Source code](https://github.com/kotcrab/vis-editor/tree/master/Runtime)
+* [CHANGES file](https://github.com/kotcrab/vis-editor/blob/master/runtime/CHANGES.md)

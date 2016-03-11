@@ -1,6 +1,6 @@
 USL (UI Styling Language) is an alternative for writing JSON skins for scene2d.ui
 
-USL syntax is very similar to JSON but it allows extending and inheriting other styles which results in cleaner and more readable skin file. Take a look at [VisUI style](https://github.com/kotcrab/VisEditor/blob/master/USL/src/com/kotcrab/vis/usl/visui-0.7.7.usl) written in USL, now look at the same skin [in JSON](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/skin/x1/uiskin.json).
+USL syntax is very similar to JSON but it allows extending and inheriting other styles which results in cleaner and more readable skin file. Take a look at [VisUI style](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/visui-0.7.7.usl) written in USL, now look at the same skin [in JSON](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/skin/x1/uiskin.json).
 
 USL files are converted to JSON by `vis-usl.jar` utility which can be downloaded from [here](http://dl.kotcrab.com/vis/usl/). Note that this is *alpha* version, please report any issues you found.
 
@@ -9,8 +9,8 @@ Usage: `java -jar vis-usl-x.y.z.jar <input usl file path> <output json file path
 [Download USL](http://dl.kotcrab.com/vis/usl/). USL is also available on Maven Central repository.
 
 **Examples**  
-[GDX default skin](https://github.com/kotcrab/VisEditor/blob/master/USL/src/com/kotcrab/vis/usl/gdx.usl)  
-[VisUI skin](https://github.com/kotcrab/VisEditor/blob/master/USL/src/com/kotcrab/vis/usl/visui-0.7.7.usl)
+[GDX default skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/gdx.usl)  
+[VisUI skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/visui-0.7.7.usl)
 
 # Language Reference
 ### Comments

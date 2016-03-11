@@ -1,4 +1,4 @@
-VisUI provides a [file chooser](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/file/FileChooser.html) [(source)](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooser.java) widget.
+VisUI provides a [file chooser](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/file/FileChooser.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/widget/file/FileChooser.java) widget.
  
 ![Screenshot](http://dl.kotcrab.pl/github/vis/filechooser.png)
 
@@ -83,7 +83,7 @@ Where int is value from LibGDX ``Keys`` class.
 ## Listener
 Chooser will fire listener functions when a file (or files) is selected or when a file selection has been canceled.
 
-[Listener](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserListener.java) and its empty implementation: [FileChooserAdapater](https://github.com/kotcrab/VisEditor/blob/master/UI/src/com/kotcrab/vis/ui/widget/file/FileChooserAdapter.java). You can also use `StreamingFileChooserListener`. If user is able only to select one file you can use `SingleFileChooserListener` which has more convenient `seleced(FileHandle)` method.
+[Listener](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/widget/file/FileChooserListener.java) and its empty implementation: [FileChooserAdapater](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/widget/file/FileChooserAdapter.java). You can also use `StreamingFileChooserListener`. If user is able only to select one file you can use `SingleFileChooserListener` which has more convenient `seleced(FileHandle)` method.
 
 Listener can be set and changed by calling:
 ```java

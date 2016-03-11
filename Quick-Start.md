@@ -74,7 +74,7 @@ After you are done you must export your project.
 [[images/quick_start/15.png]]  
 
 Export progress window will appear. If you are using LibGDX based project you can follow to next part about loading your scene from code.
-For generic project type you will have to write your own loader. [VisEditor LibGDX runtime](https://github.com/kotcrab/VisEditor/tree/master/Runtime) may be a good start.
+For generic project type you will have to write your own loader. [VisEditor LibGDX runtime](https://github.com/kotcrab/vis-editor/tree/master/Runtime) may be a good start.
 [[images/quick_start/16.png]]  
 
 ## Loading scene from code (LibGDX only)
@@ -145,7 +145,7 @@ manager.enableFreeType(new FreeTypeFontProvider());
 Remember that you must have [FreeType Gradle dependency](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle#freetypefont-gradle) in your project.
 
 ### Enabling Spine for VisRuntime
-If you are using Spine in your game then you must enable Spine support. First add vis-runtime-spine.jar to your project dependencies, follow [this guide](https://github.com/kotcrab/VisEditor/wiki/LibGDX-Project-Setup#spine-runtime-setup) for that, then simply register Spine support in VisAssetManager:
+If you are using Spine in your game then you must enable Spine support. First add vis-runtime-spine.jar to your project dependencies, follow [this guide](https://github.com/kotcrab/vis-editor/wiki/LibGDX-Project-Setup#spine-runtime-setup) for that, then simply register Spine support in VisAssetManager:
 ```java
 manager = new VisAssetManager(batch);
 //...

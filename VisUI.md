@@ -6,7 +6,7 @@ VisUI is licensed under Apache2 license meaning that you can use it for free in 
 
 ##### What's new in [VisUI 1.0.1](http://kotcrab.com/blog/2016/02/17/visui-101-released/)
 
-##### [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/UI/CHANGES.md) file (definitely read before updating!)
+##### [CHANGES](https://github.com/kotcrab/vis-editor/blob/master/ui/CHANGES.md) file (definitely read before updating!)
 
 #####[Web demo!](http://vis.kotcrab.com/demo/ui)
 
@@ -60,7 +60,7 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 | 1.0.2-SNAPSHOT     | 1.9.2               |
 
 Using not matching versions may cause runtime exceptions.
-##### [CHANGES](https://github.com/kotcrab/VisEditor/blob/master/UI/CHANGES.md) file (definitely read before updating!)
+##### [CHANGES](https://github.com/kotcrab/vis-editor/blob/master/ui/CHANGES.md) file (definitely read before updating!)
 
 ##Usage
 
@@ -137,7 +137,7 @@ Calling this method does not affect windows that have been already created.
 ```java
 VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))
 ```
-Consider using USL if you want to extend existing VisUI styles. [Read more](https://github.com/kotcrab/VisEditor/wiki/USL)
+Consider using USL if you want to extend existing VisUI styles. [Read more](https://github.com/kotcrab/vis-editor/wiki/USL)
 
 ## See also
 * [VisEditor](http://vis.kotcrab.com/) - open source 2D game level editor made using VisUI

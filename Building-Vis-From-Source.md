@@ -1,4 +1,34 @@
-# NOTE: We are migrating to Gradle build system now, those instructions will be updated soon!
+Prerequisites:
+* Git with [LFS](https://git-lfs.github.com/) extension installed
+* JDK 8
+
+Clone repository:
+```
+git clone https://github.com/kotcrab/vis-editor vis-editor
+```
+
+## Command line
+
+Running from command line:
+```
+gradlew run
+```
+
+Building zip distribution:
+```
+gradlew destZip
+```
+This will create zip file in `vis-editor\build\distributions` containing main jar file, built-in plugins and all required editor libraries.
+
+## Intellij IDEA
+Intellij IDEA is recommend IDE for Vis development. This section will explain how to setup Vis development environment. Select `File`, `New`, `Project from Existing Sources` and then select root `build.gradle` file. Press OK in next window and then press OK again in module selection window.
+
+#### Common problems
+If you are gettings errors about invalid source level press `Ctrl+Shift+Alt+S` to open `Project Settings`, go to `Project` tab and set project language level to 8.
+
+***
+
+# Below are obsolete instructions for old Maven build project
 
 Just import VisParent project via Maven integration in your IDE (pom.xml in root repository directory). Your IDE should automatically import dependent project: (VisUI, VisRuntime, VisEditor etc.) If that won't happen just import projects one by one.
 

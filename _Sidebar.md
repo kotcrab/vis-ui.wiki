@@ -15,7 +15,7 @@
  * [[Converting projects from VisEditor 0.2.x]]
  * Troubleshooting
     * [[Locating Log Files]]
-    * [[Damaged Assets Metadata|Troubleshooting:-Damaged-Assets-Metadata]]
+    * [[Damaged Assets Metadata|Damaged-Assets-Metadata]]
  * LibGDX Runtime
     * [[Introduction|LibGDX Runtime Introduction]]
     * [[Project Setup|LibGDX Project Setup]]

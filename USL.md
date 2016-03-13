@@ -1,20 +1,19 @@
 USL (UI Styling Language) is an alternative for writing JSON skins for scene2d.ui
 
-USL syntax is very similar to JSON but it allows extending and inheriting other styles which results in cleaner and more readable skin file. Take a look at [VisUI style](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/visui-0.7.7.usl) written in USL, now look at the same skin [in JSON](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/skin/x1/uiskin.json).
+USL syntax is very similar to JSON but it allows extending and inheriting other styles which results in cleaner and more readable skin file. Take a look at [VisUI style](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/styles/visui-1.0.2.usl) written in USL, now look at the same skin [in JSON](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/skin/x1/uiskin.json).
 
-USL files are converted to JSON by `vis-usl.jar` utility which can be downloaded from [here](http://dl.kotcrab.com/vis/usl/). Note that this is *alpha* version, please report any issues you found.
-
-Usage: `java -jar vis-usl-x.y.z.jar <input usl file path> <output json file path>`
-
-USL is aviable in Maven Central:
+USL is available in Maven Central:
 ```groovy
 compile 'com.kotcrab.vis:vis-usl:0.1.1'
 ```
+Note that this is *alpha* version, please report any issues you found.  
 Alternatively: [Jar](https://search.maven.org/#search|gav|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-usl%22), [Snapshots](https://oss.sonatype.org/content/repositories/snapshots/com/kotcrab/vis/vis-usl/)
+
+USL files are converted to JSON by `vis-usl.jar` or by `USL` class when using from code. Jar usage: `java -jar vis-usl-x.y.z.jar <input usl file path> <output json file path>`
 
 **Examples**  
 [GDX default skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/gdx.usl)  
-[VisUI skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/visui-0.7.7.usl)
+[VisUI skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/styles/visui-1.0.2.usl)
 
 # Language Reference
 ### Comments

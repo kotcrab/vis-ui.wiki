@@ -5,7 +5,7 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
-visRuntimeVersion = '0.3.0'
+visRuntimeVersion = '0.3.1'
 ```
 
 **Core dependency**
@@ -15,9 +15,9 @@ compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion"
 
 **HTML dependency**
 ```groovy
-compile "net.onedaybeard.artemis:artemis-odb-gwt:1.2.1"
-compile "net.onedaybeard.artemis:artemis-odb-gwt:1.2.1:sources"
-compile "net.onedaybeard.artemis:artemis-odb:1.2.1:sources"
+compile "net.onedaybeard.artemis:artemis-odb-gwt:1.3.1"
+compile "net.onedaybeard.artemis:artemis-odb-gwt:1.3.1:sources"
+compile "net.onedaybeard.artemis:artemis-odb:1.3.1:sources"
 compile "com.kotcrab.vis:vis-runtime-gwt:$visRuntimeVersion"
 compile "com.kotcrab.vis:vis-runtime-gwt:$visRuntimeVersion:sources"
 compile "com.kotcrab.vis:vis-runtime:$visRuntimeVersion:sources"
@@ -51,7 +51,8 @@ Artemis-odb version is using VisRuntime.
 | 0.2.5              | 0.13.1      | 1.7.0               |
 | 0.2.6              | 0.13.1      | 1.7.0               |
 | 0.3.0              | 1.2.1      | 1.7.1               |
-| 0.3.1-SNAPSHOT     | 1.3.1       | 1.9.0               |
+| 0.3.1              | 1.3.1       | 1.9.2               |
+| 0.3.2-SNAPSHOT     | 1.3.1       | 1.9.2               |
 
 Using not matching versions may cause runtime exceptions.
 

@@ -8,7 +8,7 @@ VisUI is licensed under Apache2 license meaning that you can use it for free in 
 
 ##### [CHANGES](https://github.com/kotcrab/vis-editor/blob/master/ui/CHANGES.md) file (definitely read before updating!)
 
-#####[Web demo!](http://vis.kotcrab.com/demo/ui)
+**[Web demo!](http://vis.kotcrab.com/demo/ui)** [(source code)](https://github.com/kotcrab/vis-editor/tree/master/ui/test/com/kotcrab/vis/ui/test/manual)
 
 ![VisUI screenshot](http://dl.kotcrab.pl/github/vis/visui2.png)
 [Bigger screenshot](http://dl.kotcrab.pl/github/vis/visui2.png)

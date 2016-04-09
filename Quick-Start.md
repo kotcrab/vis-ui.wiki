@@ -125,9 +125,11 @@ In the above example we use `manager.loadSceneNow(...)`, but this isn't the only
 #### Adding own managers and systems into entity engine
 ```java
 SceneParameter parameter = new SceneParameter();
-parameter.config.addSystem(new GameManager());
-parameter.config.addSystem(new GameSystem());
-parameter.config.addSystem(new OtherGameSystem());
+parameter.config.addSystem(GameManager.class);
+parameter.config.addSystem(GameSystem.class);
+parameter.config.addSystem(OtherGameSystem.class);
+//prior to 0.3.1 versions:
+//parameter.config.addSystem(new GameSystem());
 //...
 
 scene = manager.loadSceneNow("scene/game.scene", parameter);

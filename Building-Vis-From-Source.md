@@ -16,7 +16,7 @@ gradlew :editor:run
 
 Building zip distribution:
 ```
-gradlew destZip
+gradlew distZip
 ```
 This will create zip file in `vis-editor\build\distributions` containing main jar file, built-in plugins and all required editor libraries.
 

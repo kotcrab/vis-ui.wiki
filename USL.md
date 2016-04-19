@@ -12,7 +12,7 @@ Alternatively: [Jar](https://search.maven.org/#search|gav|1|g%3A%22com.kotcrab.v
 USL files are converted to JSON by `vis-usl.jar` or by `USL` class when using from code. Jar usage: `java -jar vis-usl-x.y.z.jar <input usl file path> <output json file path>`
 
 **Examples**  
-[GDX default skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/gdx.usl)  
+[GDX default skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/styles/gdx.usl)  
 [VisUI skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/styles/visui-1.0.2.usl)
 
 # Language Reference

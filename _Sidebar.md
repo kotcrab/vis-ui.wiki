@@ -36,6 +36,7 @@
    * [[FormValidator]]
  * [[Dialogs]]
  * [[Number Selector]]
+ * [[Spinner]]
  * [[Tooltips]]
  * [[TableBuilders]]
  * [[TabbedPane]]

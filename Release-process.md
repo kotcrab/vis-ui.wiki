@@ -2,10 +2,11 @@ This page contains some information on how to do Vis releases and is probably co
 
 VisUI:
 
-1. Change pom.xml version: remove SNAPSHOT
-2. Check `VisUI.version`
-3. Do `mvn clean deploy -P release`
-5. Update pom.xml with next version with SNAPSHOT
+1. Change `ui/build.gradle` version: remove SNAPSHOT
+2. Check VisUI.version
+3. Do gradlew :ui:uploadArchives
+4. Do gradlew :ui:closeAndPromoteRepository
+5. Update `ui/build.gradle` with next version with SNAPSHOT
 6. Update `VisUI.version`
 7. Update CHANGES
 8. Commit changes

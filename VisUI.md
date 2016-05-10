@@ -143,3 +143,4 @@ Consider using USL if you want to extend existing VisUI styles. [Read more](http
 * [VisEditor](http://vis.kotcrab.com/) - open source 2D game level editor made using VisUI
 * [gdx-lml-vis](https://github.com/czyzby/gdx-lml/tree/master/lml-vis) - VisUI extension for [gdx-lml](https://github.com/czyzby/gdx-lml/tree/master/lml), LibGDX Markup Language for UI - [web demo](http://czyzby.github.io/gdx-lml/lml-vis/)
 * [vis-ui-contrib](https://github.com/kotcrab/vis-ui-contrib) - Community driven extension and utilities for VisUI
+* [gdx-setup](https://github.com/czyzby/gdx-setup) -  Alternative gdx-setup application - create your LibGDX projects with ease 

@@ -4,8 +4,8 @@ VisUI:
 
 1. Change `ui/build.gradle` version: remove SNAPSHOT
 2. Check VisUI.version
-3. Do gradlew :ui:uploadArchives
-4. Do gradlew :ui:closeAndPromoteRepository
+3. Do `gradlew :ui:uploadArchives`
+4. Do `gradlew :ui:closeAndPromoteRepository`
 5. Update `ui/build.gradle` with next version with SNAPSHOT
 6. Update `VisUI.version`
 7. Update CHANGES
@@ -16,12 +16,6 @@ VisUI:
 11. Write blog post, update GitHub release
 12. PR LibGDX, update IRC topic
 
-VisParent:
-
-1. Remove snapshot from version
-2. Do `mvn clean deploy -P release`
-3. Set new version with snapshot
-4. Commit changes
 
 VisEditor:
 

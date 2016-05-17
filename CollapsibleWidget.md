@@ -1,4 +1,4 @@
-[CollapsibleWidget](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/CollapsibleWidget.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/widget/CollapsibleWidget.java) is a widget containing table that can be collapsed. [Showcase](http://dl.kotcrab.pl/github/vis/collapsiblewidget.gif)
+[CollapsibleWidget](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/CollapsibleWidget.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/widget/CollapsibleWidget.java) is a widget containing table that can be collapsed. [Showcase](http://dl.kotcrab.com/github/vis/collapsiblewidget.gif)
 
 Example usage:
 ```java

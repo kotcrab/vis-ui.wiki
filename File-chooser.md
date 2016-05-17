@@ -1,6 +1,6 @@
 VisUI provides a [file chooser](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/file/FileChooser.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/widget/file/FileChooser.java) widget.
  
-![Screenshot](http://dl.kotcrab.pl/github/vis/filechooser.png)
+![Screenshot](http://dl.kotcrab.com/github/vis/filechooser.png)
 
 Chooser provides quick access to user home and desktop directory, quick access to drives partitions and removable devices. User can add custom favorites that will appear bellow partitions list. Chooser is platform dependent and can be only used on desktop.
 
@@ -32,11 +32,13 @@ selectFileButton.addListener(new ChangeListener() {
 });
 ```
 
-## Favorites storage
-Favorites are persistent so they have to be saved to a preferences file. If not changed, file chooser will use default that may cause sharing favorites with other applications using VisUI. To avoid that call:
+## Preferences storage
+File chooser needs to store persistent data such as favorites or recent directories. If not changed, file chooser will use default that may cause sharing preferences with other applications using VisUI. To avoid that call:
 ```java
-FileChooser.setFavoritesPrefsName(String name)
+FileChooser.setDefaultPrefsName(String name) //for VisUI 1.1.0 and newer
+FileChooser.setFavoritesPrefsName(String name) //for VisUI 1.0.2 and older
 ```
+
 Where name is your program package for example: ``com.seriouscompay.seriousprogram``
 
 If you don't do it, you will get warning printed to console.

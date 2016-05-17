@@ -2,8 +2,8 @@
 * Standard confirmation dialog with OK button.
 * Option dialog with buttons like Yes, No, Cancel
 * Error dialog with OK button
-* Error dialog with OK button, and Details button [Showcase](http://dl.kotcrab.pl/github/vis/viserrordialog.gif)
-* Input dialog [Screenshot](http://dl.kotcrab.pl/github/vis/inputdialog.png)
+* Error dialog with OK button, and Details button [Showcase](http://dl.kotcrab.com/github/vis/viserrordialog.gif)
+* Input dialog [Screenshot](http://dl.kotcrab.com/github/vis/inputdialog.png)
 * Input dialog with validator (see [VisValidableTextField](https://github.com/kotcrab/vis-editor/wiki/VisValidableTextField))
 
 Dialogs has only static methods.

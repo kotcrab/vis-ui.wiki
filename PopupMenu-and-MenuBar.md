@@ -1,6 +1,6 @@
 VisUI provides [PopupMenu](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/PopupMenu.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/widget/PopupMenu.java) and [MenuBar](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/MenuBar.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/widget/MenuBar.java) widgets. Since 0.7.0 submenus are supported. Menu automatically hides itself when menu item was clicked.
 
-![PopupMenu screenshot](http://dl.kotcrab.pl/github/vis/popupmenu.png)
+![PopupMenu screenshot](http://dl.kotcrab.com/github/vis/popupmenu.png)
 
 # PopupMenu
 PopupMenu is a standard menu that can be displayed anywhere on stage. Any widget can be added to it however it provides two methods for adding standard menu items and menu separators:

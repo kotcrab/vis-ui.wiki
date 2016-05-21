@@ -13,14 +13,14 @@ USL files are converted to JSON by `vis-usl.jar` or by `USL` class when using fr
 
 **Examples**  
 [GDX default skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/styles/gdx.usl)  
-[VisUI skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/styles/visui-1.0.2.usl)
+[VisUI skin](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/styles/visui-1.1.0.usl)
 
 # Language Reference
 ### Comments
 Line comments stars with `//` e.g. `//this is a comment`. For now avoid putting comments inside styles or identifiers.
 
 ### Including Other Files
-Include directive allows to include other USL files. The path is relative to parsed file. USL comes with 2 premade styles that can be included from any file: `gdx` and `visui`. Including premade skin allows to easily expand it, add new styles etc.
+Include directive allows to include other USL files. The path is relative to parsed file. USL also comes with premade skins that can be included from any file. Including premade skin allows to easily expand it, add new styles and so on.
 
 Examples:
 ```
@@ -30,10 +30,10 @@ include "dir/other2.usl"
 
 //including built-in usl skins
 include <gdx> 
-include <visui>
+include <visui-1.1.0>
 ```
 
-`include <visui>` will include latest available version of VisUI skin, if you want to use version from older VisUI just specify it in include for example: `include <visui-0.7.7>`. You can use all VisUI releases version starting from 0.7.7.
+If you want to use version from older VisUI just specify it in include for example: `include <visui-0.7.7>`. You can use all VisUI releases version starting from 0.7.7.
 
 ### Style Blocks
 Style blocks contains styles definition for single class in your code. Style blocks starts with `#`. The syntax is very similar to JSON.
@@ -123,7 +123,7 @@ Block override section starts with `^` and it doesn't have to specify full block
 
 For example:
 ```
-include <visui>
+include <visui-1.1.0>
 
 ^VisTextButtonStyle: {
 	custom inherits default: { over: button-over }

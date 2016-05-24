@@ -60,7 +60,18 @@ Extending other block will merge all its other styles into this style block. If 
 }
 ```
 
-Extending style blocks typically follow the same hierarchy as Java classes that they are representing.
+Extending style blocks typically follow the same hierarchy as Java classes that they are representing. You can prefix the style name with `~` eg. `TextButtonStyle extends ~ButtonStyle` this means that only styled defined in `TextButtonStyle` will be inherited from `ButtonStyle`. For example:
+
+```
+#Button$ButtonStyle: {
+	default: { ... }
+	blue: { ... }
+}
+
+#TextButton$TextButtonStyle extends ButtonStyle: {
+	default: { ... } // only `default` style will be in final json
+}
+```
 
 ### Packages
 Multiple styles block can be put into single package to avoid writing long names for every style block. Packages cannot be nested.

@@ -15,6 +15,7 @@ VisUI:
 10. Create new release on GitHub
 11. Write blog post, update GitHub release
 12. PR LibGDX, update IRC topic
+13. Update contrib
 
 
 VisEditor:

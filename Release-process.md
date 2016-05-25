@@ -9,8 +9,8 @@ VisUI:
 5. Update `ui/build.gradle` with next version with SNAPSHOT
 6. Update `VisUI.version`
 7. Update CHANGES
+9. Update USL
 8. Commit changes
-9. Update USL, release to central
 9. Update Github Wiki Page
 10. Create new release on GitHub
 11. Write blog post, update GitHub release

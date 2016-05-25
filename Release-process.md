@@ -5,7 +5,7 @@ VisUI:
 1. Change `ui/build.gradle` version: remove SNAPSHOT
 2. Check VisUI.version
 3. Do `gradlew :ui:uploadArchives`
-4. Do `gradlew :ui:closeAndPromoteRepository`
+4. Do `gradlew closeAndPromoteRepository`
 5. Update `ui/build.gradle` with next version with SNAPSHOT
 6. Update `VisUI.version`
 7. Update CHANGES

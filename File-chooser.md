@@ -36,7 +36,7 @@ selectFileButton.addListener(new ChangeListener() {
 File chooser needs to store persistent data such as favorites or recent directories. If not changed, file chooser will use default that may cause sharing preferences with other applications using VisUI. To avoid that call:
 ```java
 FileChooser.setDefaultPrefsName(String name) //for VisUI 1.1.0 and newer
-FileChooser.setFavoritesPrefsName(String name) //for VisUI 1.0.2 and older
+//FileChooser.setFavoritesPrefsName(String name) //deprecated, for VisUI 1.0.2 and older
 ```
 
 Where name is your program package for example: ``com.seriouscompay.seriousprogram``
@@ -97,6 +97,6 @@ File list showed in chooser can be filtered by setting a file filter. To set it 
 ```java
 chooser.setFilter(FileFilter filter)
 ```
-Default one filters hidden files, and files that cannot be read (when in ``OPEN`` mode) or files that cannot be written to (when in ``SAVE`` mode). 
+Default one filters hidden files, and files that cannot be read (when in ``OPEN`` mode) or files that cannot be written to (when in ``SAVE`` mode). Custom filters should extend `DefaultFileFilter` in order to use those rules.
 
-Even if you only want to allow user selecting files, your filter should allow directories so user will be able to navigate in file hierarchy, use `SelectionMode.FILES` to limit selection to files only. Since VisUI 0.9.0 your filter can extend `DefaultFileFilter` to simplify it.
+Even if you only want to allow user selecting files, your filter should allow directories so user will be able to navigate in file hierarchy. Use `SelectionMode.FILES` to limit selection to files only.

@@ -113,6 +113,8 @@ typeFilter.addRule("Audio files (*.mp3, *.wav, *.ogg)", "mp3", "wav", "ogg");
 chooser.setFileTypeFilter(typeFilter);
 ```
 
+![Screenshot](http://dl.kotcrab.com/github/vis/filetypefilter.png)
+
 ## View modes
 
 Chooser out of the box supports two view modes: details (single column of files but with more details) and list (multiple columns of files, less details). There are also additional view modes that supports images thumbnails however in order to be enabled they require setting special `FileIconProvider` that can supply thumbnails.

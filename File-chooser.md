@@ -100,3 +100,21 @@ chooser.setFilter(FileFilter filter)
 Default one filters hidden files, and files that cannot be read (when in ``OPEN`` mode) or files that cannot be written to (when in ``SAVE`` mode). Custom filters should extend `DefaultFileFilter` in order to use those rules.
 
 Even if you only want to allow user selecting files, your filter should allow directories so user will be able to navigate in file hierarchy. Use `SelectionMode.FILES` to limit selection to files only.
+
+## TypeFilters
+
+`FileTypeFilter` allows user to filter file chooser list by given set of extension. If type filter is set for chooser then below file path select box with possible extensions is displayed. If user switches filter rule then only extensions allowed in that rule will be displayed (directories are also displayed of course)
+
+```java
+FileTypeFilter typeFilter = new FileTypeFilter(true); //allow "All Types" mode where all files are shown
+typeFilter.addRule("Image files (*.png, *.jpg, *.gif)", "png", "jpg", "gif");
+typeFilter.addRule("Text files (*.txt)", "txt");
+typeFilter.addRule("Audio files (*.mp3, *.wav, *.ogg)", "mp3", "wav", "ogg");
+chooser.setFileTypeFilter(typeFilter);
+```
+
+## View modes
+
+Chooser out of the box supports two view modes: details (single column of files but with more details) and list (multiple columns of files, less details). There are also additional view modes that supports images thumbnails however in order to be enabled they require setting special `FileIconProvider` that can supply thumbnails.
+
+[`vis-ui-contrib`](https://github.com/kotcrab/vis-ui-contrib/tree/master/ui-contrib/src/main/com/kotcrab/vis/ui/contrib/widget/file) library contains working implementation that uses ImgScalr library to supply thumbnails. (see `ImgScalrFileChooserIconProvider`). While it works quite OK and reasonably fast it may cause (depending on JVM) the heap to grow very quickly when thumbnails are generated even though actual memory usage after generation is low. This can be avoided by using `-XX:MaxHeapFreeRatio=70` to make JVM release allocated heap memory quicker.

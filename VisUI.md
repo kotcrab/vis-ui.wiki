@@ -41,7 +41,7 @@ compile "com.kotcrab.vis:vis-ui:$visuiVersion:sources"
 
 Refresh Gradle dependencies.
 
-**NOTE for NetBeans users:** If you are targeting Android you must disable Android Lint in your `build.gradle` file:
+**NOTE for NetBeans users (not required since VisUI 1.1.2):** If you are targeting Android you must disable Android Lint in your `build.gradle` file:
 ```groovy
 android {
     lintOptions {

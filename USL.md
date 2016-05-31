@@ -4,7 +4,7 @@ USL syntax is very similar to JSON but it allows extending and inheriting other 
 
 USL is available in Maven Central:
 ```groovy
-compile 'com.kotcrab.vis:vis-usl:0.2.0'
+compile 'com.kotcrab.vis:vis-usl:0.2.1'
 ```
 Note that this is *beta* version, please report any issues you found.  
 Alternatively: [Jar](https://search.maven.org/#search|gav|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-usl%22), [Snapshots](https://oss.sonatype.org/content/repositories/snapshots/com/kotcrab/vis/vis-usl/)

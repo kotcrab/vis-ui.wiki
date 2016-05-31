@@ -1,4 +1,4 @@
-USL (UI Styling Language) is an alternative for writing JSON skins for scene2d.ui
+USL (UI Styling Language) is an alternative to writing JSON skins for scene2d.ui
 
 USL syntax is very similar to JSON but it allows extending and inheriting other styles which results in cleaner and more readable skin file. Take a look at [VisUI style](https://github.com/kotcrab/vis-editor/blob/master/usl/src/com/kotcrab/vis/usl/styles/visui-1.0.2.usl) written in USL, now look at the same skin [in JSON](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/skin/x1/uiskin.json).
 

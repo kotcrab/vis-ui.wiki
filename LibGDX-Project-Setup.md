@@ -5,7 +5,7 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
-visRuntimeVersion = '0.3.1'
+visRuntimeVersion = '0.3.2'
 ```
 
 **Core dependency**
@@ -52,7 +52,8 @@ Artemis-odb version is using VisRuntime.
 | 0.2.6              | 0.13.1      | 1.7.0               |
 | 0.3.0              | 1.2.1      | 1.7.1               |
 | 0.3.1              | 1.3.1       | 1.9.2               |
-| 0.3.2-SNAPSHOT     | 1.3.1       | 1.9.3               |
+| 0.3.2              | 1.3.1       | 1.9.3               |
+| 0.3.3-SNAPSHOT     | 1.3.1       | 1.9.3               |
 
 Using not matching versions may cause runtime exceptions.
 

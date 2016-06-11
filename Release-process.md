@@ -20,12 +20,13 @@ VisUI:
 
 VisEditor:
 
-1. Update POMs and App.version
-2. Disable Jenkins projects: runtime, runtime-gwt, editor-edge
-3. Release runtime, runtime-gwt `mvn clean deploy -P release`
-4. Commit changes, and build editor new stable and beta
-5. Create release on github
-5. Update POMs and App.version with new version, update CHANGES, project converters
-6. Re enable projects
+1. Update `App.version`
+2. Disable Jenkins projects: `runtime`, `runtime-gwt`, `editor-edge`
+3. Do `gradlew :runtime:uploadArchives :runtime-gwt:uploadArchives`
+4. Do `gradlew closeAndPromoteRepository`
+4. Commit changes and build editor stable via Jenkins
+5. Create release on Github
+5. Update `App.version` with new version, `VersionCodes`, update CHANGES, project converters
+6. Re enable Jenkins projects
 7. Commit changes
-8. Update website, twitter, irc, etc.
+8. Update website, twitter, IRC, etc.

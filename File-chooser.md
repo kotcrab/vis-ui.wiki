@@ -10,7 +10,7 @@ File chooser should be created once and reused, if you reuse it will load much f
 
 ```java
 //somewhere during app loading (look below at "Favorites storage" for explanation)
-FileChooser.setFavoritesPrefsName("com.your.package.here");
+FileChooser.setFavoritesPrefsName("com.your.package.here.filechooser");
 
 //chooser creation
 fileChooser = new FileChooser(Mode.OPEN);
@@ -39,9 +39,9 @@ FileChooser.setDefaultPrefsName(String name) //for VisUI 1.1.0 and newer
 //FileChooser.setFavoritesPrefsName(String name) //deprecated, for VisUI 1.0.2 and older
 ```
 
-Where name is your program package for example: ``com.seriouscompay.seriousprogram``
+Where name is your program package for example: ``com.seriouscompay.seriousprogram.filechooser``. Note that this name should be unique, to avoid key collisions you should not use the same name for other preferences of your application. To achieve this in simple way append something like `.filechooser` to your app package name - like in the example at the start of this paragraph.
 
-If you don't do it, you will get warning printed to console.
+If you don't change default name, you will get warning printed to console. This warning cannot be disabled it is likely that setting preferences name will be required in further VisUI versions.
 
 ## Mode
 When creating file chooser you must pass mode that it will use, there are two possibilities ``Mode.SAVE`` and ``Mode.OPEN``. It changes chooser texts and behavior, it also displays overwrite warring messages when dialog is in ``SAVE`` mode.

@@ -1,6 +1,6 @@
 *This article applies to VisUI 1.0.0*
 
-[ListView](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/ListView.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/com/kotcrab/vis/ui/widget/ListView.java) allows to create advanced lists. `ListView` is powerful and flexible, items views are created using list adapter which allows for huge view customization. List's items selection can be enabled, either in single or multiple selection mode. List is scrollable, you can specify custom table header and footer. Items can be sorted using supplied comparator.
+[ListView](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/ListView.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/main/java/com/kotcrab/vis/ui/widget/ListView.java) allows to create advanced lists. `ListView` is powerful and flexible, items views are created using list adapter which allows for huge view customization. List's items selection can be enabled, either in single or multiple selection mode. List is scrollable, you can specify custom table header and footer. Items can be sorted using supplied comparator.
 
 ![](http://dl.kotcrab.com/github/vis/listview.png)
 

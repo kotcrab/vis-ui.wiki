@@ -4,8 +4,6 @@ VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library conta
 
 VisUI is licensed under Apache2 license meaning that you can use it for free in both commercial and non-commercial projects.
 
-##### What's new in [VisUI 1.1.1](https://kotcrab.com/blog/2016/05/25/visui-110-released/)
-
 ##### [CHANGES](https://github.com/kotcrab/vis-editor/blob/master/ui/CHANGES.md) file (definitely read before updating!)
 
 **[Web demo!](http://vis.kotcrab.com/demo/ui)** [(source code)](https://github.com/kotcrab/vis-editor/tree/master/ui/test/com/kotcrab/vis/ui/test/manual)
@@ -21,7 +19,7 @@ Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Depe
 Open build.gradle in project root.
 In ``ext`` section under ``allprojects`` add:
 ```grovy
-visuiVersion = '1.1.2'
+visuiVersion = '1.1.3'
 ```
 
 **Core dependency**
@@ -57,8 +55,8 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 | VisUI              | LibGDX              |
 | ------------------ | ------------------- |
 | 1.0.2              | 1.9.2               |
-| 1.1.2              | 1.9.3               |
-| 1.1.3-SNAPSHOT     | 1.9.3               |
+| 1.1.3              | 1.9.3               |
+| 1.1.4-SNAPSHOT     | 1.9.3               |
 
 Using not matching versions may cause runtime exceptions.
 ##### [CHANGES](https://github.com/kotcrab/vis-editor/blob/master/ui/CHANGES.md) file (definitely read before updating!)

@@ -21,8 +21,8 @@ VisUI:
 VisEditor:
 
 1. Update `build.gradle`, `App.version`
-2. Disable Jenkins projects: `runtime`, `runtime-gwt`, `editor-edge`
-3. Do `gradlew :runtime:uploadArchives :runtime-gwt:uploadArchives`
+2. Disable Jenkins projects: `runtime`, `editor-edge`
+3. Do `gradlew uploadRuntimeAndPluginArchives`
 4. Do `gradlew closeAndPromoteRepository`
 4. Commit changes and build editor stable via Jenkins
 5. Create release on Github

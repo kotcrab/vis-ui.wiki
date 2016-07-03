@@ -9,7 +9,7 @@
  * [[Using Scene Backup System]]
  * [[Box2d Physics]]
  * [[Spriter]] 
- * [[Spritesheet animations]]
+ * [[Sprite sheet animations]]
  * [[Grouping Entities]]
  * [[VisEditor and Version Control]]
  * [[Tutorials and Demos]]

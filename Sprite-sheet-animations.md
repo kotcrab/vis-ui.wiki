@@ -15,4 +15,8 @@ You can access `VisSpriteAnimation` component which allows to control animation 
 
 To change active animation: `spriteAnim.setAnimationName("attack")`, you can change play mode, frame duration and others methods.
 
-Animation are controlled by `SpriteAnimationUpdateSystem` system which can be disabled in `SceneConfig`. If for some reason you need to access animation keyframes as texture regions that system provides method to obtain `SpriteSheetHelper` from Entity asset. `SpriteSheetHelper` can give you list of available animations and get animation key frames.
+Animation are controlled by `SpriteAnimationUpdateSystem` system which can be disabled in `SceneConfig`. If `SpriteAnimationUpdateSystem` is enabled then `spriteAnim#updateTimer()` will be called for you. 
+
+If for some reason you need to access animation keyframes as texture regions that system provides method to obtain `SpriteSheetHelper` from Entity asset. `SpriteSheetHelper` can give you list of available animations and get animation key frames.
+
+If animation is in non-looping mode, you can use `spriteAnim#resetTimer()` to restart animation.

@@ -1,0 +1,3 @@
+I'm willing to accept paid features commissions for Vis Project (VisUI, VisEditor, VisRuntime and USL). Note that all features must be released as open source part of `vis-editor` or `vis-ui-contrib` repository. Do not contact me if you do not agree with that. If you are unsure if your feature request fits within scope of Vis Project please email me with detailed description of your feature request. 
+
+Email: contact [a] kotcrab [.] com  

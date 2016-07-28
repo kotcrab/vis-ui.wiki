@@ -1,6 +1,6 @@
 _This article applies to VisEditor 0.3.3 and newer_
 
-VisEditor supports sprite sheet animations. VisEditor sprite sheets are texture atlases packaged by libGDX Texture Packer. You must use following file naming conventions: `animationName` `FrameNumber` eg. `attack001`, `attack002`, `attack003`, `runLeft0001` etc. Make sure you package atlas with `indexes` option enabled.
+VisEditor supports sprite sheet animations. VisEditor sprite sheets are texture atlases packaged by [libGDX Texture Packer](https://github.com/libgdx/libgdx/wiki/Texture-packer). You must use following file naming conventions: `animationName_FrameNumber` eg. `attack_1`, `attack_2`, `attack_3`, `runLeft_1` etc. Make sure you package atlas with `indexes` option enabled.
 
 #### Adding sprite sheet animation to scene
 

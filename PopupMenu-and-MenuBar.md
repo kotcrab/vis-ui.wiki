@@ -14,7 +14,7 @@ menu.addSeparator ()
 #### Displaying menu
 To display or remove menu call:
 ```java
-menu.displayMenu (Stage stage, float x, float y)
+menu.showMenu (Stage stage, float x, float y)
 menu.remove ()
 ```
 **displayMenu()** makes sure that menu stays inside stage, alternative way is to add menu like any other scene2d.ui widget. 

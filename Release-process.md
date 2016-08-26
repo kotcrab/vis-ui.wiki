@@ -16,6 +16,7 @@ VisUI:
 12. PR LibGDX
 13. Update contrib
 
+When updating libgdx version, update `VisUI.TARGET_GDX_VERSION`.
 
 VisEditor:
 

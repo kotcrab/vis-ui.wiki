@@ -133,7 +133,7 @@ VisUI.setDefaultTitleAlign(int align)
 Calling this method does not affect windows that have been already created.
 
 ##Modifying skin
-[Raw skin files](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/assets-raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json, default.fnt and font-small.fnt](https://github.com/kotcrab/VisSceneEditor/tree/master/UI/src/com/kotcrab/vis/ui) and load it by calling:
+[Raw skin files](https://github.com/kotcrab/vis-editor/tree/master/ui/assets-raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json, default.fnt and font-small.fnt](https://github.com/kotcrab/vis-editor/tree/master/ui/src/main/resources/com/kotcrab/vis/ui/skin/x1) and load it by calling:
 ```java
 VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))
 ```
@@ -142,5 +142,5 @@ Consider using USL if you want to extend existing VisUI styles. [Read more](http
 ## See also
 * [VisEditor](http://vis.kotcrab.com/) - open source 2D game level editor made using VisUI
 * [gdx-lml-vis](https://github.com/czyzby/gdx-lml/tree/master/lml-vis) - VisUI extension for [gdx-lml](https://github.com/czyzby/gdx-lml/tree/master/lml), LibGDX Markup Language for UI - [web demo](http://czyzby.github.io/gdx-lml/lml-vis/)
-* [vis-ui-contrib](https://github.com/kotcrab/vis-ui-contrib) - Community driven extension and utilities for VisUI
+* [vis-ui-contrib](https://github.com/kotcrab/vis-ui-contrib) - Community driven extension, utilities and skins for VisUI
 * [gdx-setup](https://github.com/czyzby/gdx-setup) -  Alternative gdx-setup application - create your LibGDX projects with ease 

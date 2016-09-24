@@ -1,6 +1,6 @@
 USL (UI Styling Language) is an alternative to writing JSON skins for scene2d.ui
 
-USL syntax is very similar to JSON but it allows extending and inheriting other styles which results in cleaner and more readable skin file. Take a look at [VisUI style](https://github.com/kotcrab/vis-editor/blob/master/usl/styles/visui-1.0.2.usl) written in USL, now look at the same skin [in JSON](https://github.com/kotcrab/vis-editor/blob/master/ui/src/main/resources/com/kotcrab/vis/ui/skin/x1/uiskin.json).
+USL syntax is very similar to JSON but it allows extending and inheriting other styles which results in cleaner and more readable skin file. Take a look at [VisUI style](https://github.com/kotcrab/vis-editor/blob/master/usl/styles/visui-1.2.3.usl) written in USL, now look at the same skin [in JSON](https://github.com/kotcrab/vis-editor/blob/master/ui/src/main/resources/com/kotcrab/vis/ui/skin/x1/uiskin.json).
 
 USL is available in Maven Central:
 ```groovy
@@ -13,7 +13,7 @@ USL files are converted to JSON by `vis-usl.jar` or by `USL` class when using fr
 
 **Examples**  
 [GDX default skin](https://github.com/kotcrab/vis-editor/blob/master/usl/styles/gdx.usl)  
-[VisUI skin](https://github.com/kotcrab/vis-editor/blob/master/usl/styles/visui-1.1.0.usl)
+[VisUI skin](https://github.com/kotcrab/vis-editor/blob/master/usl/styles/visui-1.2.3.usl)
 
 # Language Reference
 ### Comments
@@ -30,7 +30,7 @@ include "dir/other2.usl"
 
 //including built-in usl skins
 include <gdx> 
-include <visui-1.1.0>
+include <visui-1.2.3>
 ```
 
 If you want to use version from older VisUI just specify it in include for example: `include <visui-0.7.7>`. You can use all VisUI releases version starting from 0.7.7.

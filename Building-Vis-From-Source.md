@@ -1,5 +1,6 @@
 Prerequisites:
-* Git with [LFS](https://git-lfs.github.com/) extension installed
+* Git
+* Optionally Git [LFS](https://git-lfs.github.com/) extension installed if you want to download raw SVG skin files
 * JDK 8
 
 Clone repository:

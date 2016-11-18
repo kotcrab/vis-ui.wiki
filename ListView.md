@@ -7,7 +7,7 @@
 ## Creating ListView
 
 ```java
-SimpleListAdapater<Model> adapter = new SimpleListAdapter<Model>(array);
+SimpleListAdapter<Model> adapter = new SimpleListAdapter<Model>(array);
 ListView<Model> view = new ListView<Model>(adapter);
 table.add(view.getMainTable()).grow();
 ```

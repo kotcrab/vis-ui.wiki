@@ -4,5 +4,7 @@ To update your animation, navigate to that animation folder, there will be folde
 
 Also, you have to register support for the Spriter animation in the manager like this:
 
+```java
 VisAssetManager manager = new VisAssetManager(batch);
 manager.registerSupport(new SpriterSupport());
+```

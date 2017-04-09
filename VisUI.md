@@ -11,7 +11,7 @@ VisUI is licensed under Apache2 license meaning that you can use it for free in 
 ![VisUI screenshot](http://dl.kotcrab.com/github/vis/visui2.png)
 [Bigger screenshot](http://dl.kotcrab.com/github/vis/visui2.png)
 
-##Adding VisUI to your project
+## Adding VisUI to your project
 
 Please refer to [LibGDX documentaion](https://github.com/libgdx/libgdx/wiki/Dependency-management-with-Gradle) if you don't know how to mange dependencies with Gradle. Alternatively JAR can be downloaded from [Maven repository](http://search.maven.org/#search|gav|1|g%3A%22com.kotcrab.vis%22%20AND%20a%3A%22vis-ui%22). If you are creating new project, you can use gdx-setup to automatically add VisUI for you. (press 'Show Third Party Extension' button)
 
@@ -62,7 +62,7 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 Using not matching versions may cause runtime exceptions.
 ##### [CHANGES](https://github.com/kotcrab/vis-editor/blob/master/ui/CHANGES.md) file (definitely read before updating!)
 
-##Usage
+## Usage
 
 Using VisUI is pretty simple, to load or unload the skin call:
 ```java
@@ -132,7 +132,7 @@ VisUI.setDefaultTitleAlign(int align)
 ```
 Calling this method does not affect windows that have been already created.
 
-##Modifying skin
+## Modifying skin
 [Raw skin files](https://github.com/kotcrab/vis-editor/tree/master/ui/assets-raw) are available if you would like to modify them. After you pack them using LibGDX texture packer, add generated atlas to your project with [uiskin.json, default.fnt and font-small.fnt](https://github.com/kotcrab/vis-editor/tree/master/ui/src/main/resources/com/kotcrab/vis/ui/skin/x1) and load it by calling:
 ```java
 VisUI.load(Gdx.files.iternal("path/to/your/modified/files/uiskin.json"))

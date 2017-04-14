@@ -1,6 +1,6 @@
 [![Build Status](http://kotcrab.com:8080/buildStatus/icon?job=visui)](http://kotcrab.com:8080/job/visui/)
 
-VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library contains scene2d.ui skin, useful widgets like color picker and file chooser, it also contains modified scene2d.ui widgets to provide some extra functionality like focus borders, background change on over and click, etc. **This is not a UI editor.** If you are looking for level editor see [VisEditor](https://vis.kotcrab.com/).
+VisUI allows to create nice looking UI in LibGDX using scene2d.ui. Library contains scene2d.ui skin, useful widgets like color picker and file chooser, it also contains modified scene2d.ui widgets to provide some extra functionality like focus borders, background change on over and click, etc. **This is not a UI editor.**
 
 VisUI is licensed under Apache2 license meaning that you can use it for free in both commercial and non-commercial projects.
 
@@ -57,7 +57,7 @@ Table bellows shows what version of LibGDX you need for your version of VisUI.
 | 1.1.6              | 1.9.3               |
 | 1.2.5              | 1.9.4               |
 | 1.3.0              | 1.9.6               |
-| 1.3.1-SNAPSHOT     | 1.9.6               |
+| 1.4.0-SNAPSHOT     | 1.9.6               |
 
 Using not matching versions may cause runtime exceptions.
 ##### [CHANGES](https://github.com/kotcrab/vis-editor/blob/master/ui/CHANGES.md) file (definitely read before updating!)

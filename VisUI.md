@@ -39,15 +39,11 @@ compile "com.kotcrab.vis:vis-ui:$visuiVersion:sources"
 
 Refresh Gradle dependencies.
 
-**NOTE for NetBeans users (not required since VisUI 1.1.2):** If you are targeting Android you must disable Android Lint in your `build.gradle` file:
-```groovy
-android {
-    lintOptions {
-        abortOnError false
-    }
-}
+#### Multi-OS Engine
+If you are using MOE add this line to your `ios-moe/proguard.append.cfg` file:
 ```
-This is because NetBeans invokes Lint before building your project and it will find AWT imports in FileChooser (which is desktop only but Lint doesn't know that). If you don't do it you will get build errors.
+-keep class com.kotcrab.** { *; }
+```
 
 ## LibGDX compatibility
 Table bellows shows what version of LibGDX you need for your version of VisUI.

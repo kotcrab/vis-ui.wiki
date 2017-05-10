@@ -23,22 +23,22 @@
    * [[LinkLabel]]
    * [[I18N|VisUI I18N]]
 * [[USL - UI Styling Language|USL]]
-* [VisEditor](http://vis.kotcrab.com)
+* [VisEditor](http://vis.kotcrab.com) (deprecated)
    * [[Quick Start]]
    * [[Adding Assets to Your Project]]
        * [[Marking Assets Directories]]
- * [[Using Scene Backup System]]
- * [[Box2d Physics]]
- * [[Spriter]] 
- * [[Sprite sheet animations]]
- * [[Grouping Entities]]
- * [[VisEditor and Version Control]]
- * [[Tutorials and Demos]]
- * [[Converting projects from VisEditor 0.2.x]]
- * Troubleshooting
+   * [[Using Scene Backup System]]
+   * [[Box2d Physics]]
+   * [[Spriter]] 
+   * [[Sprite sheet animations]]
+   * [[Grouping Entities]]
+   * [[VisEditor and Version Control]]
+   * [[Tutorials and Demos]]
+   * [[Converting projects from VisEditor 0.2.x]]
+   * Troubleshooting
       * [[Locating Log Files]]
       * [[Damaged Assets Metadata|Damaged-Assets-Metadata]]
- * LibGDX Runtime
+   * LibGDX Runtime
       * [[Introduction|LibGDX Runtime Introduction]]
       * [[Project Setup|LibGDX Project Setup]]
       * [[Loading Scenes]]

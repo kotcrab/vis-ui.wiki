@@ -1,4 +1,4 @@
-This guide will teach you the basic of using VisEditor
+# VisEditor was deprecated and is no longer supported
 
 ## Setup
 After downloading and unpacking VisEditor simply double click the jar file. Alternatively you can run editor from command line:

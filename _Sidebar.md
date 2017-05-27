@@ -1,7 +1,6 @@
 # Table of Contents
 
 * [[Building Vis From Source]]
-* [[IRC Channel and Forum]]
 * [[VisUI]]
    * [[File chooser]]
    * [[Color picker]]

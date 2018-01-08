@@ -93,7 +93,7 @@ Create your UI like always, for extra skin features you have to use Vis widgets 
 | [[GridGroup]] | -                   |
 | [[ListView]]  | -                   |
 | [[TabbedPane]]  | -                 |
-| [[NumberSelector|Number selector]]  | - |
+| [[Spinner]]  | - |
 | [[CollapsibleWidget]] | -           |
 | [[ButtonBar]] | -           |
 | [[FlowGroups]] | -           |

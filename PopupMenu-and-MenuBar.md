@@ -17,7 +17,7 @@ To display or remove menu call:
 menu.showMenu (Stage stage, float x, float y)
 menu.remove ()
 ```
-**displayMenu()** makes sure that menu stays inside stage, alternative way is to add menu like any other scene2d.ui widget. 
+**showMenu()** makes sure that menu stays inside stage, alternative way is to add menu like any other scene2d.ui widget. 
 
 Removed menu can be reused later. Method is called remove and not hide because the menu is actually completely removed from stage and not only hidden.
 

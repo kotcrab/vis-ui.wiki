@@ -1,4 +1,4 @@
-[Tooltips](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/Tooltip.html) [(source)](https://github.com/kotcrab/vis-editor/blob/master/ui/src/main/java/com/kotcrab/vis/ui/widget/Tooltip.java) are widgets that appear below other widgets after user hovers mouse pointer on that other widget. [Showcase](http://dl.kotcrab.com/github/vis/tooltips.gif)
+[Tooltips](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/Tooltip.html) [(source)](https://github.com/kotcrab/vis-ui/blob/master/ui/src/main/java/com/kotcrab/vis/ui/widget/Tooltip.java) are widgets that appear below other widgets after user hovers mouse pointer on that other widget. [Showcase](http://dl.kotcrab.com/github/vis/tooltips.gif)
 
 Tooltip can be attached to any actor, only one tooltip can be attached to actor at the same time. By default tooltip appears bellow actor, however if there is not enough space bellow actor, tooltip will be displayed above it.
 

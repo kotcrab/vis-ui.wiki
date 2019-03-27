@@ -1,1 +1,0 @@
-What is a datatype of the array parameter passed to SimpleListAdapter

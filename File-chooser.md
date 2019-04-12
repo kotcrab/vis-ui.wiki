@@ -67,7 +67,7 @@ Since 0.7.0, I18NBundles are used for managing chooser texts, please refer to [[
 ## Multiple selection
 Chooser allow to select multiple files. It is disabled by default, to enable it call:
 ```java
-chooser.setMultiselectionEnabled(true)
+chooser.setMultiSelectionEnabled(true)
 ```
 
 To select multiple files you need to press a key on keyboard, default is ``Keys.CONTROL_LEFT``, to change it call:

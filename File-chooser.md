@@ -72,12 +72,12 @@ chooser.setMultiSelectionEnabled(true)
 
 To select multiple files you need to press a key on keyboard, default is ``Keys.CONTROL_LEFT``, to change it call:
 ```java
-chooser.setMultiselectKey (int)
+chooser.setMultiSelectKey (int)
 ```
 
 You can also do group selection on files, default key is ``Keys.SHIFT_LEFT``, to change it call:
 ```java
-setGroupMultiselectKey (int)
+setGroupMultiSelectKey (int)
 ```
 
 Where int is value from LibGDX ``Keys`` class.

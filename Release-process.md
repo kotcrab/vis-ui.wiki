@@ -12,7 +12,7 @@ VisUI:
 8. Update USL
 9. Update README
 10. Commit changes
-11. Update Github Wiki Page
+11. Upload snapshot
 12. Create new release on GitHub
 13. PR LibGDX
 14. Update contrib

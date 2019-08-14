@@ -9,12 +9,13 @@ VisUI:
 5. Update `ui/build.gradle` with next version with `SNAPSHOT`
 6. Update `VisUI.version` **without** `SNAPSHOT`
 7. Update CHANGES
-9. Update USL
-8. Commit changes
-9. Update Github Wiki Page
-10. Create new release on GitHub
-12. PR LibGDX
-13. Update contrib
+8. Update USL
+9. Update README
+10. Commit changes
+11. Update Github Wiki Page
+12. Create new release on GitHub
+13. PR LibGDX
+14. Update contrib
 
 When updating libgdx version, update `VisUI.TARGET_GDX_VERSION`.
 

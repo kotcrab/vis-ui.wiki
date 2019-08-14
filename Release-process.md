@@ -6,8 +6,8 @@ VisUI:
 2. Check VisUI.version
 3. Do `gradlew :ui:uploadArchives`
 4. Do `gradlew closeAndReleaseRepository`
-5. Update `ui/build.gradle` with next version with SNAPSHOT
-6. Update `VisUI.version`
+5. Update `ui/build.gradle` with next version with `SNAPSHOT`
+6. Update `VisUI.version` **without** `SNAPSHOT`
 7. Update CHANGES
 9. Update USL
 8. Commit changes

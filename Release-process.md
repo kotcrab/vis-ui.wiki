@@ -4,7 +4,7 @@ VisUI:
 
 1. Change `ui/build.gradle` version: remove SNAPSHOT
 2. Check VisUI.version
-3. Do `gradlew :ui:uploadArchives`
+3. Do `gradlew :ui:uploadArchives -Psigning.password=secret`
 4. Do `gradlew closeAndReleaseRepository`
 5. Update `ui/build.gradle` with next version with `SNAPSHOT`
 6. Update `VisUI.version` **without** `SNAPSHOT`

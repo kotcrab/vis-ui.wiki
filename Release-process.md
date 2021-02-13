@@ -14,7 +14,7 @@ VisUI:
 10. Commit changes
 11. Upload snapshot
 12. Create new release on GitHub
-13. PR LibGDX
-14. Update contrib
+13. ~~PR LibGDX~~
+14. ~~Update contrib~~
 
 When updating libgdx version, update `VisUI.TARGET_GDX_VERSION`.

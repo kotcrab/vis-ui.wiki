@@ -10,7 +10,7 @@ VisUI:
 6. ~Update `VisUI.version` **without** `SNAPSHOT`~
 7. Update CHANGES
 8. ~Update USL~
-9. Update README
+9. ~~Update README~~
 10. Commit changes
 11. Upload snapshot
 12. Create new release on GitHub

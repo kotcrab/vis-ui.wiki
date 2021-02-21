@@ -1,6 +1,21 @@
 This page contains some information on how to do Vis releases and is probably completely irrelevant for you.
 
-VisUI:
+**When updating libgdx version, always update `VisUI.TARGET_GDX_VERSION`.**
+
+### VisUI
+1. Change `ui/build.gradle` version and `CHANGES` file: remove SNAPSHOT
+2. Create and push release commit (name: `Release VisUI 1.x.x`)
+3. Create GitHub release to trigger artifact release
+    - tag name: `visui-1.x.x`
+    - release name: `VisUI 1.x.x`
+    - release description: `See CHANGES file.`
+4. Update `ui/build.gradle` version and `CHANGES` file: enter next version with SNAPSHOT
+5. Push commit (name: `Prepare for next version`)
+
+### VisUI snapshot
+1. Run snapshot upload workflow
+
+###  VisUI (old, manual)
 
 1. Change `ui/build.gradle` version: remove SNAPSHOT
 2. ~Check VisUI.version~
@@ -17,4 +32,4 @@ VisUI:
 13. ~~PR LibGDX~~
 14. ~~Update contrib~~
 
-When updating libgdx version, update `VisUI.TARGET_GDX_VERSION`.
+

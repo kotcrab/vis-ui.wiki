@@ -2,6 +2,8 @@ This page contains some information on how to do Vis releases and is probably co
 
 **When updating libgdx version, always update `VisUI.TARGET_GDX_VERSION`.**
 
+Note: @kotcrab must manually approve deploy workflows
+
 ### VisUI
 1. Change `ui/build.gradle` version and `CHANGES` file: remove SNAPSHOT
 2. Push commit (name: `Release VisUI 1.x.x`)

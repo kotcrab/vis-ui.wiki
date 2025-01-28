@@ -1,4 +1,4 @@
-[Dialogs](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/util/dialog/Dialogs.html) [(source)](https://github.com/kotcrab/vis-ui/blob/master/ui/src/main/java/com/kotcrab/vis/ui/util/dialog/Dialogs.java) is a utility class for displaying well... dialogs. It can display these types of dialog:
+Dialogs [(source)](https://github.com/kotcrab/vis-ui/blob/master/ui/src/main/java/com/kotcrab/vis/ui/util/dialog/Dialogs.java) is a utility class for displaying well... dialogs. It can display these types of dialog:
 * Standard confirmation dialog with OK button.
 * Option dialog with buttons like Yes, No, Cancel
 * Error dialog with OK button

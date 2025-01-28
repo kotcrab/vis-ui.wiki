@@ -1,4 +1,4 @@
-_This article applies to VisUI 1.0.2_
+_This article applies since VisUI 1.0.2_
 
 ![Spinner](http://dl.kotcrab.com/github/vis/numberselector.png)
 

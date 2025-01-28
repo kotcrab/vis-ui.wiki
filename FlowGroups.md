@@ -1,4 +1,4 @@
-*This article applies to VisUI 1.0.0*
+*This article applies since VisUI 1.0.0*
 
 There are two flow groups.
 

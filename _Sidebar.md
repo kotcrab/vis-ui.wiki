@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [[Building Vis From Source]]
-* [VisUI](https://github.com/kotcrab/vis-ui)
+* VisUI
    * [[File chooser]]
    * [[Color picker]]
    * [[PopupMenu and MenuBar]]

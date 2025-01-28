@@ -2,7 +2,7 @@ _This article applies to VisUI 1.0.2_
 
 ![Spinner](http://dl.kotcrab.com/github/vis/numberselector.png)
 
-[Spinner](http://kotcrab.com:8080/job/visui/javadoc/com/kotcrab/vis/ui/widget/spinner/Spinner.html) [(source)](https://github.com/kotcrab/vis-ui/blob/master/ui/src/main/java/com/kotcrab/vis/ui/widget/spinner/Spinner.java) allows user to select number or object between specified values. User can change current object via buttons, mouse wheel and via entering it by keyboard.
+Spinner [(source)](https://github.com/kotcrab/vis-ui/blob/master/ui/src/main/java/com/kotcrab/vis/ui/widget/spinner/Spinner.java) allows user to select number or object between specified values. User can change current object via buttons, mouse wheel and via entering it by keyboard.
 
 Example usage:
 ``` Java

@@ -8,7 +8,7 @@ This page contains some information on how to do Vis releases and is probably co
 3. Create GitHub release to trigger artifact release
     - tag name: `visui-1.x.x`
     - release name: `VisUI 1.x.x`
-    - release description: `See CHANGES file.`
+    - release description: copy from `ui/CHANGES.md`
 4. Update `ui/build.gradle` version and `CHANGES` file: enter next version with SNAPSHOT
 5. Push commit (name: `Prepare for next version`)
 
